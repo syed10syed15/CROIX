@@ -1,0 +1,3 @@
+export const percent = value => value == null ? 'Not yet observed' : `${Math.round(value * 100)}%`;
+export const trendFor = (history, concept) => (history || []).filter(x => x.concept === concept && Number.isFinite(x.mastery)).map(x => ({label: new Date(x.at).toLocaleString(), value: x.mastery * 100, evidenceId: x.evidence_id}));
+export const matchesState = (node, filter) => filter === 'all' || (filter === 'unknown' ? node.mastery == null : filter === 'needs practice' ? node.status === 'needs_practice' : filter === 'demonstrated' ? ['demonstrated','consistent_performance'].includes(node.status) : node.mastery != null);

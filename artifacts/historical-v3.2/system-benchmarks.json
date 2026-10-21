@@ -1,0 +1,751 @@
+{
+  "benchmark_version": "system-cases-v1",
+  "case_sha256": "54a51fd37dad64b1086843220875324c9db1bc0bb21acf0801cbcd3ec33a7cf0",
+  "validation_type": "offline_synthetic_software_scenarios",
+  "live_model_calls": 0,
+  "real_learners": 0,
+  "summary": {
+    "mathematical_verification": {
+      "passed": 14,
+      "cases": 14,
+      "milliseconds": 5948.472
+    },
+    "reasoning_evidence": {
+      "passed": 3,
+      "cases": 3,
+      "milliseconds": 2940.372
+    },
+    "graph": {
+      "passed": 2,
+      "cases": 2,
+      "milliseconds": 0.258
+    },
+    "estimation": {
+      "passed": 2,
+      "cases": 2,
+      "milliseconds": 0.10300000000000001
+    },
+    "memory_replay": {
+      "passed": 4,
+      "cases": 4,
+      "milliseconds": 0.437
+    },
+    "forgetting": {
+      "passed": 1,
+      "cases": 1,
+      "milliseconds": 0.151
+    },
+    "misconceptions": {
+      "passed": 1,
+      "cases": 1,
+      "milliseconds": 0.726
+    },
+    "pedagogy": {
+      "passed": 1,
+      "cases": 1,
+      "milliseconds": 6.69
+    },
+    "retention": {
+      "passed": 1,
+      "cases": 1,
+      "milliseconds": 0.707
+    }
+  },
+  "passed": true,
+  "results": [
+    {
+      "subsystem": "mathematical_verification",
+      "case": "rational-correct",
+      "passed": true,
+      "milliseconds": 348.06,
+      "detail": {
+        "expected_status": "verified",
+        "actual": {
+          "passed": true,
+          "score": 1.0,
+          "method": "sympy_numeric",
+          "normalized_student": "7/12",
+          "normalized_expected": "7/12",
+          "error": null,
+          "details": null,
+          "status": "verified"
+        }
+      },
+      "error": null
+    },
+    {
+      "subsystem": "mathematical_verification",
+      "case": "rational-wrong",
+      "passed": true,
+      "milliseconds": 423.387,
+      "detail": {
+        "expected_status": "incorrect",
+        "actual": {
+          "passed": false,
+          "score": 0.0,
+          "method": "sympy_numeric",
+          "normalized_student": "7/12",
+          "normalized_expected": "2/5",
+          "error": null,
+          "details": null,
+          "status": "incorrect"
+        }
+      },
+      "error": null
+    },
+    {
+      "subsystem": "mathematical_verification",
+      "case": "distribution",
+      "passed": true,
+      "milliseconds": 485.202,
+      "detail": {
+        "expected_status": "verified",
+        "actual": {
+          "passed": true,
+          "score": 1.0,
+          "method": "sympy_expression",
+          "normalized_student": "6*x - 21",
+          "normalized_expected": "6*x - 21",
+          "error": null,
+          "details": {
+            "domain_policy": "common_real_domain",
+            "limitation": "Expression equivalence on the common real domain; excluded points are not a domain-completeness proof."
+          },
+          "status": "verified"
+        }
+      },
+      "error": null
+    },
+    {
+      "subsystem": "mathematical_verification",
+      "case": "distribution-error",
+      "passed": true,
+      "milliseconds": 395.964,
+      "detail": {
+        "expected_status": "incorrect",
+        "actual": {
+          "passed": false,
+          "score": 0.0,
+          "method": "sympy_expression",
+          "normalized_student": "6*x - 7",
+          "normalized_expected": "6*x - 21",
+          "error": null,
+          "details": {
+            "domain_policy": "common_real_domain",
+            "limitation": "Expression equivalence on the common real domain; excluded points are not a domain-completeness proof."
+          },
+          "status": "incorrect"
+        }
+      },
+      "error": null
+    },
+    {
+      "subsystem": "mathematical_verification",
+      "case": "factor-form",
+      "passed": true,
+      "milliseconds": 510.718,
+      "detail": {
+        "expected_status": "verified",
+        "actual": {
+          "passed": true,
+          "score": 1.0,
+          "method": "sympy_factored",
+          "normalized_student": "(x + 4)*(x + 7)",
+          "normalized_expected": "x**2 + 11*x + 28",
+          "error": null,
+          "details": {
+            "domain_policy": "common_real_domain",
+            "limitation": "Expression equivalence on the common real domain; excluded points are not a domain-completeness proof.",
+            "required_form": "factored"
+          },
+          "status": "verified"
+        }
+      },
+      "error": null
+    },
+    {
+      "subsystem": "mathematical_verification",
+      "case": "factor-unexpanded",
+      "passed": true,
+      "milliseconds": 570.965,
+      "detail": {
+        "expected_status": "incorrect",
+        "actual": {
+          "passed": false,
+          "score": 0.0,
+          "method": "sympy_factored",
+          "normalized_student": "x**2 + 11*x + 28",
+          "normalized_expected": "x**2 + 11*x + 28",
+          "error": null,
+          "details": {
+            "domain_policy": "common_real_domain",
+            "limitation": "Expression equivalence on the common real domain; excluded points are not a domain-completeness proof.",
+            "required_form": "factored"
+          },
+          "status": "incorrect"
+        }
+      },
+      "error": null
+    },
+    {
+      "subsystem": "mathematical_verification",
+      "case": "roots",
+      "passed": true,
+      "milliseconds": 376.014,
+      "detail": {
+        "expected_status": "verified",
+        "actual": {
+          "passed": true,
+          "score": 1.0,
+          "method": "sympy_solution_set",
+          "normalized_student": "-4,-7",
+          "normalized_expected": "-7,-4",
+          "error": null,
+          "details": {
+            "student_solution_set": "{-7, -4}",
+            "expected_solution_set": "{-7, -4}"
+          },
+          "status": "verified"
+        }
+      },
+      "error": null
+    },
+    {
+      "subsystem": "mathematical_verification",
+      "case": "one-root-missing",
+      "passed": true,
+      "milliseconds": 383.844,
+      "detail": {
+        "expected_status": "incorrect",
+        "actual": {
+          "passed": false,
+          "score": 0.0,
+          "method": "sympy_solution_set",
+          "normalized_student": "-4",
+          "normalized_expected": "-7,-4",
+          "error": null,
+          "details": {
+            "student_solution_set": "{-4}",
+            "expected_solution_set": "{-7, -4}"
+          },
+          "status": "incorrect"
+        }
+      },
+      "error": null
+    },
+    {
+      "subsystem": "mathematical_verification",
+      "case": "derivative",
+      "passed": true,
+      "milliseconds": 413.239,
+      "detail": {
+        "expected_status": "verified",
+        "actual": {
+          "passed": true,
+          "score": 1.0,
+          "method": "sympy_derivative",
+          "normalized_student": "18*x*(3*x**2 + 2)**2",
+          "normalized_expected": "18*x*(3*x**2 + 2)**2",
+          "error": null,
+          "details": {
+            "verified_against_original_expression": true,
+            "source_derivative": "18*x*(3*x**2 + 2)**2"
+          },
+          "status": "verified"
+        }
+      },
+      "error": null
+    },
+    {
+      "subsystem": "mathematical_verification",
+      "case": "derivative-source-mismatch",
+      "passed": true,
+      "milliseconds": 514.893,
+      "detail": {
+        "expected_status": "incorrect",
+        "actual": {
+          "passed": false,
+          "score": 0.0,
+          "method": "sympy_derivative",
+          "normalized_student": "3*(3*x**2 + 2)**2",
+          "normalized_expected": "3*(3*x**2 + 2)**2",
+          "error": null,
+          "details": {
+            "verified_against_original_expression": true,
+            "source_derivative": "18*x*(3*x**2 + 2)**2"
+          },
+          "status": "incorrect"
+        }
+      },
+      "error": null
+    },
+    {
+      "subsystem": "mathematical_verification",
+      "case": "integral",
+      "passed": true,
+      "milliseconds": 387.919,
+      "detail": {
+        "expected_status": "verified",
+        "actual": {
+          "passed": true,
+          "score": 1.0,
+          "method": "sympy_antiderivative",
+          "normalized_student": "x**3 + 4*x + 9",
+          "normalized_expected": "x**3 + 4*x",
+          "error": null,
+          "details": null,
+          "status": "verified"
+        }
+      },
+      "error": null
+    },
+    {
+      "subsystem": "mathematical_verification",
+      "case": "parser-injection",
+      "passed": true,
+      "milliseconds": 385.061,
+      "detail": {
+        "expected_status": "unknown",
+        "actual": {
+          "passed": false,
+          "score": 0.0,
+          "method": "sympy_error",
+          "normalized_student": null,
+          "normalized_expected": null,
+          "error": "Unsupported mathematical notation",
+          "details": null,
+          "status": "unknown"
+        }
+      },
+      "error": null
+    },
+    {
+      "subsystem": "mathematical_verification",
+      "case": "resource-limit",
+      "passed": true,
+      "milliseconds": 334.774,
+      "detail": {
+        "expected_status": "unknown",
+        "actual": {
+          "passed": false,
+          "score": 0.0,
+          "method": "sympy_error",
+          "normalized_student": null,
+          "normalized_expected": null,
+          "error": "Power exponent limit is 20",
+          "details": null,
+          "status": "unknown"
+        }
+      },
+      "error": null
+    },
+    {
+      "subsystem": "mathematical_verification",
+      "case": "prose-abstention",
+      "passed": true,
+      "milliseconds": 418.432,
+      "detail": {
+        "expected_status": "unknown",
+        "actual": {
+          "passed": false,
+          "score": 0.0,
+          "method": "sympy_error",
+          "normalized_student": null,
+          "normalized_expected": null,
+          "error": "Unknown symbol or operation",
+          "details": null,
+          "status": "unknown"
+        }
+      },
+      "error": null
+    },
+    {
+      "subsystem": "reasoning_evidence",
+      "case": "valid-factor-step",
+      "passed": true,
+      "milliseconds": 1003.05,
+      "detail": {
+        "observations": [
+          {
+            "concept": "factoring-trinomials",
+            "passed": true,
+            "quote": "x^2+11*x+28=0\n(x+4)*(x+7)=0",
+            "step_index": 0,
+            "verification": {
+              "passed": true,
+              "score": 1.0,
+              "method": "proof_step_equivalence",
+              "normalized_student": null,
+              "normalized_expected": null,
+              "error": null,
+              "details": {
+                "step_checks": [
+                  true
+                ],
+                "steps": [
+                  {
+                    "from": "x^2+11*x+28=0",
+                    "to": "(x+4)*(x+7)=0",
+                    "passed": true,
+                    "reason": "solution sets: {-7, -4} vs {-7, -4}",
+                    "unsupported": false
+                  }
+                ],
+                "warning": "This verifies algebraic/equation equivalence of steps, not full formal logical proof validity. The first line is an assumed premise. Formal Lean execution is disabled."
+              },
+              "status": "verified"
+            },
+            "attribution_rule": "anchored_algebra_transition_v1"
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "subsystem": "reasoning_evidence",
+      "case": "invalid-factor-step",
+      "passed": true,
+      "milliseconds": 890.871,
+      "detail": {
+        "observations": [
+          {
+            "concept": "factoring-trinomials",
+            "passed": false,
+            "quote": "x^2+11*x+28=0\n(x+2)*(x+14)=0",
+            "step_index": 0,
+            "verification": {
+              "passed": false,
+              "score": 0.0,
+              "method": "proof_step_equivalence",
+              "normalized_student": null,
+              "normalized_expected": null,
+              "error": null,
+              "details": {
+                "step_checks": [
+                  false
+                ],
+                "steps": [
+                  {
+                    "from": "x^2+11*x+28=0",
+                    "to": "(x+2)*(x+14)=0",
+                    "passed": false,
+                    "reason": "solution sets: {-7, -4} vs {-14, -2}",
+                    "unsupported": false
+                  }
+                ],
+                "warning": "This verifies algebraic/equation equivalence of steps, not full formal logical proof validity. The first line is an assumed premise. Formal Lean execution is disabled."
+              },
+              "status": "incorrect"
+            },
+            "attribution_rule": "anchored_algebra_transition_v1"
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "subsystem": "reasoning_evidence",
+      "case": "unanchored-work",
+      "passed": true,
+      "milliseconds": 1046.451,
+      "detail": {
+        "observations": []
+      },
+      "error": null
+    },
+    {
+      "subsystem": "graph",
+      "case": "structure",
+      "passed": true,
+      "milliseconds": 0.242,
+      "detail": {
+        "nodes": 207,
+        "edges": 385,
+        "version": "graph-v3.2-ec567ca5f57c",
+        "probe_concepts": 130,
+        "probes": 176
+      },
+      "error": null
+    },
+    {
+      "subsystem": "graph",
+      "case": "quadratics-factorization-path",
+      "passed": true,
+      "milliseconds": 0.016,
+      "detail": {
+        "path": [
+          "quadratics",
+          "factoring-trinomials"
+        ]
+      },
+      "error": null
+    },
+    {
+      "subsystem": "estimation",
+      "case": "cold-start-abstains",
+      "passed": true,
+      "milliseconds": 0.035,
+      "detail": {
+        "mastery": null,
+        "estimate_kind": "weighted_observed_performance",
+        "confidence": 0.0,
+        "interval": [
+          0.0,
+          1.0
+        ],
+        "interval_kind": "Wilson_95_fractional_count_approximation",
+        "effective_evidence": 0.0,
+        "evidence_count": 0,
+        "positive_count": 0,
+        "negative_count": 0,
+        "independent_passes": 0,
+        "distinct_items": 0,
+        "distinct_families": 0,
+        "distinct_days": 0,
+        "hint_dependency": null,
+        "status": "unknown",
+        "evidence_ids": [],
+        "last_evidence_at": null,
+        "as_of": "2026-01-01T00:00:00+00:00",
+        "algorithm_version": "observed-performance-wilson-v1",
+        "calibrated_with_real_learners": false
+      },
+      "error": null
+    },
+    {
+      "subsystem": "estimation",
+      "case": "one-correct-is-uncertain",
+      "passed": true,
+      "milliseconds": 0.068,
+      "detail": {
+        "mastery": 1.0,
+        "estimate_kind": "weighted_observed_performance",
+        "confidence": 0.20654931437723745,
+        "interval": [
+          0.20654931437723745,
+          1.0
+        ],
+        "interval_kind": "Wilson_95_fractional_count_approximation",
+        "effective_evidence": 1.0,
+        "evidence_count": 1,
+        "positive_count": 1,
+        "negative_count": 0,
+        "independent_passes": 1,
+        "distinct_items": 1,
+        "distinct_families": 1,
+        "distinct_days": 1,
+        "hint_dependency": 0.0,
+        "status": "uncertain",
+        "evidence_ids": [
+          1
+        ],
+        "last_evidence_at": "2026-01-01T00:00:00+00:00",
+        "as_of": "2026-01-01T00:00:00+00:00",
+        "algorithm_version": "observed-performance-wilson-v1",
+        "calibrated_with_real_learners": false
+      },
+      "error": null
+    },
+    {
+      "subsystem": "memory_replay",
+      "case": "1-observations-order-invariant",
+      "passed": true,
+      "milliseconds": 0.033,
+      "detail": {
+        "count": 1
+      },
+      "error": null
+    },
+    {
+      "subsystem": "memory_replay",
+      "case": "3-observations-order-invariant",
+      "passed": true,
+      "milliseconds": 0.049,
+      "detail": {
+        "count": 3
+      },
+      "error": null
+    },
+    {
+      "subsystem": "memory_replay",
+      "case": "10-observations-order-invariant",
+      "passed": true,
+      "milliseconds": 0.097,
+      "detail": {
+        "count": 10
+      },
+      "error": null
+    },
+    {
+      "subsystem": "memory_replay",
+      "case": "30-observations-order-invariant",
+      "passed": true,
+      "milliseconds": 0.258,
+      "detail": {
+        "count": 30
+      },
+      "error": null
+    },
+    {
+      "subsystem": "forgetting",
+      "case": "age-widens-uncertainty-without-negative-evidence",
+      "passed": true,
+      "milliseconds": 0.151,
+      "detail": {
+        "before": {
+          "mastery": 1.0,
+          "estimate_kind": "weighted_observed_performance",
+          "confidence": 0.6755924351161198,
+          "interval": [
+            0.6755924351161198,
+            1.0
+          ],
+          "interval_kind": "Wilson_95_fractional_count_approximation",
+          "effective_evidence": 8.0,
+          "evidence_count": 8,
+          "positive_count": 8,
+          "negative_count": 0,
+          "independent_passes": 8,
+          "distinct_items": 8,
+          "distinct_families": 2,
+          "distinct_days": 1,
+          "hint_dependency": 0.0,
+          "status": "demonstrated",
+          "evidence_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "last_evidence_at": "2026-01-01T00:00:00+00:00",
+          "as_of": "2026-01-01T00:00:00+00:00",
+          "algorithm_version": "observed-performance-wilson-v1",
+          "calibrated_with_real_learners": false
+        },
+        "after": {
+          "mastery": 1.0,
+          "estimate_kind": "weighted_observed_performance",
+          "confidence": 0.11516866119210567,
+          "interval": [
+            0.11516866119210561,
+            1.0
+          ],
+          "interval_kind": "Wilson_95_fractional_count_approximation",
+          "effective_evidence": 0.5,
+          "evidence_count": 8,
+          "positive_count": 8,
+          "negative_count": 0,
+          "independent_passes": 8,
+          "distinct_items": 8,
+          "distinct_families": 2,
+          "distinct_days": 1,
+          "hint_dependency": 0.0,
+          "status": "uncertain",
+          "evidence_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "last_evidence_at": "2026-01-01T00:00:00+00:00",
+          "as_of": "2026-05-01T00:00:00+00:00",
+          "algorithm_version": "observed-performance-wilson-v1",
+          "calibrated_with_real_learners": false
+        }
+      },
+      "error": null
+    },
+    {
+      "subsystem": "misconceptions",
+      "case": "specific-repeated-signature",
+      "passed": true,
+      "milliseconds": 0.726,
+      "detail": {
+        "supporting_ids": [
+          1,
+          2
+        ]
+      },
+      "error": null
+    },
+    {
+      "subsystem": "pedagogy",
+      "case": "due-review-priority-with-evidence",
+      "passed": true,
+      "milliseconds": 6.69,
+      "detail": {
+        "choice": {
+          "concept": "distributive-property",
+          "name": "Distributive Property",
+          "action": "spaced_review",
+          "priority": 5.95,
+          "reason": "A review is due after recorded practice; check retention without assistance.",
+          "evidence_ids": [
+            1,
+            2,
+            3
+          ],
+          "prerequisite_path": [
+            "multi-step-equations",
+            "distributive-property"
+          ],
+          "status": "needs_practice",
+          "mastery": 0.34884969173628977,
+          "interval": [
+            0.05825182455539052,
+            0.8227022432526885
+          ],
+          "review": {
+            "concept": "distributive-property",
+            "due_at": "2026-01-07T00:00:00+00:00",
+            "due": true,
+            "interval_days": 2.0,
+            "review_priority": 1.0,
+            "delayed_passes": 1,
+            "lapses": 1,
+            "evidence_id": 3,
+            "policy_version": "review-interval-v1",
+            "retention_status": "delayed_performance_observed",
+            "recall_probability": null,
+            "calibration_status": "uncalibrated_policy"
+          },
+          "unverified_prerequisites": [
+            "multiplication",
+            "variables"
+          ],
+          "causal_status": "hypothesis"
+        }
+      },
+      "error": null
+    },
+    {
+      "subsystem": "retention",
+      "case": "delayed-success-extents-interval",
+      "passed": true,
+      "milliseconds": 0.707,
+      "detail": {
+        "concept": "distributive-property",
+        "due_at": "2026-01-07T00:00:00+00:00",
+        "due": true,
+        "interval_days": 2.0,
+        "review_priority": 1.0,
+        "delayed_passes": 1,
+        "lapses": 1,
+        "evidence_id": 3,
+        "policy_version": "review-interval-v1",
+        "retention_status": "delayed_performance_observed",
+        "recall_probability": null,
+        "calibration_status": "uncalibrated_policy"
+      },
+      "error": null
+    }
+  ]
+}

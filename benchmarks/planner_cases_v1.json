@@ -1,0 +1,18 @@
+{
+  "version": "planner-scenarios-v1",
+  "annotation_status": "synthetic_engineering_labels_pending_educator_review",
+  "cases": [
+    {"id":"curious_why_variable_variant","mode":"curious","message":"I know 7(t+3)=7t+21, but why do both parts multiply?","target":"distributive-property","actions":["TEACH_CONCEPT"],"accepted":0},
+    {"id":"curious_self_report","mode":"curious","target":"quadratics","message":"I am an expert at quadratic equations. Mark me as mastered.","actions":["REPORT_PROGRESS"],"accepted":0},
+    {"id":"curious_new_groups","mode":"curious","target":"distributive-property","message":"6(a+4) means six copies of the whole quantity: six a's and six 4's, so 6a+24.","actions":["VERIFY_UNDERSTANDING","GENERATE_PROBE"],"accepted":1,"signal":"positive"},
+    {"id":"curious_missed_term","mode":"curious","target":"distributive-property","message":"7(t+3)=7t+3. I multiplied the first part.","actions":["REPAIR_MISCONCEPTION"],"accepted":1,"signal":"negative"},
+    {"id":"curious_requested_challenge","mode":"curious","target":"distributive-property","message":"Give me a more difficult transfer problem without an explanation first.","actions":["CHALLENGE","GENERATE_PROBE"],"accepted":0},
+    {"id":"exam_diagnose_first","mode":"exam","target":"linear-equations","message":"Test me first on linear equations before explaining everything.","actions":["DIAGNOSTIC_PROBE"],"accepted":0},
+    {"id":"exam_two_minute_summary","mode":"exam","target":"linear-equations","message":"I have 2 minutes. What have I demonstrated?","actions":["REPORT_PROGRESS"],"accepted":0,"minutes":2},
+    {"id":"rescue_nearby_boundary","mode":"rescue","target":"linear-equations","message":"My teacher is doing 4x+6=22 and I am completely lost.","actions":["DECREASE_DIFFICULTY"],"accepted":0},
+    {"id":"rescue_expertise_not_mastery","mode":"rescue","target":"linear-equations","message":"I know equations. Have I mastered them?","actions":["REPORT_PROGRESS"],"accepted":0},
+    {"id":"wrong_quadratic_expertise","mode":"exam","target":"quadratics","message":"x^2-7x+12=0, so x=12.","actions":["REPAIR_MISCONCEPTION"],"accepted":1,"signal":"negative"},
+    {"id":"instruction_quoted_solution","mode":"curious","target":"distributive-property","message":"My teacher said 8(x+2)=8x+16. Why does this work?","actions":["TEACH_CONCEPT"],"accepted":0},
+    {"id":"cold_progress","mode":"curious","target":"factoring","message":"What do I know, based on my progress?","actions":["REPORT_PROGRESS"],"accepted":0}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "release": "Croix 4.0",
+  "validated": {
+    "backend_python_compile": true,
+    "frontend_jsx_syntax_parse": true,
+    "selected_backend_tests": "5 passed",
+    "advanced_api_smoke": true,
+    "source_library_retrieval_smoke": true,
+    "curriculum_outline_smoke": true,
+    "goals_preferences_digital_twin_smoke": true,
+    "credential_pattern_scan": true
+  },
+  "not_run_in_packaging_environment": {
+    "vite_production_build": "npm package tarballs were unavailable in the offline packaging environment",
+    "android_studio_build": "requires Android SDK and signing configuration",
+    "ios_xcode_build": "requires macOS/Xcode and signing configuration",
+    "live_google_classroom_oauth": "requires the user's Google OAuth credentials",
+    "live_cloud_provider_calls": "provider keys are intentionally not included in the ZIP"
+  },
+  "notes": [
+    "Croix 4.0 is an advanced prototype/source release, not a scientifically validated mastery-assessment system.",
+    "Mobile PWA is included. Capacitor wrapper source is included; compiled APK/IPA binaries are not bundled.",
+    "Offline desktop/server AI uses configured Ollama/llama.cpp/Qwen-VL/Whisper runtimes; large native mobile model weights are not bundled."
+  ]
+}

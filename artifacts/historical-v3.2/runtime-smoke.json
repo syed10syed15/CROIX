@@ -1,0 +1,16 @@
+{
+  "validation": "local HTTP smoke with mock language provider",
+  "real_learners": 0,
+  "checks": {
+    "ready": true,
+    "cold_start_unknown": true,
+    "full_loop": true,
+    "retry_deduplicated": true,
+    "decision_evidence_links": true,
+    "committed_sse": true,
+    "followup_outcome": true,
+    "review_scheduled": true,
+    "vite_serves_application": true
+  },
+  "passed": true
+}

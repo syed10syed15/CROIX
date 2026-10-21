@@ -1,0 +1,254 @@
+{
+  "normalization": [
+    null,
+    null
+  ],
+  "fresh": [
+    {
+      "target": "distributive-property",
+      "active": null,
+      "action": "self_assessment",
+      "reply": "We'll keep **Distributive Property** as the goal. Give me a quick self-check: which parts feel comfortable or uncertain? Then we will check actual work. A self-report will not change your performance estimate.",
+      "ranking": [
+        {
+          "concept": "distributive-property",
+          "name": "Distributive Property",
+          "action": "diagnostic",
+          "priority": 3.0,
+          "reason": "Check the target directly on a new item before inferring a prerequisite weakness.",
+          "evidence_ids": [],
+          "prerequisite_path": [
+            "distributive-property"
+          ],
+          "status": "unknown",
+          "mastery": null,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "review": null,
+          "unverified_prerequisites": [
+            "multiplication",
+            "variables"
+          ],
+          "causal_status": "not_established"
+        },
+        {
+          "concept": "number-sense",
+          "name": "Number Sense",
+          "action": "diagnostic",
+          "priority": 1.9,
+          "reason": "Prerequisites have demonstrated performance; assess this next concept.",
+          "evidence_ids": [],
+          "prerequisite_path": [
+            "distributive-property",
+            "variables",
+            "number-sense"
+          ],
+          "status": "unknown",
+          "mastery": null,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "review": null,
+          "unverified_prerequisites": [],
+          "causal_status": "not_established"
+        }
+      ]
+    },
+    {
+      "target": "distributive-property",
+      "active": "distributive-property",
+      "action": "diagnostic",
+      "reply": "Check the target directly on a new item before inferring a prerequisite weakness. Check **Distributive Property** on a fresh problem. Show your steps if you can.\n\nExpand 3(x + 2).",
+      "ranking": [
+        {
+          "concept": "distributive-property",
+          "name": "Distributive Property",
+          "action": "diagnostic",
+          "priority": 3.0,
+          "reason": "Check the target directly on a new item before inferring a prerequisite weakness.",
+          "evidence_ids": [],
+          "prerequisite_path": [
+            "distributive-property"
+          ],
+          "status": "unknown",
+          "mastery": null,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "review": null,
+          "unverified_prerequisites": [
+            "multiplication",
+            "variables"
+          ],
+          "causal_status": "not_established"
+        },
+        {
+          "concept": "number-sense",
+          "name": "Number Sense",
+          "action": "diagnostic",
+          "priority": 1.9,
+          "reason": "Prerequisites have demonstrated performance; assess this next concept.",
+          "evidence_ids": [],
+          "prerequisite_path": [
+            "distributive-property",
+            "variables",
+            "number-sense"
+          ],
+          "status": "unknown",
+          "mastery": null,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "review": null,
+          "unverified_prerequisites": [],
+          "causal_status": "not_established"
+        }
+      ]
+    }
+  ],
+  "seeded": [
+    {
+      "target": "distributive-property",
+      "active": null,
+      "action": "self_assessment",
+      "reply": "We'll keep **Distributive Property** as the goal. Give me a quick self-check: which parts feel comfortable or uncertain? Then we will check actual work. A self-report will not change your performance estimate.",
+      "ranking": [
+        {
+          "concept": "multiplication",
+          "name": "Multiplication",
+          "action": "diagnostic",
+          "priority": 3.95,
+          "reason": "Verified errors warrant a focused check; prerequisite causality remains a hypothesis.",
+          "evidence_ids": [
+            1
+          ],
+          "prerequisite_path": [
+            "distributive-property",
+            "multiplication"
+          ],
+          "status": "uncertain",
+          "mastery": 0.0,
+          "interval": [
+            0.0,
+            0.7934506862519319
+          ],
+          "review": {
+            "concept": "multiplication",
+            "due_at": "2026-09-14T18:28:15.397793+00:00",
+            "due": false,
+            "interval_days": 1.0,
+            "review_priority": 1.661574074074074e-07,
+            "delayed_passes": 0,
+            "lapses": 0,
+            "evidence_id": 1,
+            "policy_version": "review-interval-v1",
+            "retention_status": "not_yet_measured",
+            "recall_probability": null,
+            "calibration_status": "uncalibrated_policy"
+          },
+          "unverified_prerequisites": [
+            "addition"
+          ],
+          "causal_status": "hypothesis"
+        },
+        {
+          "concept": "distributive-property",
+          "name": "Distributive Property",
+          "action": "diagnostic",
+          "priority": 3.0,
+          "reason": "Check the target directly on a new item before inferring a prerequisite weakness.",
+          "evidence_ids": [],
+          "prerequisite_path": [
+            "distributive-property"
+          ],
+          "status": "unknown",
+          "mastery": null,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "review": null,
+          "unverified_prerequisites": [
+            "multiplication",
+            "variables"
+          ],
+          "causal_status": "not_established"
+        }
+      ]
+    },
+    {
+      "target": "distributive-property",
+      "active": null,
+      "action": "coverage_limit",
+      "reply": "There are no more unused, automatically gradable probes for Multiplication in this bank. You can discuss an example, choose a different concept, or ask a teacher to review your reasoning. Your estimate remains evidence based.",
+      "ranking": [
+        {
+          "concept": "multiplication",
+          "name": "Multiplication",
+          "action": "diagnostic",
+          "priority": 3.95,
+          "reason": "Verified errors warrant a focused check; prerequisite causality remains a hypothesis.",
+          "evidence_ids": [
+            1
+          ],
+          "prerequisite_path": [
+            "distributive-property",
+            "multiplication"
+          ],
+          "status": "uncertain",
+          "mastery": 0.0,
+          "interval": [
+            0.0,
+            0.793450687018672
+          ],
+          "review": {
+            "concept": "multiplication",
+            "due_at": "2026-09-14T18:28:15.397793+00:00",
+            "due": false,
+            "interval_days": 1.0,
+            "review_priority": 3.686458333333333e-07,
+            "delayed_passes": 0,
+            "lapses": 0,
+            "evidence_id": 1,
+            "policy_version": "review-interval-v1",
+            "retention_status": "not_yet_measured",
+            "recall_probability": null,
+            "calibration_status": "uncalibrated_policy"
+          },
+          "unverified_prerequisites": [
+            "addition"
+          ],
+          "causal_status": "hypothesis"
+        },
+        {
+          "concept": "distributive-property",
+          "name": "Distributive Property",
+          "action": "diagnostic",
+          "priority": 3.0,
+          "reason": "Check the target directly on a new item before inferring a prerequisite weakness.",
+          "evidence_ids": [],
+          "prerequisite_path": [
+            "distributive-property"
+          ],
+          "status": "unknown",
+          "mastery": null,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "review": null,
+          "unverified_prerequisites": [
+            "multiplication",
+            "variables"
+          ],
+          "causal_status": "not_established"
+        }
+      ]
+    }
+  ]
+}

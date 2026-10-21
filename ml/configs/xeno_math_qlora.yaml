@@ -1,0 +1,38 @@
+run_name: xeno-math-sft-v0
+base_model: Qwen/Qwen2.5-Math-7B-Instruct
+output_dir: artifacts/xeno-math-sft-v0
+seed: 42
+max_seq_length: 4096
+train:
+  epochs: 2
+  learning_rate: 0.0002
+  per_device_batch_size: 1
+  gradient_accumulation_steps: 16
+  warmup_ratio: 0.03
+  weight_decay: 0.01
+  logging_steps: 10
+  save_steps: 200
+  eval_steps: 200
+  bf16: true
+qlora:
+  enabled: true
+  load_in_4bit: true
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_use_double_quant: true
+  lora_r: 32
+  lora_alpha: 64
+  lora_dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+data:
+  train_file: ml/datasets/prepared/train.jsonl
+  validation_file: ml/datasets/prepared/validation.jsonl
+  test_file: ml/datasets/prepared/test.jsonl
+  min_quality_score: 0.72
+  require_approved_for_real_user_data: true
+evaluation:
+  benchmark: benchmarks/adapter_gate_v1.jsonl
+  gates:
+    math_correctness: 0.92
+    engine_policy_accuracy: 0.95
+    misconception_accuracy: 0.85
+    duplicate_question_rate_max: 0.02

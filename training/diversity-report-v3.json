@@ -1,0 +1,92 @@
+{
+  "examples": 336,
+  "unique_concepts": 129,
+  "engines": {
+    "curious": 135,
+    "exam": 134,
+    "rescue": 67
+  },
+  "ideal_actions": {
+    "socratic_repair": 134,
+    "one_repair_then_direct": 134,
+    "direct_answer": 67,
+    "misconception_correction": 1
+  },
+  "misconception_categories": {
+    "conceptual_misunderstanding": 32,
+    "none": 266,
+    "procedural_error": 32,
+    "notation_confusion": 4,
+    "transfer_failure": 2
+  },
+  "top_concepts": [
+    [
+      "chain-rule",
+      6
+    ],
+    [
+      "place-value",
+      5
+    ],
+    [
+      "fraction-addition",
+      5
+    ],
+    [
+      "linear-equations",
+      5
+    ],
+    [
+      "function-composition",
+      5
+    ],
+    [
+      "addition",
+      3
+    ],
+    [
+      "multiplication",
+      3
+    ],
+    [
+      "negative-numbers",
+      3
+    ],
+    [
+      "integer-subtraction",
+      3
+    ],
+    [
+      "order-of-operations",
+      3
+    ],
+    [
+      "distributive-property",
+      3
+    ],
+    [
+      "inequalities",
+      3
+    ],
+    [
+      "factoring",
+      3
+    ],
+    [
+      "angle-basics",
+      3
+    ],
+    [
+      "pythagorean-theorem",
+      3
+    ]
+  ],
+  "max_concept_share": 0.0179,
+  "max_engine_share": 0.4018,
+  "concept_entropy_bits": 6.962,
+  "engine_entropy_bits": 1.521,
+  "duplicates": 0,
+  "warnings": [],
+  "historical_v31_reference": true,
+  "superseded_by": "artifacts/release-verification.json"
+}

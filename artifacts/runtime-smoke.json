@@ -1,0 +1,22 @@
+{
+  "validation": "local HTTP smoke with mock language provider",
+  "real_learners": 0,
+  "checks": {
+    "ready": true,
+    "cold_start_unknown": true,
+    "full_loop": true,
+    "retry_deduplicated": true,
+    "decision_evidence_links": true,
+    "committed_sse": true,
+    "followup_outcome": true,
+    "review_scheduled": true,
+    "curious_target_and_self_report_safety": true,
+    "persisted_safe_why_metadata": true,
+    "conceptual_evidence_through_http": true,
+    "verified_generated_probe_through_http": true,
+    "cross_session_evidence_report": true,
+    "vite_serves_application": true
+  },
+  "passed": true,
+  "check_count": 14
+}

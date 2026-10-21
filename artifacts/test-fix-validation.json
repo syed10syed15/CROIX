@@ -1,0 +1,35 @@
+{
+  "release_patch": "Xeno-Math-Multi-Engine-v3.3-TestFix",
+  "purpose": "Post-release fixes for Windows verifier flakiness and Gemini live-smoke diagnostics/reliability.",
+  "backend_full_suite": {
+    "status": "passed",
+    "result": "207 passed",
+    "note": "Validated after the patch in the analysis environment. The environment lacked the redis package, so a temporary non-packaged import shim was used only to allow the application's existing no-Redis/in-memory test fallback to import. The user's Windows virtual environment already has redis installed."
+  },
+  "targeted_recheck": {
+    "status": "passed",
+    "result": "13 passed",
+    "covers": [
+      "all generated probe families including addition",
+      "Curious conceptual error/correction/transfer acceptance flow",
+      "Gemini 3 low-thinking generation config",
+      "sanitized Gemini HTTP error reporting",
+      "platform-aware bounded verifier deadline"
+    ]
+  },
+  "offline_benchmarks": {
+    "system": "passed after patch",
+    "planner": "12/12 passed after patch",
+    "legacy_verifier": "user's pre-patch run passed 140/140 with no regressions; patch does not relax math correctness rules",
+    "proof": "user's pre-patch run passed 6/6"
+  },
+  "frontend": {
+    "status": "unchanged by patch",
+    "user_windows_results": "12/12 tests passed; lint passed; production build passed"
+  },
+  "live_providers": {
+    "groq": "user's run passed reasoning, structured, and streaming checks",
+    "gemini": "requires rerun with the user's API key after this patch; live credentials are not available in this analysis environment",
+    "note": "The patched smoke report now includes sanitized categories such as HTTP 429 (RESOURCE_EXHAUSTED), HTTP 401, HTTP 403, or timeout so external quota/auth/network failures can be distinguished from adapter failures."
+  }
+}

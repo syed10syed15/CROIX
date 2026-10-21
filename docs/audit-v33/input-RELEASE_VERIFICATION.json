@@ -1,0 +1,43 @@
+{
+  "release": "Xeno Math Multi-Engine v3.1",
+  "backend_tests": {
+    "passed": 39,
+    "status": "passed"
+  },
+  "math_skills": 206,
+  "diagnostic_questions": 134,
+  "diagnostic_concepts": 129,
+  "benchmark": {
+    "items": 140,
+    "correct_accept_rate": 1.0,
+    "wrong_reject_rate": 1.0,
+    "regression_failures": [],
+    "note": "engineering/self-consistency regression suite; not human-validated educational accuracy"
+  },
+  "proof_benchmark": {
+    "items": 6,
+    "matched_expected": 6,
+    "score": 1.0,
+    "lean_runtime_available": false
+  },
+  "training_seed": {
+    "examples": 336,
+    "unique_concepts": 129,
+    "warnings": [],
+    "review_status": "synthetic/pending human review",
+    "prepared_splits": {
+      "train": 269,
+      "validation": 34,
+      "test": 33
+    }
+  },
+  "fine_tuning_config": "QLoRA/SFT dry-run passed; no trained Xeno neural model included",
+  "frontend": {
+    "source_parse": "passed: 15 JS/JSX files, 0 TypeScript transpile syntax diagnostics",
+    "full_npm_build": "not executed in this environment because npm registry install timed out; pinned package.json and CI build workflow included"
+  },
+  "live_providers": "not executed: operator API keys intentionally absent from release",
+  "database_migration": "clean SQLite Alembic upgrade through multi-engine migration passed",
+  "historical_v31_reference": true,
+  "superseded_by": "artifacts/release-verification.json"
+}

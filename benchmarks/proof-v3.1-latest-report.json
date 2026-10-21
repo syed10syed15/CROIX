@@ -1,0 +1,57 @@
+{
+  "items": 6,
+  "passed": 6,
+  "score": 1.0,
+  "results": [
+    {
+      "id": "proof-alg-001",
+      "ok": true,
+      "actual": true,
+      "expected": true,
+      "adapter": "sympy_derivation",
+      "status": "verified"
+    },
+    {
+      "id": "proof-alg-002",
+      "ok": true,
+      "actual": false,
+      "expected": false,
+      "adapter": "sympy_derivation",
+      "status": "invalid"
+    },
+    {
+      "id": "proof-alg-003",
+      "ok": true,
+      "actual": true,
+      "expected": true,
+      "adapter": "sympy_derivation",
+      "status": "verified"
+    },
+    {
+      "id": "proof-alg-004",
+      "ok": true,
+      "actual": false,
+      "expected": false,
+      "adapter": "sympy_derivation",
+      "status": "invalid"
+    },
+    {
+      "id": "proof-expr-001",
+      "ok": true,
+      "actual": true,
+      "expected": true,
+      "adapter": "sympy_derivation",
+      "status": "verified"
+    },
+    {
+      "id": "proof-expr-002",
+      "ok": true,
+      "actual": false,
+      "expected": false,
+      "adapter": "sympy_derivation",
+      "status": "invalid"
+    }
+  ],
+  "historical_v31_reference": true,
+  "superseded_by": "artifacts/release-verification.json"
+}

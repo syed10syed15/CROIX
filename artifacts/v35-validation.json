@@ -1,0 +1,17 @@
+{
+  "release": "XENO v3.5",
+  "date": "2026-09-24",
+  "checks": {
+    "backend_python_compile": "passed",
+    "frontend_source_transpile_parse": "passed (22 source files)",
+    "css_parse": "passed",
+    "provider_key_api_smoke": "passed",
+    "provider_key_encryption_not_returned_to_frontend": "passed",
+    "private_custom_provider_url_rejected": "passed",
+    "pdf_generation_smoke": "passed",
+    "slides_generation_smoke": "passed",
+    "model_chain_failover_smoke": "passed",
+    "fresh_npm_install_and_vite_build": "not run - packaging environment could not reach npm registry"
+  },
+  "note": "This is software validation, not a model-quality, learning-outcome, quota, uptime, or media-provider availability benchmark. Provider availability and pricing change independently."
+}

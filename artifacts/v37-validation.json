@@ -1,0 +1,20 @@
+{
+  "release": "Croix v3.7",
+  "checks": {
+    "backend_python_compile": "passed",
+    "frontend_js_jsx_parse": "passed (23 source files, TypeScript JSX parser)",
+    "conversation_create_list_detail_delete": "passed",
+    "conversation_isolation_two_chats": "passed",
+    "new_chat_title_update": "passed",
+    "multimodal_gemini_to_openrouter_fallback_simulation": "passed",
+    "offline_only_ollama_text_route_simulation": "passed",
+    "local_device_chat_cache_unit_smoke": "passed",
+    "secret_pattern_scan": "passed (0 credential-like values found)",
+    "vite_production_build": "not run: npm registry/cache unavailable in packaging environment"
+  },
+  "notes": [
+    "Actual online provider success depends on the user's API keys, quotas and provider availability.",
+    "Actual offline success depends on the configured local runtime and installed model tags.",
+    "Image/video generation through Hugging Face remains an online creative route in v3.7."
+  ]
+}

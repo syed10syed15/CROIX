@@ -1,0 +1,343 @@
+{
+  "comparison": "Read-only supplied v3.2 tree to final v3.3",
+  "scope": "Filtered release content; generated manifests/delta files excluded to avoid recursive hashes",
+  "added": {
+    "apps/api/app/ai/providers/retry.py": "15765e116975a30b1dfc1a37516a819cb670905b38d0a50be9bc726ec999875a",
+    "apps/api/app/diagnostics/generation.py": "1e6556aa1474e88d2bbf48f05ff6daeaf179e6dad6d17fbdff3934d24f1ac45d",
+    "apps/api/app/diagnostics/provenance.py": "fda7c6d23eb5fd7a8b873e687ebcc25abc166984b93ea44f98a78e23b880e260",
+    "apps/api/app/learner/demonstrations.py": "d43fddcfa65ba9092cd569a022848ffa44b07729af8ed18c1f9f28972e1d317f",
+    "apps/api/app/observability/history.py": "a9328706ac97f604ab457260c4cf5320d514f64007ba3abdc76155379c7a4b92",
+    "apps/api/app/observability/turns.py": "b6ef448893e51891f950a8211961471dd3928b3aa03c338f38243e2eee864fd9",
+    "apps/api/app/planning/__init__.py": "58b2c579202a1424661334f6676b2f4f650c6a8e2e53d8d84911e9a63bc9ff82",
+    "apps/api/app/planning/advisor.py": "38bc177b2bfb92ac877113370854e7b76b6f8d7ccdb9f99cfb656aef649f00f7",
+    "apps/api/app/planning/content.py": "b044aed7c4cb02a7ac08200dfaaa3c95c1a4b7fa6edfff02c9df2b9c81977ef3",
+    "apps/api/app/planning/context.py": "f108e0241e2461113adb45170a59a895bd37499b76564e10fe17bb874d479afd",
+    "apps/api/app/planning/contracts.py": "8af6a5d07129b6ca80702b2deeff6476d4db2105cfa4feccb45ff2e00a824931",
+    "apps/api/app/planning/executor.py": "4d437c152cb623ecd912ea600177df091b8302f0435174cf75aedf81db1f2c1b",
+    "apps/api/app/planning/planner.py": "0e11f74bc34be175e2e904f71ac465be82790c7b4482c566890e9e41b1d36845",
+    "apps/api/migrations/versions/c33planner01_context_and_generated_probes.py": "3718db9971027b678f17b2eb9164b55b847a91986bf9c8545f961ea89a41405f",
+    "apps/web/src/components/learning/LearningIntelligence.jsx": "395c12d0c407ddb7ecf671f098b04e76313d7dbd1b3be55b5f5acb59ab722c82",
+    "artifacts/README.md": "7790cfc13de871a61bb764e572906a7889e46b84976bbd69f1cec3a439e0851d",
+    "artifacts/backend.txt": "eb4b59a74584ac556d0aa960842a20dcce17cc7101befb39704ce534e0c52d31",
+    "artifacts/configuration-checks.json": "5331e565ecd61de1505c36e320feab1eb9d01749a3ee34f66faae1f513c552dd",
+    "artifacts/frontend-lint.txt": "f509ea10b0c3e1395553fefb23c3fabd7ba455a2a2c2be8e9831add37d60f73d",
+    "artifacts/historical-v3.2/README.md": "8ab5c18f4191bd25cc811bb95c580fc60f38c484534667d2d92c9a3809ed9b51",
+    "artifacts/historical-v3.2/backend-tests.txt": "3ab920c7a0ba30e4f3cc8c22e76d24dd8376aec9b1f3b2f71f1e4b51451309fa",
+    "artifacts/historical-v3.2/backend.xml": "be5fa820856b8860fd056a9cf5a8d83f9636240bd03048d828c1c088d251eb65",
+    "artifacts/historical-v3.2/curriculum-coverage.json": "1c005de29d81eb5c4e57f79bab5b5622f37d1c7ccbf79c126ee7ac92b56621ef",
+    "artifacts/historical-v3.2/frontend-build.txt": "1ece879beb2f2e6f456c4cf12afb8ebdd9515e1489898914cc2558505e6a666e",
+    "artifacts/historical-v3.2/frontend-tests.txt": "f9aa139b9ab8520c2a1718399b0b8955c6f08d9cda1f1b69e3ada391f77e12cd",
+    "artifacts/historical-v3.2/legacy-verifier.json": "8d9c65fff7ea2b005f0fef983b4689ff9989867576d85cc5ed52a91157995844",
+    "artifacts/historical-v3.2/migration-tests.txt": "1dbb4538f3ad0b8966dc620d04bfaa44211a5ede84efb0e1b28f7dafb25b6ad5",
+    "artifacts/historical-v3.2/proof-benchmark.json": "71b60d5ffdd22f550e2ed15bec52b6658cfd186a525bc0ed44385603ee797fec",
+    "artifacts/historical-v3.2/release-verification.json": "9d3c6c6c170fd88a4294c4f94bd501b272630d6c1dd45ec9ccc9568eca4f1b3b",
+    "artifacts/historical-v3.2/runtime-smoke.json": "e9b8760351b0874bdd540c937aa8d6356927935176a148cfaa87fcc2b6cb8c82",
+    "artifacts/historical-v3.2/runtime-smoke.txt": "9660366470b7b4c7afddc53687c22929ff6f987bf516df176f5c500c3f3f2b54",
+    "artifacts/historical-v3.2/system-benchmarks.json": "f15609f1a0438b0eda4a3a41a94a3c841786e13d635895366997de3c76ff5389",
+    "artifacts/historical-v3.2/system-benchmarks.txt": "2b633743b8a49b2be0893ef6612601af81a9c920248ab16870c49af2674e176a",
+    "artifacts/historical-v3.2/training-dry-run.json": "a433073c79fbc73d67b78f10652b73ca2970103dcadd16e382e64fc92990280f",
+    "artifacts/live-provider-smoke.json": "56b414383a649fa1bc9250d7488544bc0f2b73c104c31cb2291b3eb9ecdd719a",
+    "artifacts/planner-benchmarks.json": "68c454ccc7dd98c8578536e69337dd16ec4ecafe2fb9a8ad4ae844254f77b15b",
+    "artifacts/recovery-baseline-tests.txt": "6a689618db2d431efb3fb95a0ddc6e11e33a0e0f9556717a46ebb2926d84bb18",
+    "benchmarks/README.md": "8843f34cdc2eb97c64d7a151e16d06bcaea2ea90884d11617720ee45b6555760",
+    "benchmarks/planner_cases_v1.json": "b3b5f8c5df2eda1c77770005f7536d33b45bd280b40f84940ce4b920df974bea",
+    "docs/ACCEPTANCE_MATRIX.md": "0d0524bb392fa14fb3b3c7f6517a25d7923f7e04f08abb925797c407fcece4d3",
+    "docs/SECURITY_REVIEW_V33.md": "1487e38e826088db1e393dcadee5a6b6e38d3163bf8b5cfc2d99e96ab7e4f450",
+    "docs/audit-v33/ARCHITECTURAL_REVIEW.md": "d791a07667e663d05e792298129cd3ad2e4a89414b86b2a2e90a58268049083c",
+    "docs/audit-v33/baseline-tests.txt": "eaa4b7e5a14829a60a8b8182a804f421bb0b2bfe8cf196ca7778839479ba09b2",
+    "docs/audit-v33/baseline-tests.xml": "d6817b15d7ef79f554a84cc53d95c2ac89997d28de777b48720de46af6a07b14",
+    "docs/audit-v33/failure-reproduction.json": "427b86327a3387603b495d022fcaefe0701fc643454dc40f93159304629f92cc",
+    "docs/audit-v33/input-LIVE_PROVIDER_SMOKE.latest.json": "12168c37ad9d8f00f86a9900cbca94679bb892725a7a61c127b3c87dde4b11e5",
+    "docs/audit-v33/input-RELEASE_VERIFICATION.json": "e6dfc25ad307317654f6b0f605001e97337c4c46965abff11c3eb392c2bbf0e6",
+    "docs/audit-v33/source-index.json": "3bf6e39b8a05f23cb47b2ba115d28a72b2fc6e883b7f51cae073c0879c227b25",
+    "docs/audit-v33/upload-inventory.json": "8a94149e5703b9ec044b382d39f94731d9c81cca98c402f415e43464fc882f4a",
+    "scripts/package_release.py": "16949713d7332c69169190e0fd580a890b069d83a790327b62a226dfa55d77cd",
+    "scripts/run_planner_benchmarks.py": "f309a66f42c5f67247f98839b4c8b238798c51ca2b4249ffbab71b2a202a01c5",
+    "tests/backend/test_acceptance_v33.py": "1a26b77266b80320906e51f04579f4bbdfa306ceb5f046173e19f138eb6beaa6",
+    "tests/backend/test_grading_safeguards_v33.py": "0c3093afa346d2a5dded4c78154cc231fb6df7b95dcd441ba328d602c43a9293",
+    "tests/backend/test_planner_edges_v33.py": "0d24dca72324a1b1d95bd5020c462b346404eb4691d4c6c821da0e7175848bce",
+    "tests/backend/test_planning_contracts_v33.py": "157fb0825addf058b73e6375be2a2c3101520fb855717518af0915522f4b09a6",
+    "tests/backend/test_resilience_v33.py": "0b1815268d34a9b402224a08e25accaff2310c37ee689d9ce6727362bf4bb4f3"
+  },
+  "changed": {
+    ".env.example": {
+      "before": "2dea1bf81d5877c2cd31176830db95bea85b0ac2e310d189e08f460ffe199ea9",
+      "after": "b3d24bb6a645c0f12b0071d3ad4747be57eb34ddd1ad9b64ec6a6329b844f61f"
+    },
+    ".github/workflows/ci.yml": {
+      "before": "6953ee3ded6b5df78ed336844b1ad91bcfa9662a6ab98fbda71d91d9bfe19755",
+      "after": "093c6e50c1e5be93cc55f6f05132a8a2edc15184b4d22fc110737527dd13d4b4"
+    },
+    "README.md": {
+      "before": "1ff4cceb20396547db5bdee8c4eaf2ec1b26cf205c03fa4c9960de87f9da3dc0",
+      "after": "db8c3fd0b2c62e91b3f66c540ccf893142df29b42292d7586e78905425cf3790"
+    },
+    "RELEASE_NOTES.md": {
+      "before": "72bda44eac2436e4288bdb4c847dbc6e32deeed3e625ba1890452bd6f08d7c58",
+      "after": "42cda8fc980f372e50268073d798a0da2500bb9ec00652a23a1a090c5a458d31"
+    },
+    "SOURCE_MANIFEST.md": {
+      "before": "0d69b29506b0f311a0967e715c2e73c3d3287438f2e67534c94b906f659afec8",
+      "after": "d1824e0032daa86a9b2df4e9b7b74492e8ebadf5dd7c6b85b1d069742b97ee1c"
+    },
+    "apps/api/.env.example": {
+      "before": "2dea1bf81d5877c2cd31176830db95bea85b0ac2e310d189e08f460ffe199ea9",
+      "after": "b3d24bb6a645c0f12b0071d3ad4747be57eb34ddd1ad9b64ec6a6329b844f61f"
+    },
+    "apps/api/app/ai/model_router.py": {
+      "before": "b3d56720064130148772ca1076b414e8c8e031dbf72f307e75ba2facb6dd898d",
+      "after": "26da71fe3deaafda9558d9c3b30f1fd05eea34f29c5de247356ce6fce9f9a921"
+    },
+    "apps/api/app/ai/pipelines/learning.py": {
+      "before": "6587a50b2113f04141af9752dcbdb2f41046f493e50677c463d52f5461954b4b",
+      "after": "e8efe4cb4d3538b902129d798f25ed5212379b08dbdbb72b665e5afc6ca3fb7a"
+    },
+    "apps/api/app/ai/pipelines/topic_analysis.py": {
+      "before": "56b43136ae6e26faa9e81dbd6c58a68bff6bcd0ef67e6b958c4af26b0a38bf31",
+      "after": "917938469a3d8c1f2a365cc335d2b18dedc66b75ab7c212ea3478712acbe99be"
+    },
+    "apps/api/app/ai/providers/base.py": {
+      "before": "cf033f0967f5ee4f5eda06fa2f3eaddb471226dc8e9a6dff7328abb548ec29c8",
+      "after": "ff29a576cfaba901e85f75d325dc2aa02b709cac6c6438d9955af34dca70c082"
+    },
+    "apps/api/app/ai/providers/gemini.py": {
+      "before": "515f44b6bbe3ed8b9f96bb0bce38915cba9b8fef8c012e37b959b2dd026fd91e",
+      "after": "11fb1bc1f5dfed601c8204131ef824cf062b3f9d678f2b88a5d08b8aa88f0568"
+    },
+    "apps/api/app/ai/providers/groq.py": {
+      "before": "20896e466fc1d4dd8e38c8f83a0d16a96f668c26c9ff50b1a2a9b28e06de9205",
+      "after": "f1152bbba3dce1ce72c2f4fe0fc1d4fac8c87f257d6acb8a716b8e8b8f92b4a6"
+    },
+    "apps/api/app/ai/providers/mock.py": {
+      "before": "79aa44b17ced0940619d80a8a7895ffdd23e448d15fdf45b0e3d9f291ddae7bd",
+      "after": "d070dd733f763f8ec7fdcc836aa473492848f367261a6a9e27112faf78339ae7"
+    },
+    "apps/api/app/config.py": {
+      "before": "3756ca4d95114421dee8023fd55642139f06ec1735e722d18e6a5de946c991d9",
+      "after": "e3bc8375c7c96a672e1e807c616d619f0ea91a2c94700ef17f36df6cfc4c3b0d"
+    },
+    "apps/api/app/diagnostics/evaluator.py": {
+      "before": "21fd0598053595ffb3f98c07ce89d95b8019b34281a343c1c7c77ff443677e78",
+      "after": "1e6500e6ae0b15de95125f5f2c15e034ee21b197e08db84e6a4c31d6b66deaea"
+    },
+    "apps/api/app/diagnostics/question_bank.py": {
+      "before": "044a1e6a3cc041683f17299bdb7c9408e1e753d8de93e871d977b8f24c3edbad",
+      "after": "8e1d08dfe6561a8c3f2f6e9b8789640a3514177671ac976cff1697933fecf280"
+    },
+    "apps/api/app/learner/estimator.py": {
+      "before": "e23bfea89a54ac1d792454f35cbf98f4fc830f62d419914b0332457214c48a61",
+      "after": "3d89a3a1805b592e77488d35aad3c421b4295105d0c4fd71b25e245adf52975c"
+    },
+    "apps/api/app/learner/evidence_engine.py": {
+      "before": "379fa240628cad72d65cbaf3c18602503e4ee4e65bf07d4830aed09399b84d6a",
+      "after": "a0e3af45a2200b20217128ffcb3ea2eddee3c502eff5e0bb95335528dd0581ce"
+    },
+    "apps/api/app/learner/policy.py": {
+      "before": "bf3f73dc8fde6ff71d419ec003063fef03ed87140ffbc376c75fcdc311c3a625",
+      "after": "162519d27a6738f5d980c188e730144838917203bbfef1b092245189eadcbb8b"
+    },
+    "apps/api/app/learner/reasoning.py": {
+      "before": "682d5d4ca7d8838f23c5e87ff05fba822b0dfbbc442687c8a382bc905aa3c6f9",
+      "after": "33f883d5fef51b01f9579a64636f0dd40ec901ec38ed23a3ba98af9fcf5b6056"
+    },
+    "apps/api/app/learner/session_state.py": {
+      "before": "9137a3e0663e5fec13d8156a50619d4821dad969e9d864caface134f47d17815",
+      "after": "ba6d9676dc0fe013c26459c776a15ba73cb8d6961a4d1af4691503858f25ab56"
+    },
+    "apps/api/app/main.py": {
+      "before": "fc5a791967fa76f98f54ffd68dcb05de9ba8802548cb2131d193c76bf74b37b7",
+      "after": "5e22061939832e1e711a9bc26c747da80e878b2c4460e1d239710e2c1eb40c18"
+    },
+    "apps/api/app/math/verifier.py": {
+      "before": "0a8c5ca20c5bf201c4b76c6fb525041648ecce8f76b1dc7d33160776e6134336",
+      "after": "ddcaa7bb9844596c236685757ab468b839e0f1f9ec8b38da685e93f7df869b24"
+    },
+    "apps/api/app/models.py": {
+      "before": "c5ebc7708459f3abdd35a143df7aed29fc9d44111a1109bb9463af41697d3f52",
+      "after": "ffcd578fd371198185d390c16f0da08d55d1a670cc24a363276072016038ac71"
+    },
+    "apps/api/app/modes/base.py": {
+      "before": "af829ee1ad91b076ef375585605386b32ca7cb03328b105b1223561effbb766b",
+      "after": "102b078608ea69f8cd0bff6f81994755e0b36584cb7d2098b1bd14a0290d8042"
+    },
+    "apps/api/app/modes/curious.py": {
+      "before": "3a059f4ea999048f92f779fa46554fa25139a3b7f0cab70893bf557287eb4ac5",
+      "after": "51092ec85bc51675e55c1ad19b7fd3bdf2328adafd9b1b46e9b8e7c1bf610c7d"
+    },
+    "apps/api/app/modes/exam.py": {
+      "before": "57c5e8a493b6e66e8058788a4b42da5cebfd8a6c1e07f3baf10ee66e30587550",
+      "after": "6e2e657a6f9a789881f7e6dc03275bc98bf0a4c630a2ca8456254ae10e307cdb"
+    },
+    "apps/api/app/modes/rescue.py": {
+      "before": "997bf4e64fbfbdfc671398c5ec43f66be55244068b02fcecbb3567e1d7cccca9",
+      "after": "c8e571266acbcdf5ec837b3f810e43292122162be9207e03456682c34dd39499"
+    },
+    "apps/api/app/routing/intent.py": {
+      "before": "b2605746e9471aea5fd7f837375d5ebc204f4c0fb243579aa7fd7a62eee41b97",
+      "after": "0379ef22fbe8d29404791c942fe8ff9c4d2784992996b81233a907be3a070e28"
+    },
+    "apps/api/app/routing/mode_router.py": {
+      "before": "db6181cce53017ece02880a8074922ffd3127e19c139ff96d04cf9a03ef04bbf",
+      "after": "8d663b1f2137f0b86e31dffd93dc1f16531edb546b303dbec3a5945af83d7135"
+    },
+    "apps/api/app/schemas.py": {
+      "before": "4398f7b8595520761b22e59699fa3f7a9225215cff311f7158ad481760ce10fa",
+      "after": "3dbe2fe39252d224e6aede5359a5930282cbdaa405c77f8ff31652236c760f03"
+    },
+    "apps/web/README.md": {
+      "before": "ec7a1ee6f30f484b1e2462ab706e6e9cc5c38359be24af4fe35ee0c4d9cf5d5a",
+      "after": "9dbcbe191cda3b8afec7952ccc07c101dc57aa1496425c4d9f75c943c5ac3395"
+    },
+    "apps/web/eslint.config.js": {
+      "before": "d7076912d1c9786ca76231a2a77cef475b7fafbe4950a8ecc430af171422993c",
+      "after": "f16161769714e69a3c2149c571ce555924f48b85c05a55cbecc981d9ac4b99b4"
+    },
+    "apps/web/package-lock.json": {
+      "before": "1c5bcc93b0522a30a20a9b3d59f6f92ec82c5ab2a763af21080ca8e24297d03c",
+      "after": "1ce9e456a803267976f1dd1e1023295134b18d588acf92d1b940c6fa7fa860a3"
+    },
+    "apps/web/package.json": {
+      "before": "7b8227ad9c679dc9d290d303f41f7955116d825fc1ef567e6f3fb966cd5b91eb",
+      "after": "eff553bd429af8d37b033e244fa115be1a0ee21d2977d705788505bc4e2ac591"
+    },
+    "apps/web/src/__tests__/flow.test.jsx": {
+      "before": "bf3b14a293409076e0bd1030f53497f97c7e6387ecd1794dddd035a0929e1add",
+      "after": "83d844a10842f4469bf7b07b5e1a203bc11c9919d72f9aa4d992d3704a5f1627"
+    },
+    "apps/web/src/__tests__/learner.test.jsx": {
+      "before": "7d9aa0f64a76ba972a4c92fe092c58001961b4517a417c92847693b010d0f380",
+      "after": "da2592d01dad84679f2f34cc272d2a203bcdb30e45de5de024953583c00ce259"
+    },
+    "apps/web/src/components/learning/SessionRail.jsx": {
+      "before": "3d3c246d196fc248e928f7bfa134d3a6e07e438e7c7cbcd67f5e186e07aedf95",
+      "after": "e0599c40a32e866a597c28cf56fe487a112475a0fec2e0e3c047f1d632cb455e"
+    },
+    "apps/web/src/pages/LearnPage.jsx": {
+      "before": "d2135b78528827c016c273850edafbae68ff22f2eab73dfd6c91fa6bfad41b1b",
+      "after": "cb440aea5c0f5f72770f0b4f077e40ade198924d9d424d0cbc72dc04e4bd19fd"
+    },
+    "artifacts/backend.xml": {
+      "before": "be5fa820856b8860fd056a9cf5a8d83f9636240bd03048d828c1c088d251eb65",
+      "after": "0d4da701cfee68f5623cb32c2537756ffa5d33d2aa34a2fed2c284da2e944c6a"
+    },
+    "artifacts/frontend-build.txt": {
+      "before": "1ece879beb2f2e6f456c4cf12afb8ebdd9515e1489898914cc2558505e6a666e",
+      "after": "b5ea6d04b28ffa5a38b6a8199419f20cd92e4a6317bcb787d517277de70437d7"
+    },
+    "artifacts/frontend-tests.txt": {
+      "before": "f9aa139b9ab8520c2a1718399b0b8955c6f08d9cda1f1b69e3ada391f77e12cd",
+      "after": "c1c165b4025276d2a20dc2bbb7c2327987e974554a4f50a63146ba631cc564f7"
+    },
+    "artifacts/release-verification.json": {
+      "before": "9d3c6c6c170fd88a4294c4f94bd501b272630d6c1dd45ec9ccc9568eca4f1b3b",
+      "after": "9036e2324de1850062f991d99d9dfbe816208c877839055be379defda4b918e1"
+    },
+    "artifacts/runtime-smoke.json": {
+      "before": "e9b8760351b0874bdd540c937aa8d6356927935176a148cfaa87fcc2b6cb8c82",
+      "after": "3ac28d3c8ce1b713693a825bdbe45beb5e8d08e9ed6157635c46233ef7d9721d"
+    },
+    "artifacts/system-benchmarks.json": {
+      "before": "f15609f1a0438b0eda4a3a41a94a3c841786e13d635895366997de3c76ff5389",
+      "after": "f590dfb766d0456911efa001927eac5d3b8066259aed822690ae6c555c3cd546"
+    },
+    "docker-compose.backend.yml": {
+      "before": "b1bbd6175927398c07ef079716e2f24ef7118c76b61d82f6fd91d5e4e425526b",
+      "after": "8d861203703fcd79324c7393f97428c70c34b94a411d0bf451e87c2f253f0277"
+    },
+    "docker-compose.yml": {
+      "before": "04ee04637b30ad531ff43b60cbcfaae690b859e2137273f1d486b0473ea32324",
+      "after": "c66ac253de2866ca4d6380c3610debf9d91eca8c7fdf922f68e6ffdbe926002d"
+    },
+    "docs/API_CONTRACT.md": {
+      "before": "cd3e85b33a1c53387a865ac8c11778629c1d3beeae64ccc7da9b1d3fe9f99c4a",
+      "after": "1283fb1b4e6800bac85ef534ffeb8af330314c999e48a82b304f268eaf40402b"
+    },
+    "docs/API_KEYS_AND_LIVE_TESTING.md": {
+      "before": "765fae572c745d87956dc06cbb61e0eb94957ab4e29e71c42848416de32b2fb5",
+      "after": "bf9d83109b6b57d2b619842d21fa41bb1add4635fd4cc46cb19b157778364bc0"
+    },
+    "docs/ARCHITECTURE.md": {
+      "before": "0baf48884a4bc90e9cd011d3cde5e67046b3aae5a5f1e4ae3ae1ee8eca5fbddf",
+      "after": "b4bf1c8389d21c57943d8bd25d892ddfcec56aad7a24be57ec95ff234c635a44"
+    },
+    "docs/FAILURE_MODES.md": {
+      "before": "ec6f0746ba12e65f0c378458ae9c24051ceb8c104652a1b1df1d90ab95b3d4a1",
+      "after": "14c5317b80c4e5da49466f4486642d2e22cb99933901090f347fd878a92bbbee"
+    },
+    "docs/FRONTEND_ARCHITECTURE.md": {
+      "before": "21deb254f1d8a52fb370625672980a5c14088c8f39885ec91239cdf452796dbc",
+      "after": "88a00c3b56c3d24e59036c0a7a70e992c4afddb6cd0b1a62f417b188cd5d36a4"
+    },
+    "docs/IMPLEMENTATION_STATUS.md": {
+      "before": "4f74eb018774262b067c288971fad37723650902e77e8248117f1e7cb0c86c99",
+      "after": "fdf33fa7dc057c2ddfe510447e7612ba6cec0706f6193b8e6ea00892f4efb163"
+    },
+    "docs/LIVE_PROVIDER_SMOKE.latest.json": {
+      "before": "12168c37ad9d8f00f86a9900cbca94679bb892725a7a61c127b3c87dde4b11e5",
+      "after": "56b414383a649fa1bc9250d7488544bc0f2b73c104c31cb2291b3eb9ecdd719a"
+    },
+    "docs/MODEL_ROUTING.md": {
+      "before": "2558a1c3d688b313808d4b1e25854f57cb32e76a18a4fbad531c0ae75be72d80",
+      "after": "70990d276f1700648aa9ebe0225280667de20408309e9dd7d7116c2231a101db"
+    },
+    "docs/MODE_STATE_MACHINES.md": {
+      "before": "67959de616a529b8d4f20240c1e22e7af77c309150a60200044364fdf9ca3276",
+      "after": "0b7c5e611e1efc2c053e8ed729bd3c44323b949876cbec58a8396b8885b81064"
+    },
+    "docs/OPERATIONS_RUNBOOK.md": {
+      "before": "2372de9d9a5ec691cae0e60cb914cbc495fe6d10efd62d92070d63c2fa03dc19",
+      "after": "d791b796251f629069005a48141d2246bb2c6bc2145a6c061663444b5241261b"
+    },
+    "docs/RELEASE_VERIFICATION.json": {
+      "before": "e6dfc25ad307317654f6b0f605001e97337c4c46965abff11c3eb392c2bbf0e6",
+      "after": "9036e2324de1850062f991d99d9dfbe816208c877839055be379defda4b918e1"
+    },
+    "docs/TESTING.md": {
+      "before": "28c5eee5163b44a0fea807d8b53b41ad3ff7a96197f9cdfb2c93881213675ec4",
+      "after": "b1f1f505335dda6f05f35c9d66868a8710a3b44b861997f5210fa20da601c09a"
+    },
+    "docs/openapi.json": {
+      "before": "b2caac741670490523996963cf93c96d76dcede041b2ba854c06666bce00c933",
+      "after": "8846e653bf9923b4c2910a8048f0df68c88d063c95b51702df8d8fc11c9a3c9a"
+    },
+    "render.yaml": {
+      "before": "d977af75ebe0216662dd8c8424c8f20e3404dd506c40c222952d8f84775d9109",
+      "after": "037b6731b0d3dc3302bdb58303559fd3f9870762f509dc5bdf399eab6abc08fb"
+    },
+    "scripts/live_provider_smoke.py": {
+      "before": "3fa2cbcbd9e19b83a700ff457c6c101775809b31bc2331714e88c193c3ac8525",
+      "after": "168bab6bd4703e65e492ce5080c7e76bfd5d624377fe30f00dd895b93868cf3d"
+    },
+    "scripts/migrate_sqlite.py": {
+      "before": "5efe9f57cc0c170a9d6ef73c3954a4d47a69b593c2b1188572b99a549121cad0",
+      "after": "b34e42a600d2ae3748ad8440a44121fb05ba82e0c194c2d159ec7a8c3aca4749"
+    },
+    "scripts/smoke_local.py": {
+      "before": "51a90744c2f9d48ac613f9ef6c22e2ea5c5ae6e2b014c54d610a5d5f54bf982b",
+      "after": "36ab8ca433ef3c6801dafb2f6820063bf02cc15cc875f0c2040d2ad88b836efe"
+    },
+    "tests/backend/test_learning_loop_v32.py": {
+      "before": "09a7e4f76e0699f1b27a54c760aeb2770d19141d8bf8656b83b513d1dc826aab",
+      "after": "260d3244033db0f1bfb01cc921f623ca67d69ad38155aefbbf55ec2b7b61151b"
+    },
+    "tests/backend/test_migrations_v32.py": {
+      "before": "7b8648867ea7f645c28f0a9fc739fe0319c9613893056c5d7ec73c4d926a3ef3",
+      "after": "1d8722f1f409dc7bf1dffc7dc06153755bddedb0af269e782ef30f3da0c1433b"
+    },
+    "tests/backend/test_model_router.py": {
+      "before": "b5f06803ed3dfcafc63bcb40edc6b4f12cd9f1f1c379cab0e9476770507cf2c9",
+      "after": "0f88695f7b7b4f31e792706573ec26b1ce2ba0221741c0fba3936fa304ae5aaf"
+    },
+    "tests/backend/test_multiengine.py": {
+      "before": "d5db5fb188dfe8fe420f0f1c02ebc3936b07938dd04b2694f38777a29ae60377",
+      "after": "84c672c0a8bf7f57bb6309ab41658f56e30c09fcab826e1454b81b51cc7da784"
+    }
+  },
+  "not_in_final_filtered_tree": [
+    "artifacts/backend-tests.txt",
+    "artifacts/curriculum-coverage.json",
+    "artifacts/migration-tests.txt",
+    "artifacts/runtime-smoke.txt",
+    "artifacts/system-benchmarks.txt"
+  ]
+}

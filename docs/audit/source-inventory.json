@@ -1,0 +1,2127 @@
+[
+  {
+    "path": ".dockerignore",
+    "lines": 5,
+    "bytes": 41,
+    "sha256": "a3731f598f69493c502221edd45bd5ac5ee7dead9a2b7630e4eb55390bb9862a",
+    "markers": []
+  },
+  {
+    "path": ".github/workflows/ci.yml",
+    "lines": 24,
+    "bytes": 919,
+    "sha256": "6d8a18759df57d05688d3b787ea6af7a097a7ab5fe76011bb8d3ea915f38b6db",
+    "markers": []
+  },
+  {
+    "path": ".gitignore",
+    "lines": 13,
+    "bytes": 117,
+    "sha256": "ea81d43243e761f025cc2cb3b250d50677bd93f84b6b43dba6eeb08dbd0442a4",
+    "markers": []
+  },
+  {
+    "path": "CONTRIBUTING.md",
+    "lines": 9,
+    "bytes": 700,
+    "sha256": "f088ebacf64b50cccfa17ed821f687f0773bb96fae5fce51cfa2c8beb2e0acd3",
+    "markers": []
+  },
+  {
+    "path": "LICENSE",
+    "lines": 1,
+    "bytes": 79,
+    "sha256": "75d3659b7fe810c3037d607124487332f7acf86f8113acda7ed82b71c18a27e7",
+    "markers": []
+  },
+  {
+    "path": "MANIFEST.sha256",
+    "lines": 201,
+    "bytes": 19394,
+    "sha256": "3833b2421f5b3dd5e250d95e8f440d5e28529b69ef4396ae3276afea5e487d40",
+    "markers": [
+      "79aa44b17ced0940619d80a8a7895ffdd23e448d15fdf45b0e3d9f291ddae7bd  apps/api/app/ai/providers/mock.py"
+    ]
+  },
+  {
+    "path": "README.md",
+    "lines": 159,
+    "bytes": 5379,
+    "sha256": "9f0e1c862147449ea2856a2851194ffe6f97d880a8545a927a415a05227cb15e",
+    "markers": [
+      "- optional future `XenoLocalProvider` for a fine-tuned Xeno Math adapter",
+      "LLM_PROVIDER=mock",
+      "## Future Xeno Math model"
+    ]
+  },
+  {
+    "path": "RELEASE_NOTES.md",
+    "lines": 61,
+    "bytes": 3474,
+    "sha256": "72bda44eac2436e4288bdb4c847dbc6e32deeed3e625ba1890452bd6f08d7c58",
+    "markers": [
+      "- optional disabled `XenoLocalProvider` integration point for a future fine-tuned model"
+    ]
+  },
+  {
+    "path": "SECURITY.md",
+    "lines": 2,
+    "bytes": 110,
+    "sha256": "e9eb42af22de3537981f7a2c0a57bbdcdf966e8d100616f57815a75de8d66406",
+    "markers": []
+  },
+  {
+    "path": "SOURCE_MANIFEST.md",
+    "lines": 248,
+    "bytes": 16951,
+    "sha256": "0d69b29506b0f311a0967e715c2e73c3d3287438f2e67534c94b906f659afec8",
+    "markers": [
+      "- `apps/api/app/ai/providers/mock.py` \u2014 3483 bytes \u2014 `79aa44b17ced0940\u2026`"
+    ]
+  },
+  {
+    "path": "apps/api/.env.example",
+    "lines": 69,
+    "bytes": 1891,
+    "sha256": "8f46d86388bf571da9796bb6929d502ebf2379bd4749b86df68260d3bc0f0660",
+    "markers": [
+      "# AI routing: mock for offline tests; router for real multi-provider operation.",
+      "# Optional future fine-tuned Xeno Math model served behind an OpenAI-compatible API."
+    ]
+  },
+  {
+    "path": "apps/api/Dockerfile",
+    "lines": 7,
+    "bytes": 301,
+    "sha256": "ade61b640bd912ed5ea0edcad567a4d313e26dc5f50292097a701df4542c125f",
+    "markers": []
+  },
+  {
+    "path": "apps/api/alembic.ini",
+    "lines": 31,
+    "bytes": 568,
+    "sha256": "585e75ae1616d5496faa1094a9cc5ec82385d832dc226d89bca4f5632ca51889",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/__init__.py",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "definitions": [],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/ai/__init__.py",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "definitions": [],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/ai/agents/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/ai/batch.py",
+    "lines": 49,
+    "bytes": 1671,
+    "sha256": "37673e5a23378500407d8e1eb6697b14d614901ffc3e46857601c7ff2984dca4",
+    "definitions": [
+      "BatchItem",
+      "structured_batch",
+      "run"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/evaluation/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/ai/guardrails/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/ai/model_registry.py",
+    "lines": 11,
+    "bytes": 556,
+    "sha256": "dcc45e555e64c45c87f8824efd5df79512d24c19fd4f0846fbb2e653d5d34cb6",
+    "definitions": [
+      "load_model_registry"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/model_router.py",
+    "lines": 246,
+    "bytes": 11450,
+    "sha256": "aff76c8dda2c8b20c9effe22df77204cfb0e3f1872119c7eb2ec92acfae54470",
+    "definitions": [
+      "ModelTask",
+      "RouteDecision",
+      "TaskProfile",
+      "ModelRouter",
+      "profile",
+      "_providers",
+      "route",
+      "_provider",
+      "generate_text",
+      "generate_structured",
+      "stream_text",
+      "analyze_multimodal"
+    ],
+    "markers": [
+      "from __future__ import annotations",
+      "from .providers.mock import MockProvider",
+      "if settings.llm_provider == \"mock\":",
+      "return {\"mock\": MockProvider()}",
+      "result[\"mock\"] = MockProvider()",
+      "if \"mock\" in providers and len(providers) == 1:",
+      "return [RouteDecision(task, \"mock\", \"mock\", \"No external provider configured\")]",
+      "model=None if decision.provider == \"mock\" else decision.model,"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/pipelines/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/ai/pipelines/__init__.py",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "definitions": [],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/ai/pipelines/evidence.py",
+    "lines": 85,
+    "bytes": 4009,
+    "sha256": "0726c49ee7e215156699d5d0105db205f101c1e2ac8fb9ac3ee4ed0247dc051e",
+    "definitions": [
+      "extract"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/pipelines/learning.py",
+    "lines": 365,
+    "bytes": 13184,
+    "sha256": "5d5dd5eab1b572b0dc5e9f2b6dbc9635259ea1422c77640df8d8333f1d46f812",
+    "definitions": [
+      "PreparedTurn",
+      "estimate_cost",
+      "log_usage",
+      "recent_history",
+      "_evaluate_pending_diagnostic",
+      "prepare_turn",
+      "_state",
+      "generate_plan_text",
+      "complete_turn",
+      "prompt_for_turn"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/pipelines/topic_analysis.py",
+    "lines": 61,
+    "bytes": 2817,
+    "sha256": "56b43136ae6e26faa9e81dbd6c58a68bff6bcd0ef67e6b958c4af26b0a38bf31",
+    "definitions": [
+      "analyze_topic"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/prompts/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/ai/prompts/__init__.py",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "definitions": [],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/ai/prompts/templates.py",
+    "lines": 112,
+    "bytes": 6163,
+    "sha256": "4a50cf8d3e97b5577c20bfe39381ff509f4ea8b2a6ee5882b90aff05a65d4112",
+    "definitions": [
+      "history_block",
+      "curious_guided_prompt",
+      "curious_synthesis_prompt",
+      "exam_repair_prompt",
+      "exam_direct_prompt",
+      "exam_success_prompt",
+      "rescue_prompt"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/providers/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/ai/providers/__init__.py",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "definitions": [],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/ai/providers/base.py",
+    "lines": 23,
+    "bytes": 853,
+    "sha256": "cf033f0967f5ee4f5eda06fa2f3eaddb471226dc8e9a6dff7328abb548ec29c8",
+    "definitions": [
+      "Generation",
+      "LLMProvider",
+      "generate_text",
+      "generate_structured",
+      "stream_text"
+    ],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/ai/providers/gemini.py",
+    "lines": 315,
+    "bytes": 8691,
+    "sha256": "5112d203f95c40a0df88470d3e02d24cbb3e29591db64c407d2e35cdcc4a4565",
+    "definitions": [
+      "GeminiProvider",
+      "__init__",
+      "_post",
+      "_extract_text",
+      "_usage",
+      "generate_text",
+      "generate_structured",
+      "stream_text",
+      "generate_multimodal"
+    ],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/ai/providers/groq.py",
+    "lines": 178,
+    "bytes": 6716,
+    "sha256": "71189a88382359faa9649125bfaff779e1bb69d14489ce8a905685013bb68871",
+    "definitions": [
+      "GroqProvider",
+      "__init__",
+      "_post",
+      "_usage",
+      "_text",
+      "generate_text",
+      "generate_structured",
+      "stream_text"
+    ],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/ai/providers/mock.py",
+    "lines": 62,
+    "bytes": 3483,
+    "sha256": "79aa44b17ced0940619d80a8a7895ffdd23e448d15fdf45b0e3d9f291ddae7bd",
+    "definitions": [
+      "_default_for_schema",
+      "MockProvider",
+      "generate_text",
+      "generate_structured",
+      "stream_text",
+      "generate_multimodal"
+    ],
+    "markers": [
+      "class MockProvider(LLMProvider):",
+      "text = \"Xeno mock mode is active. The local learner model and state machine are working; configure Groq/Gemini for richer generation.\"",
+      "return Generation(text=text, provider=\"mock\", model=\"mock\")",
+      "data.update({\"mode\": \"curious\", \"confidence\": .55, \"reason\": \"mock fallback\"})",
+      "data.update({\"target\": None, \"confidence\": .0, \"explicit_change\": False, \"reason\": \"mock fallback\"})",
+      "data.update({\"passed\": False, \"score\": .45, \"confidence\": .35, \"misconception_code\": None, \"misconception_category\": \"none\", \"feedback\": \"mock conservative result\"})",
+      "return data, Generation(text=json.dumps(data), provider=\"mock\", model=\"mock\")",
+      "text = f\"[mock multimodal normalization] mime={mime_type}; bytes={len(data_bytes)}. No real content was interpreted in mock mode.\""
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/providers/openai.py",
+    "lines": 85,
+    "bytes": 4609,
+    "sha256": "6fb7e465d18bd088088f35438afe7cd168dd94eee1fc1630296a366a6b5d40fd",
+    "definitions": [
+      "OpenAIProvider",
+      "__init__",
+      "_post",
+      "_text",
+      "generate_text",
+      "generate_structured",
+      "stream_text"
+    ],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/ai/providers/xeno_local.py",
+    "lines": 37,
+    "bytes": 2568,
+    "sha256": "e0b9c589dd7684659591e39d0e452be2ec4c20a8ca8586870438f5619107a72e",
+    "definitions": [
+      "XenoLocalProvider",
+      "_headers",
+      "_url",
+      "generate_text",
+      "generate_structured",
+      "stream_text"
+    ],
+    "markers": [
+      "from __future__ import annotations",
+      "\"\"\"OpenAI-compatible adapter for a future fine-tuned Xeno Math model."
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/service.py",
+    "lines": 32,
+    "bytes": 1019,
+    "sha256": "8481b1cf55cd44213fc4393412e4fb1ccd9d1afc3a21e040cf51f13453475531",
+    "definitions": [
+      "provider",
+      "safety_identifier"
+    ],
+    "markers": [
+      "from .providers.mock import MockProvider",
+      "return MockProvider()"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/structured_outputs/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/ai.py",
+    "lines": 9,
+    "bytes": 745,
+    "sha256": "db797b5cd7abe92866a4897619adfb406f9efd8e6734c17e969d13c948c54037",
+    "definitions": [
+      "build_reply"
+    ],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/api/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/config.py",
+    "lines": 91,
+    "bytes": 3021,
+    "sha256": "99ad4a6a0feea29cb85f2904b1bbe616c154707a73845150e0b7b520b469c391",
+    "definitions": [
+      "Settings",
+      "get_settings",
+      "cors_list"
+    ],
+    "markers": [
+      "# AI routing. `mock` is safe for local/tests without keys. Use `router` in real dev/prod.",
+      "llm_provider: str = \"mock\"  # mock | router | groq | gemini | openai | xeno_local",
+      "# Optional future fine-tuned Xeno Math adapter served behind an OpenAI-compatible API."
+    ]
+  },
+  {
+    "path": "apps/api/app/database.py",
+    "lines": 16,
+    "bytes": 540,
+    "sha256": "e5d42dbdb7c8139e78affc0f214f998712d3a023b98505aecd81f16024aea25d",
+    "definitions": [
+      "get_db"
+    ],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/diagnostics/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/diagnostics/__init__.py",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "definitions": [],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/diagnostics/engine.py",
+    "lines": 120,
+    "bytes": 4648,
+    "sha256": "59a464c584b8296b6f6182f8f21fa4e75c0e631bf45f8402af067d2dfdaa3116",
+    "definitions": [
+      "fingerprint",
+      "recently_asked_concepts",
+      "recently_passed_concepts",
+      "select_question",
+      "create_attempt",
+      "pending_attempt",
+      "resolve_attempt"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/diagnostics/evaluator.py",
+    "lines": 76,
+    "bytes": 3392,
+    "sha256": "34ebcf5d1effeb18977837f327dc873062f8dc19c324f61e8baa0157d952f9fb",
+    "definitions": [
+      "Evaluation",
+      "evaluate_diagnostic"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/diagnostics/question_bank.py",
+    "lines": 204,
+    "bytes": 20270,
+    "sha256": "e5c6c47b36f90f92bef07ab6b204ba8ecf4c50abec198a687ed5568b4014360d",
+    "definitions": [
+      "DiagnosticSpec",
+      "add",
+      "get_spec"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/evaluation/__init__.py",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "definitions": [],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/events/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/events/__init__.py",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "definitions": [],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/knowledge/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/knowledge.py",
+    "lines": 498,
+    "bytes": 33007,
+    "sha256": "7209d6718dbe93614538a5caa9591309fa401ea4fb65d3c362ff4b0cb2170ae6",
+    "definitions": [
+      "SkillMeta",
+      "_s",
+      "normalize",
+      "explicit_target_change",
+      "ancestors",
+      "descendants_map",
+      "prerequisite_distance",
+      "rank_gaps",
+      "minimal_gap_set",
+      "root_gap",
+      "foundational_frontier"
+    ],
+    "markers": [
+      "from __future__ import annotations",
+      "_s(\"place-value\", \"Place Value\", \"arithmetic\", .12, (\"number-sense\",), misconceptions=(\"place-value-position\", \"zero-placeholder\")),"
+    ]
+  },
+  {
+    "path": "apps/api/app/learner/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/learner/__init__.py",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "definitions": [],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/learner/evidence_engine.py",
+    "lines": 181,
+    "bytes": 6166,
+    "sha256": "afa4e59646a9fe9a1f70d8289059f8adcb1966f035423121abf614c9c1ae23a4",
+    "definitions": [
+      "_row",
+      "apply_evidence",
+      "apply_diagnostic_result",
+      "concept_status",
+      "concept_passed",
+      "mastery_maps",
+      "record_misconception"
+    ],
+    "markers": [
+      "from __future__ import annotations",
+      "# Conservative Bayesian-like heuristic: stronger evidence matters more as"
+    ]
+  },
+  {
+    "path": "apps/api/app/learner/session_state.py",
+    "lines": 111,
+    "bytes": 3519,
+    "sha256": "9137a3e0663e5fec13d8156a50619d4821dad969e9d864caface134f47d17815",
+    "definitions": [
+      "default_phase",
+      "read_session_data",
+      "write_session_data",
+      "reset_mode_state",
+      "get_or_create_profile",
+      "update_engagement",
+      "panic_score"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/main.py",
+    "lines": 565,
+    "bytes": 24885,
+    "sha256": "96e4e040c675eaf845c312dcf75475da54fd7a23527145a52226620560126b8b",
+    "definitions": [
+      "seed_curriculum",
+      "security_headers",
+      "health",
+      "ready",
+      "set_refresh_cookie",
+      "issue_refresh",
+      "create_email_token",
+      "register",
+      "login",
+      "refresh",
+      "logout",
+      "me",
+      "verify_email",
+      "reset_request",
+      "reset_confirm",
+      "delete_account",
+      "_chat_payload",
+      "chat",
+      "chat_stream",
+      "chat_multimodal",
+      "conversations",
+      "conversation_detail",
+      "switch_mode",
+      "session_report",
+      "evidence",
+      "math_verify",
+      "proof_verify",
+      "proof_capabilities",
+      "knowledge_map",
+      "progress",
+      "training_opt_in",
+      "model_registry",
+      "model_routes",
+      "admin_usage",
+      "generate"
+    ],
+    "markers": [
+      "\"\"\"Read-only registry for future fine-tuned Xeno Math adapters.\"\"\""
+    ]
+  },
+  {
+    "path": "apps/api/app/math/__init__.py",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "definitions": [],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/math/verifier.py",
+    "lines": 220,
+    "bytes": 8877,
+    "sha256": "b6b7a6bbb9aed6c1a4d205e98e05bfd78dc4de0e4339471450b1b25c4c279134",
+    "definitions": [
+      "VerificationResult",
+      "_clean",
+      "_local_dict",
+      "_expr",
+      "_relational",
+      "_equivalent_expr",
+      "_split_solution_tokens",
+      "_solution_set",
+      "_equivalent_relational",
+      "_proof_step_equivalence",
+      "verify_math",
+      "to_dict"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/middleware/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/models.py",
+    "lines": 245,
+    "bytes": 12909,
+    "sha256": "16244a4fd7b3807a7b31ee9bac3429c3707c06cacf51dd6b7c9cbd990373741a",
+    "definitions": [
+      "User",
+      "RefreshToken",
+      "EmailToken",
+      "Concept",
+      "Prerequisite",
+      "Mastery",
+      "LearnerProfile",
+      "Conversation",
+      "Message",
+      "Evidence",
+      "DiagnosticQuestion",
+      "DiagnosticAttempt",
+      "MisconceptionProfile",
+      "InterventionRecord",
+      "LearningEvent",
+      "ApiUsage",
+      "TrainingExample"
+    ],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/modes/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/modes/__init__.py",
+    "lines": 11,
+    "bytes": 270,
+    "sha256": "3aff56751ce51e6c3ce07a627cee05917d48fbde895e60685f02bd8c7ccbbb81",
+    "definitions": [],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/modes/base.py",
+    "lines": 47,
+    "bytes": 1159,
+    "sha256": "af829ee1ad91b076ef375585605386b32ca7cb03328b105b1223561effbb766b",
+    "definitions": [
+      "TurnContext",
+      "TurnPlan",
+      "BaseEngine",
+      "needs_generation",
+      "plan"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/modes/curious.py",
+    "lines": 241,
+    "bytes": 11171,
+    "sha256": "660ab8db7aa2f2a7834318218e76f5089db7f68a0479a4e68fe11ab6b67e9faf",
+    "definitions": [
+      "CuriousEngine",
+      "_ranked",
+      "_misconception_text",
+      "_ask_diagnostic",
+      "plan"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/modes/exam.py",
+    "lines": 136,
+    "bytes": 7063,
+    "sha256": "c1d43b5befa2d50a243585772b36bfb08e22e094618d90bcb9235103641be330",
+    "definitions": [
+      "ExamEngine",
+      "_critical_gap",
+      "plan"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/modes/rescue.py",
+    "lines": 36,
+    "bytes": 1212,
+    "sha256": "997bf4e64fbfbdfc671398c5ec43f66be55244068b02fcecbb3567e1d7cccca9",
+    "definitions": [
+      "RescueEngine",
+      "plan"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/observability/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/observability/__init__.py",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "definitions": [],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/observability/setup.py",
+    "lines": 12,
+    "bytes": 516,
+    "sha256": "567b9cff79093b93f1dddfaee8b7b39eb54ebc871b01b311cf9b1a702cdd8ca6",
+    "definitions": [
+      "setup_observability"
+    ],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/proofs/__init__.py",
+    "lines": 3,
+    "bytes": 64,
+    "sha256": "5421d7d5aac43723cc137998c060527500491fb7810ccdced18fc011b79c9bfd",
+    "definitions": [],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/proofs/base.py",
+    "lines": 30,
+    "bytes": 642,
+    "sha256": "b4d3310bb49c465db089e070dc698ae89d87bfa1e58966cc1e91474c31134fd8",
+    "definitions": [
+      "ProofVerificationResult",
+      "ProofAdapter",
+      "to_dict",
+      "available",
+      "verify"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/proofs/lean_adapter.py",
+    "lines": 69,
+    "bytes": 3169,
+    "sha256": "cd988fbc5b2fab34d1c0a15db41a7b3d8e84ea8b01af9b19b9fcf34508022367",
+    "definitions": [
+      "LeanCLIAdapter",
+      "__init__",
+      "available",
+      "verify"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/proofs/service.py",
+    "lines": 31,
+    "bytes": 1286,
+    "sha256": "1dd865eb2f782a7a9c0fef2f587cdc4c6f95e08d7e4175b8ee070b0d1290ae03",
+    "definitions": [
+      "ProofService",
+      "__init__",
+      "capabilities",
+      "verify"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/proofs/sympy_adapter.py",
+    "lines": 33,
+    "bytes": 1261,
+    "sha256": "affe32605175273bef911d16fa18b874aff4c5e8f725ede86dd60b509b4b060a",
+    "definitions": [
+      "SymPyDerivationAdapter",
+      "available",
+      "verify"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/recommendation/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/repositories/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/routing/__init__.py",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "definitions": [],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/routing/intent.py",
+    "lines": 121,
+    "bytes": 4338,
+    "sha256": "b2605746e9471aea5fd7f837375d5ebc204f4c0fb243579aa7fd7a62eee41b97",
+    "definitions": [
+      "ModeIntent",
+      "TargetIntent",
+      "deterministic_mode",
+      "classify_mode",
+      "detect_target"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/routing/mode_router.py",
+    "lines": 126,
+    "bytes": 5379,
+    "sha256": "7b7e14b16b72e507892dbfff9d6eb4130c578dcb95e253a5c29cb21302e8b6af",
+    "definitions": [
+      "RoutingOutcome",
+      "resolve_route"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/schemas.py",
+    "lines": 95,
+    "bytes": 2654,
+    "sha256": "7fcf20dfdbce3e968b6c17ac06f40d265caaa492c8d2308dbb6b1e1cde50f092",
+    "definitions": [
+      "RegisterIn",
+      "LoginIn",
+      "TokenOut",
+      "ResetRequestIn",
+      "ResetConfirmIn",
+      "ChatIn",
+      "EvidenceSignal",
+      "EvidenceExtraction",
+      "EvidenceIn",
+      "ModeSwitchIn",
+      "TrainingOptIn",
+      "MathVerifyIn",
+      "ProofVerifyIn"
+    ],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/security/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/security.py",
+    "lines": 71,
+    "bytes": 3571,
+    "sha256": "0dedef43f1775bc146678429fbadeb65917a5d788c06d47b112152ad78af102a",
+    "definitions": [
+      "_b64",
+      "_unb64",
+      "hash_password",
+      "verify_password",
+      "create_access_token",
+      "new_opaque_token",
+      "token_hash",
+      "decode_user_id",
+      "current_user",
+      "current_user_or_demo"
+    ],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/services/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/services/__init__.py",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "definitions": [],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/services/email_service.py",
+    "lines": 11,
+    "bytes": 598,
+    "sha256": "c88889d03984e28cd49b6d6bf4d6ed6cb1d4e79a2e1dbba13c5a7d8dddb75220",
+    "definitions": [
+      "send_email"
+    ],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/services/rate_limit.py",
+    "lines": 53,
+    "bytes": 1671,
+    "sha256": "ccc0d6955d469725312cee8af558c24b7dffaefc5e715c4f0f4ef692d88db055",
+    "definitions": [
+      "_memory_allow",
+      "check_rate_limit"
+    ],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/training/__init__.py",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "definitions": [],
+    "markers": []
+  },
+  {
+    "path": "apps/api/app/training/quality.py",
+    "lines": 32,
+    "bytes": 987,
+    "sha256": "55193055586e2a0e4474e10a01c644f59ce7b8b7ea0cf18f8394fd154823bd8e",
+    "definitions": [
+      "quality_score",
+      "deidentify",
+      "repl"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "apps/api/app/utils/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/migrations/env.py",
+    "lines": 32,
+    "bytes": 1154,
+    "sha256": "a1f0e93fa97337499077ee6bd4f2246903d4c5d60d314c744aaf2cf2401bce13",
+    "definitions": [
+      "run_migrations_offline",
+      "run_migrations_online"
+    ],
+    "markers": []
+  },
+  {
+    "path": "apps/api/migrations/script.py.mako",
+    "lines": 18,
+    "bytes": 587,
+    "sha256": "ea9f5cea8524b28e1cdb01f0cb7a8f0d71c2194eb6c5f5c13f13f2d747bc16fc",
+    "markers": []
+  },
+  {
+    "path": "apps/api/migrations/versions/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "apps/api/migrations/versions/6aef807fc1ec_initial_production_schema.py",
+    "lines": 213,
+    "bytes": 12754,
+    "sha256": "887155bef90e9e1f549b6c0fb03228a085a750f0b2c34a948fd3862568f96d91",
+    "definitions": [
+      "upgrade",
+      "downgrade"
+    ],
+    "markers": []
+  },
+  {
+    "path": "apps/api/migrations/versions/9f1a2b3c4d5e_multi_engine_learning_state.py",
+    "lines": 147,
+    "bytes": 9632,
+    "sha256": "1e40eb90eb742c80115cbfaf42fd621c07c2bfe64c7ef8eeca5ddecd5413a089",
+    "definitions": [
+      "upgrade",
+      "downgrade"
+    ],
+    "markers": []
+  },
+  {
+    "path": "apps/api/pyproject.toml",
+    "lines": 2,
+    "bytes": 43,
+    "sha256": "e5b863c57d04168eb7ad14f8eba360552ec26426320190664fda13f12426b5d5",
+    "markers": []
+  },
+  {
+    "path": "apps/api/requirements.txt",
+    "lines": 14,
+    "bytes": 275,
+    "sha256": "b63f706bf9fcf6377b14d654cda6c9f7ef700f51cca9cb3498b4810a772db67d",
+    "markers": []
+  },
+  {
+    "path": "apps/web/.env.example",
+    "lines": 11,
+    "bytes": 441,
+    "sha256": "1f14590f5e8e5f91433d0a0ee122828eb992ebf34d71f5cffda02f48fca9b480",
+    "markers": []
+  },
+  {
+    "path": "apps/web/.npmrc",
+    "lines": 3,
+    "bytes": 39,
+    "sha256": "ae37c40c64d0a0e8526b5087ee3177db4ff43daeccf7db2a07ac90949ddc5fc9",
+    "markers": []
+  },
+  {
+    "path": "apps/web/Dockerfile",
+    "lines": 16,
+    "bytes": 498,
+    "sha256": "48bd21b94932585d7638afe0bbb9d6f6e0b104f4d399439164a2f75d19256d45",
+    "markers": []
+  },
+  {
+    "path": "apps/web/README.md",
+    "lines": 23,
+    "bytes": 931,
+    "sha256": "ec7a1ee6f30f484b1e2462ab706e6e9cc5c38359be24af4fe35ee0c4d9cf5d5a",
+    "markers": []
+  },
+  {
+    "path": "apps/web/eslint.config.js",
+    "lines": 1,
+    "bytes": 19,
+    "sha256": "d7076912d1c9786ca76231a2a77cef475b7fafbe4950a8ecc430af171422993c",
+    "markers": []
+  },
+  {
+    "path": "apps/web/index.html",
+    "lines": 1,
+    "bytes": 305,
+    "sha256": "a994040d1fe2685d7c745cb7ab8745065fcb0263f0700e08d92505e77bf11474",
+    "markers": []
+  },
+  {
+    "path": "apps/web/nginx.conf",
+    "lines": 8,
+    "bytes": 245,
+    "sha256": "98b7fe1fe2e86b5dc69fd2e1d9f10f2c5f0babb488d4f9e1c5011216191f9d4c",
+    "markers": []
+  },
+  {
+    "path": "apps/web/package-lock.json",
+    "lines": 4277,
+    "bytes": 147210,
+    "sha256": "084ad6e46274498d64a016f06020cbc96d13031c17dc7a05aa79fae8db409f77",
+    "markers": [
+      "\"node_modules/@vitest/mocker\": {",
+      "\"resolved\": \"https://registry.npmjs.org/@vitest/mocker/-/mocker-2.1.5.tgz\",",
+      "\"@vitest/mocker\": \"2.1.5\","
+    ]
+  },
+  {
+    "path": "apps/web/package.json",
+    "lines": 28,
+    "bytes": 592,
+    "sha256": "ba68e89063def200faca3f2f88829c3c01091c0b8c638052d2b2eb1b7e0608b7",
+    "markers": []
+  },
+  {
+    "path": "apps/web/repair-and-run.ps1",
+    "lines": 11,
+    "bytes": 510,
+    "sha256": "06912416acd9e6ecc7712bfd1860ab5776a2ae168bf1f074196476c6f10dd5e9",
+    "markers": []
+  },
+  {
+    "path": "apps/web/src/App.jsx",
+    "lines": 51,
+    "bytes": 31598,
+    "sha256": "4ccdbcc88460515796aedb8511a2ea7688ba56a0f8a987ba29c7d8600f45cb76",
+    "markers": [
+      "function LoginPage({onAuth}){const {toast}=useToast();const nav=useNavigate();const [email,setEmail]=useState('');const [password,setPassword]=useState('');const [show,setShow]=use",
+      "function RegisterPage({onAuth}){const {toast}=useToast();const nav=useNavigate();const [email,setEmail]=useState('');const [password,setPassword]=useState('');const [confirm,setCon",
+      "function ForgotPage(){const {toast}=useToast();const [email,setEmail]=useState('');const [sent,setSent]=useState(false);const [busy,setBusy]=useState(false);async function submit(e",
+      "function Shell({theme,setTheme,user,onLogout,children}){const [cmd,setCmd]=useState(false);const [collapsed,setCollapsed]=useState(()=>localStorage.getItem('xeno-sidebar')==='colla",
+      "function Learn({user}){const {toast}=useToast();const [text,setText]=useState('');const [messages,setMessages]=useState([{role:'xeno',text:\"Tell me where the confusion begins. I\u2019ll"
+    ]
+  },
+  {
+    "path": "apps/web/src/components/learning/MultimodalDock.jsx",
+    "lines": 12,
+    "bytes": 1166,
+    "sha256": "f1e5116a28c853746a5680282b592282dff4ddf1096c83d22678f6f2212bfce2",
+    "markers": [
+      "<div className=\"attachment-ready\"><span><Image size={14}/><b>{file.name}</b><small>{Math.ceil(file.size/1024)} KB</small></span><input value={caption} onChange={e=>setCaption(e.tar"
+    ]
+  },
+  {
+    "path": "apps/web/src/components/learning/SessionRail.jsx",
+    "lines": 16,
+    "bytes": 968,
+    "sha256": "3d3c246d196fc248e928f7bfa134d3a6e07e438e7c7cbcd67f5e186e07aedf95",
+    "markers": []
+  },
+  {
+    "path": "apps/web/src/components/ui/AmbientFx.jsx",
+    "lines": 12,
+    "bytes": 1628,
+    "sha256": "9c19878887df281fc7358dc8f449c3a09cdae4d2fbc8bc7f5b8250501ef85fdb",
+    "markers": []
+  },
+  {
+    "path": "apps/web/src/components/ui/Charts.jsx",
+    "lines": 26,
+    "bytes": 3162,
+    "sha256": "dcc82ff4e8daea8855a21179efe4a45702435a2874d2dcbe913b0eac9ac82795",
+    "markers": []
+  },
+  {
+    "path": "apps/web/src/components/ui/Skeleton.jsx",
+    "lines": 3,
+    "bytes": 332,
+    "sha256": "aee679c21016a6657196f801e4018de49d2be614d86bffa2c3d056002cdea451",
+    "markers": []
+  },
+  {
+    "path": "apps/web/src/components/ui/Toast.jsx",
+    "lines": 24,
+    "bytes": 1515,
+    "sha256": "0729b34908d2d69ae315b457ed207456e94b3eb5e075a3eea379539313dd7260",
+    "markers": []
+  },
+  {
+    "path": "apps/web/src/components/xeno-cat/XenoCat.jsx",
+    "lines": 50,
+    "bytes": 4740,
+    "sha256": "38df17ae5d283ea663d3100d4c036b3a841ff044b8127edcf9be597ca0bb5e28",
+    "markers": []
+  },
+  {
+    "path": "apps/web/src/lib/api.js",
+    "lines": 77,
+    "bytes": 4050,
+    "sha256": "47bd700c0c7bbb15003d205c81ed1fd8c6cb85bea36a8d5ec6b6600345bd9b97",
+    "markers": []
+  },
+  {
+    "path": "apps/web/src/main.jsx",
+    "lines": 7,
+    "bytes": 395,
+    "sha256": "ba32b8942227937b5119b0d55656e3d3337fd6d7c4b547e8778fe7e2e4cc7d00",
+    "markers": []
+  },
+  {
+    "path": "apps/web/src/pages/DiagnosticsPage.jsx",
+    "lines": 4,
+    "bytes": 1609,
+    "sha256": "c157595d4a0f5fe2599acd96ca783891f037ce357616a90b71cd788df9f9759b",
+    "markers": [
+      "export default function DiagnosticsPage(){const [id,setId]=useState('');const [report,setReport]=useState(null);const [routes,setRoutes]=useState(null);const [err,setErr]=useState("
+    ]
+  },
+  {
+    "path": "apps/web/src/pages/KnowledgeMapPage.jsx",
+    "lines": 14,
+    "bytes": 3379,
+    "sha256": "e4a9de0d3d57c443c15330c85ad2e933ea57c724cc5728a2516e9cc521a33f1c",
+    "markers": [
+      "<div className=\"map-toolbar glass-panel\"><div className=\"search-box\"><Search size={16}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder=\"Search concepts\u2026\"/>"
+    ]
+  },
+  {
+    "path": "apps/web/src/pages/ProgressPage.jsx",
+    "lines": 24,
+    "bytes": 3967,
+    "sha256": "e400a6544fa9d61658dfeab24b21a275a36bc569312a4531f48505fcd332f4c6",
+    "markers": []
+  },
+  {
+    "path": "apps/web/src/pages/ProofLabPage.jsx",
+    "lines": 11,
+    "bytes": 2420,
+    "sha256": "86d7d8dd8d887f81e140315f1e1b7d41879525b7e5ee3847e490f5cb2e2ab925",
+    "markers": [
+      "<div className=\"proof-grid\"><article className=\"proof-editor gold-glass\"><label>Theorem / expected statement<textarea value={theorem} onChange={e=>setTheorem(e.target.value)} place"
+    ]
+  },
+  {
+    "path": "apps/web/src/store/xenoSession.js",
+    "lines": 11,
+    "bytes": 905,
+    "sha256": "fffb3b052053d3323e8c6aaba30c96aa700b583c8e39fce88b44fd73dd42b2c0",
+    "markers": []
+  },
+  {
+    "path": "apps/web/src/styles/globals.css",
+    "lines": 33,
+    "bytes": 45387,
+    "sha256": "a7f5ddf2669719d2d666caf4debb968e4eec2a3ca10abe0bb28677397e418071",
+    "markers": [
+      ".learn-luxe{max-width:1240px;margin:auto;padding:48px 42px 150px}.hero-grid{min-height:310px;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.45fr);align-items:cen"
+    ]
+  },
+  {
+    "path": "apps/web/vite.config.js",
+    "lines": 3,
+    "bytes": 129,
+    "sha256": "1ee9d3a23d6a8411600f5353ff975952efae0ddb9ed357e4b86f29e7104bd162",
+    "markers": []
+  },
+  {
+    "path": "apps/worker/Dockerfile",
+    "lines": 6,
+    "bytes": 189,
+    "sha256": "2c7ea814bfb7fe6c827fa9414d9afb7853b48533eaa6a22fae418488a859cd27",
+    "markers": []
+  },
+  {
+    "path": "apps/worker/requirements.txt",
+    "lines": 1,
+    "bytes": 13,
+    "sha256": "cf63e15a5e3510804ce009f586fbe7e72b96a35ea87d970ac8295869e57ce7e8",
+    "markers": []
+  },
+  {
+    "path": "apps/worker/worker/main.py",
+    "lines": 28,
+    "bytes": 705,
+    "sha256": "ced061e1ae015a7c96b4618a2ed4c44440c58e4a2d6270e3393e77de30bf9d06",
+    "definitions": [
+      "handle",
+      "main"
+    ],
+    "markers": []
+  },
+  {
+    "path": "apps/worker/worker/tasks/.gitkeep",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markers": []
+  },
+  {
+    "path": "benchmarks/ANNOTATION_GUIDE.md",
+    "lines": 7,
+    "bytes": 937,
+    "sha256": "87f4409d2f7444c2e939b370d1855078e047f9c811e1beee9bc42ea7e4169585",
+    "markers": [
+      "The bundled benchmark is a **seed engineering benchmark**. Difficulty values and error patterns are provisional and are deliberately marked `pending_human_review`. Do not describe "
+    ]
+  },
+  {
+    "path": "benchmarks/annotation_template.csv",
+    "lines": 2,
+    "bytes": 123,
+    "sha256": "4451b06e1f5fa8b93bd20ba6ed7b8198411481e1e1bef1bd2c97a401f59c52a3",
+    "markers": []
+  },
+  {
+    "path": "benchmarks/baseline.json",
+    "lines": 9,
+    "bytes": 275,
+    "sha256": "4e0d1f5532321f2dec1ba3b6fad975ecb34b6671a10dc3a509f5889d12225487",
+    "markers": []
+  },
+  {
+    "path": "benchmarks/latest-report.json",
+    "lines": 36,
+    "bytes": 837,
+    "sha256": "75c4693dfd48d010e1bc7f57c15f437404ec51d63e1c71976a812ca109d45294",
+    "markers": []
+  },
+  {
+    "path": "benchmarks/local-latest-report.json",
+    "lines": 44,
+    "bytes": 1077,
+    "sha256": "ef08bdf64f716494ba43b20509e0384527d5ff704e5af1dad6ac6606dda335c5",
+    "markers": []
+  },
+  {
+    "path": "benchmarks/proof-latest-report.json",
+    "lines": 55,
+    "bytes": 1145,
+    "sha256": "c21504380cf683db38b7112473f220887752c5f0eda0c9d249f595cc76c21b1b",
+    "markers": []
+  },
+  {
+    "path": "benchmarks/proof-v3-latest-report.json",
+    "lines": 55,
+    "bytes": 1092,
+    "sha256": "19f3bbb6379c8abb4f55a730e496410da80fdc6d56f93cc2dad8b2d27d881841",
+    "markers": []
+  },
+  {
+    "path": "benchmarks/proof-v3.1-latest-report.json",
+    "lines": 55,
+    "bytes": 1092,
+    "sha256": "19f3bbb6379c8abb4f55a730e496410da80fdc6d56f93cc2dad8b2d27d881841",
+    "markers": []
+  },
+  {
+    "path": "benchmarks/proof_v1.jsonl",
+    "lines": 6,
+    "bytes": 929,
+    "sha256": "fe8469af08c4b80f9af783e272bd6a48f0cd4e66b5dc2969db5c96d8a97dba55",
+    "markers": [
+      "{\"id\":\"proof-alg-001\",\"adapter\":\"sympy\",\"theorem\":\"x=3\",\"proof\":\"2*x + 4 = 10\\n2*x = 6\\nx = 3\",\"expected_pass\":true,\"annotation_status\":\"pending_human_review\"}",
+      "{\"id\":\"proof-alg-002\",\"adapter\":\"sympy\",\"theorem\":\"x=3\",\"proof\":\"2*x + 4 = 10\\n2*x = 14\\nx = 7\",\"expected_pass\":false,\"annotation_status\":\"pending_human_review\"}",
+      "{\"id\":\"proof-alg-003\",\"adapter\":\"sympy\",\"theorem\":\"x=5\",\"proof\":\"3*x + 5 = 20\\n3*x = 15\\nx = 5\",\"expected_pass\":true,\"annotation_status\":\"pending_human_review\"}",
+      "{\"id\":\"proof-alg-004\",\"adapter\":\"sympy\",\"theorem\":\"x=5\",\"proof\":\"3*x + 5 = 20\\n3*x = 30\\nx = 10\",\"expected_pass\":false,\"annotation_status\":\"pending_human_review\"}",
+      "{\"id\":\"proof-expr-001\",\"adapter\":\"sympy\",\"theorem\":\"2*x\",\"proof\":\"x+x\\n2*x\",\"expected_pass\":true,\"annotation_status\":\"pending_human_review\"}",
+      "{\"id\":\"proof-expr-002\",\"adapter\":\"sympy\",\"theorem\":\"2*x\",\"proof\":\"x+x\\n3*x\",\"expected_pass\":false,\"annotation_status\":\"pending_human_review\"}"
+    ]
+  },
+  {
+    "path": "benchmarks/v2-latest-report.json",
+    "lines": 44,
+    "bytes": 1034,
+    "sha256": "8d9c65fff7ea2b005f0fef983b4689ff9989867576d85cc5ed52a91157995844",
+    "markers": []
+  },
+  {
+    "path": "benchmarks/v3-latest-report.json",
+    "lines": 44,
+    "bytes": 1034,
+    "sha256": "8d9c65fff7ea2b005f0fef983b4689ff9989867576d85cc5ed52a91157995844",
+    "markers": []
+  },
+  {
+    "path": "benchmarks/v3.1-latest-report.json",
+    "lines": 44,
+    "bytes": 1034,
+    "sha256": "8d9c65fff7ea2b005f0fef983b4689ff9989867576d85cc5ed52a91157995844",
+    "markers": []
+  },
+  {
+    "path": "benchmarks/xeno_math_v1.jsonl",
+    "lines": 23,
+    "bytes": 7053,
+    "sha256": "847d5dc8656d1afe3fcc09b6a4ecd5548b3bb135cfc554f7b0729a7064351849",
+    "markers": [
+      "{\"id\":\"arith-001\",\"domain\":\"arithmetic\",\"skill\":\"place-value\",\"prompt\":\"In 6,042, what value does the digit 6 represent?\",\"expected\":\"6000\",\"kind\":\"numeric\",\"difficulty_rating\":1.2",
+      "{\"id\":\"arith-002\",\"domain\":\"arithmetic\",\"skill\":\"integer-addition\",\"prompt\":\"Compute -7 + 12.\",\"expected\":\"5\",\"kind\":\"numeric\",\"difficulty_rating\":1.8,\"common_error_patterns\":[\"add",
+      "{\"id\":\"arith-003\",\"domain\":\"arithmetic\",\"skill\":\"fraction-addition\",\"prompt\":\"Compute 2/3 + 1/6.\",\"expected\":\"5/6\",\"kind\":\"expression\",\"difficulty_rating\":2.3,\"common_error_pattern",
+      "{\"id\":\"arith-004\",\"domain\":\"arithmetic\",\"skill\":\"order-of-operations\",\"prompt\":\"Evaluate 4 + 2*5.\",\"expected\":\"14\",\"kind\":\"numeric\",\"difficulty_rating\":1.7,\"common_error_patterns\":",
+      "{\"id\":\"arith-005\",\"domain\":\"arithmetic\",\"skill\":\"percentages\",\"prompt\":\"What is 25% of 80?\",\"expected\":\"20\",\"kind\":\"numeric\",\"difficulty_rating\":2.0,\"common_error_patterns\":[\"treat",
+      "{\"id\":\"alg-001\",\"domain\":\"algebra\",\"skill\":\"linear-equations\",\"prompt\":\"Solve 3x+5=20.\",\"expected\":\"x=5\",\"kind\":\"equation\",\"difficulty_rating\":2.1,\"common_error_patterns\":[\"inverse",
+      "{\"id\":\"alg-002\",\"domain\":\"algebra\",\"skill\":\"distributive-property\",\"prompt\":\"Expand 4(x-3).\",\"expected\":\"4*x-12\",\"kind\":\"expression\",\"difficulty_rating\":2.0,\"common_error_patterns\"",
+      "{\"id\":\"alg-003\",\"domain\":\"algebra\",\"skill\":\"combine-like-terms\",\"prompt\":\"Simplify 7x-2x+3.\",\"expected\":\"5*x+3\",\"kind\":\"expression\",\"difficulty_rating\":2.0,\"common_error_patterns\":"
+    ]
+  },
+  {
+    "path": "benchmarks/xeno_math_v2.jsonl",
+    "lines": 140,
+    "bytes": 47255,
+    "sha256": "960ae38eaad085b5de7e5f716d721afa1494c0330637f8f7fae8dc6066962940",
+    "markers": [
+      "{\"id\": \"diag-pv-1\", \"domain\": \"arithmetic\", \"skill\": \"place-value\", \"prompt\": \"In 407, what value does the digit 4 represent?\", \"expected\": \"400\", \"kind\": \"numeric\", \"difficulty_ra",
+      "{\"id\": \"diag-pv-2\", \"domain\": \"arithmetic\", \"skill\": \"place-value\", \"prompt\": \"In 3,052, what value does the digit 5 represent?\", \"expected\": \"50\", \"kind\": \"numeric\", \"difficulty_r",
+      "{\"id\": \"diag-add-1\", \"domain\": \"arithmetic\", \"skill\": \"addition\", \"prompt\": \"What is 38 + 27?\", \"expected\": \"65\", \"kind\": \"numeric\", \"difficulty_rating\": 2.0, \"common_error_pattern",
+      "{\"id\": \"diag-sub-1\", \"domain\": \"arithmetic\", \"skill\": \"subtraction\", \"prompt\": \"What is 402 - 187?\", \"expected\": \"215\", \"kind\": \"numeric\", \"difficulty_rating\": 2.6, \"common_error_p",
+      "{\"id\": \"diag-mul-1\", \"domain\": \"arithmetic\", \"skill\": \"multiplication\", \"prompt\": \"What is 14 \u00d7 8?\", \"expected\": \"112\", \"kind\": \"numeric\", \"difficulty_rating\": 2.2, \"common_error_p",
+      "{\"id\": \"diag-div-1\", \"domain\": \"arithmetic\", \"skill\": \"division\", \"prompt\": \"What is 84 \u00f7 7?\", \"expected\": \"12\", \"kind\": \"numeric\", \"difficulty_rating\": 2.2, \"common_error_patterns",
+      "{\"id\": \"diag-neg-1\", \"domain\": \"arithmetic\", \"skill\": \"negative-numbers\", \"prompt\": \"Which is larger: -3 or -8?\", \"expected\": \"-3\", \"kind\": \"numeric\", \"difficulty_rating\": 2.2, \"co",
+      "{\"id\": \"diag-intadd-1\", \"domain\": \"arithmetic\", \"skill\": \"integer-addition\", \"prompt\": \"What is -4 + 7?\", \"expected\": \"3\", \"kind\": \"numeric\", \"difficulty_rating\": 2.6, \"common_erro"
+    ]
+  },
+  {
+    "path": "deployment/healthcheck.sh",
+    "lines": 3,
+    "bytes": 78,
+    "sha256": "8853ed3083e5145ecf076c980faf95715146b5112879bfe358e255ba06f45bc5",
+    "markers": []
+  },
+  {
+    "path": "deployment/migrate.sh",
+    "lines": 4,
+    "bytes": 59,
+    "sha256": "9a295a5f5f255273f7b2c9c3624bc6087d81606b01b44d388f6f677fc1deff78",
+    "markers": []
+  },
+  {
+    "path": "deployment/rollback.sh",
+    "lines": 2,
+    "bytes": 104,
+    "sha256": "5f709484db976dd2677770bcae6f17856869e757cf04d0119a867a67db8d1e11",
+    "markers": []
+  },
+  {
+    "path": "deployment/smoke-test.sh",
+    "lines": 3,
+    "bytes": 79,
+    "sha256": "5c7486069ccb4b3406d7304517acedfd42208c993b35c584226bc1cac9c22e9a",
+    "markers": []
+  },
+  {
+    "path": "docker-compose.backend.yml",
+    "lines": 61,
+    "bytes": 1896,
+    "sha256": "b1bbd6175927398c07ef079716e2f24ef7118c76b61d82f6fd91d5e4e425526b",
+    "markers": [
+      "LLM_PROVIDER: ${LLM_PROVIDER:-mock}"
+    ]
+  },
+  {
+    "path": "docker-compose.yml",
+    "lines": 43,
+    "bytes": 1194,
+    "sha256": "465ac7c6253a84b9039447e3aebffd3e23119045e269d29399a744746d44fcd3",
+    "markers": [
+      "LLM_PROVIDER: mock"
+    ]
+  },
+  {
+    "path": "docs/API_CONTRACT.md",
+    "lines": 264,
+    "bytes": 7799,
+    "sha256": "efc5b4cf3acf2325a51747c699512db6003a875d1a2dee0e221ca132f5c98f25",
+    "markers": []
+  },
+  {
+    "path": "docs/API_KEYS_AND_LIVE_TESTING.md",
+    "lines": 60,
+    "bytes": 2394,
+    "sha256": "651c7ae0cb6e1998f4e67e4df14cc439f28fb61daa4e972931545690ed4553ed",
+    "markers": []
+  },
+  {
+    "path": "docs/ARCHITECTURE.md",
+    "lines": 140,
+    "bytes": 7470,
+    "sha256": "83a918953fce3ed7098ad27c3c0b02cfde3b99364245a9dae8badfe429c7dc84",
+    "markers": [
+      "**Redis:** rate-limit counters and future ephemeral coordination/caching. Redis is not the source of truth for long-term learner mastery."
+    ]
+  },
+  {
+    "path": "docs/ARCHITECTURE_V3.md",
+    "lines": 53,
+    "bytes": 3922,
+    "sha256": "f5cd790e33fdd11aaa71267dc7edf57cb9c728c644b62bbeceaf7cce151a03f7",
+    "markers": [
+      "\u2502         optional future Xeno Math adapter         \u2502"
+    ]
+  },
+  {
+    "path": "docs/DEPLOYMENT_V3.md",
+    "lines": 18,
+    "bytes": 970,
+    "sha256": "5f60cc80c671310f343ca30042e999d292ded1881f2043c61cbe84809874b606",
+    "markers": []
+  },
+  {
+    "path": "docs/EXTENDING_XENO.md",
+    "lines": 17,
+    "bytes": 1184,
+    "sha256": "1462fc973fbceab4038782aaef099f4ff6a7efc2391966313a6c1d41559ee156",
+    "markers": [
+      "## Future formal-proof engine",
+      "The current SymPy verifier is appropriate for symbolic equivalence and algebra/calculus checks, not complete proofs. A future `ProofVerifier` can use Lean/Isabelle/Coq and expose t"
+    ]
+  },
+  {
+    "path": "docs/FAILURE_MODES.md",
+    "lines": 22,
+    "bytes": 1872,
+    "sha256": "13454296150c89dcb73eed9a62b3a0d09dcf26e3ba30176e7ab34b4a1487f543",
+    "markers": [
+      "`proof_steps` currently verifies algebraic equivalence of adjacent steps where SymPy can parse them. It is **not a formal proof assistant** and must not be represented as a complet"
+    ]
+  },
+  {
+    "path": "docs/FRONTEND_ARCHITECTURE.md",
+    "lines": 22,
+    "bytes": 1037,
+    "sha256": "80f092c35ffe8ecc644489b5feb729852f7db952445c14132080add0bacee498",
+    "markers": []
+  },
+  {
+    "path": "docs/IMPLEMENTATION_STATUS.md",
+    "lines": 22,
+    "bytes": 1414,
+    "sha256": "36f7809442cbfc88f1d0d7c8f8f81044ca973448564073bd52083da14047c575",
+    "markers": [
+      "| Custom-trained Xeno Math model | Not yet trained |",
+      "| Human-reviewed benchmark | Not yet; annotation workflow included |"
+    ]
+  },
+  {
+    "path": "docs/LIVE_PROVIDER_SMOKE.latest.json",
+    "lines": 48,
+    "bytes": 952,
+    "sha256": "584df2b64ed30727f58b0b98a065bfa5b82b5a1253fbb3a7023b60ff1fd4212c",
+    "markers": []
+  },
+  {
+    "path": "docs/MODEL_ROUTING.md",
+    "lines": 36,
+    "bytes": 2340,
+    "sha256": "839d827953a8ea477a3fde01a69e0d4f8efb7d6b600fe49320c57edb47bf9ce0",
+    "markers": []
+  },
+  {
+    "path": "docs/MODEL_TRAINING.md",
+    "lines": 46,
+    "bytes": 1593,
+    "sha256": "7e2669c25cdb01bae6913f5b1989d45c27fd7bdd5a35233e128bf78073f0e493",
+    "markers": [
+      "# Future Xeno Math Neural Model"
+    ]
+  },
+  {
+    "path": "docs/MODE_STATE_MACHINES.md",
+    "lines": 49,
+    "bytes": 2442,
+    "sha256": "005917024c0eabdc42b7153eafc715f8b577da1e70ea8987cd4c9940d6cdeaeb",
+    "markers": [
+      "Diagnostic budget is zero. Panic/urgency heuristics adjust tone and directness; the engine may include one tiny prerequisite scaffold but does not launch a prerequisite investigati"
+    ]
+  },
+  {
+    "path": "docs/OPERATIONS_RUNBOOK.md",
+    "lines": 39,
+    "bytes": 1737,
+    "sha256": "2b4170f84aefd4f79cd2614a3e12a16d11ec64080ef093b7f7bfddd6cf5f039e",
+    "markers": []
+  },
+  {
+    "path": "docs/PROOF_VERIFICATION.md",
+    "lines": 13,
+    "bytes": 960,
+    "sha256": "0d0bc173d4b1aa5ebc5499e20e2d3bb55899cc16d801ccf29149f27c84e5cb01",
+    "markers": []
+  },
+  {
+    "path": "docs/RELEASE_VERIFICATION.json",
+    "lines": 41,
+    "bytes": 1331,
+    "sha256": "4229b94187885e6d8818dc90655d0e36e279fa5702d2319edbe1e55d9a9bbfdd",
+    "markers": [
+      "\"review_status\": \"synthetic/pending human review\","
+    ]
+  },
+  {
+    "path": "docs/TESTING.md",
+    "lines": 20,
+    "bytes": 939,
+    "sha256": "7c6ef94887427023b3d28e2e2f0891e918b7a99a6a77177068a4c0c784c19672",
+    "markers": []
+  },
+  {
+    "path": "docs/openapi.json",
+    "lines": 1302,
+    "bytes": 31385,
+    "sha256": "7009d0da9f4f495bdb787b5936f5ebbc3e4ebfd874ac9be20f398c4c514cfd9c",
+    "markers": [
+      "\"description\": \"Read-only registry for future fine-tuned Xeno Math adapters.\","
+    ]
+  },
+  {
+    "path": "ml/README.md",
+    "lines": 32,
+    "bytes": 1592,
+    "sha256": "d9de6ff88b8c6288971b51b294832f1cb20de8c20b79a52d114f695a429f7fe4",
+    "markers": [
+      "This directory contains the **future Xeno Math model** training infrastructure. No trained neural model is shipped in this repository. The default production path continues to use "
+    ]
+  },
+  {
+    "path": "ml/configs/xeno_math_qlora.yaml",
+    "lines": 38,
+    "bytes": 995,
+    "sha256": "d32100fbb5f48c460950c12ce8f10c2a227054119dfaae60ba4326678118b1ef",
+    "markers": []
+  },
+  {
+    "path": "ml/datasets/prepared/audit.json",
+    "lines": 15,
+    "bytes": 211,
+    "sha256": "31e336b1ef82faa5f7d7e440efa8e3988ee0e0446c8f8f987de83adce24c1d1a",
+    "markers": []
+  },
+  {
+    "path": "ml/datasets/prepared/test.jsonl",
+    "lines": 33,
+    "bytes": 32937,
+    "sha256": "46736b10b9254bb93d694967d2f1898cf4000da0541b2a5aa00fc32ce8e33146",
+    "markers": []
+  },
+  {
+    "path": "ml/datasets/prepared/train.jsonl",
+    "lines": 269,
+    "bytes": 282117,
+    "sha256": "6b79b4e322c4febc3076fd791e3075314ec46a711bf7801036f0149bee88c047",
+    "markers": []
+  },
+  {
+    "path": "ml/datasets/prepared/validation.jsonl",
+    "lines": 34,
+    "bytes": 36092,
+    "sha256": "f7c6cc4497bcafb9e418d4575a0e986ceb6de022e725d90c99eae77c2805478c",
+    "markers": []
+  },
+  {
+    "path": "ml/datasets/xeno_tutoring_example.schema.json",
+    "lines": 23,
+    "bytes": 1375,
+    "sha256": "ced10fa7c2efd2ab31a233ef6b51f980ad01b17be20ca7ad6c892488c5a8b227",
+    "markers": [
+      "\"quality\": {\"type\": \"object\", \"required\": [\"score\", \"review_status\"], \"properties\": {\"score\": {\"type\": \"number\", \"minimum\": 0, \"maximum\": 1}, \"review_status\": {\"enum\": [\"synthetic_"
+    ]
+  },
+  {
+    "path": "ml/registry/models.json",
+    "lines": 6,
+    "bytes": 180,
+    "sha256": "fdf5a259af653088a6126be4721049147298946872f0a857a2d4bd77f737265d",
+    "markers": []
+  },
+  {
+    "path": "ml/requirements.txt",
+    "lines": 8,
+    "bytes": 139,
+    "sha256": "3cf085975ed2137f0a410de843f430deb0290082d273346e4173d716d62c1f19",
+    "markers": []
+  },
+  {
+    "path": "ml/scripts/evaluate_adapter.py",
+    "lines": 16,
+    "bytes": 1076,
+    "sha256": "f3a676f0694d5a4928d464ca11c422c5ef0c158027ee4bca979b8950f7934e58",
+    "definitions": [
+      "norm",
+      "main"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "ml/scripts/prepare_dataset.py",
+    "lines": 66,
+    "bytes": 4278,
+    "sha256": "d3b8fcf7d9d23db8885f9f3dc3ce384b999edac87a509f6b3a56764c5620e64b",
+    "definitions": [
+      "clean_text",
+      "normalize",
+      "split_key",
+      "main"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "ml/scripts/register_model.py",
+    "lines": 12,
+    "bytes": 981,
+    "sha256": "a3087c93dd7b89bdaa6b6c38d6fe7bfeaa14aeb293d30e14cc3e6ef443b1cf4d",
+    "definitions": [
+      "main"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "ml/scripts/train_sft.py",
+    "lines": 33,
+    "bytes": 2903,
+    "sha256": "d1976628b05dfa25df676dbcf5de83d2ad8f5976acfd616f1d5c0ea88f7fdce7",
+    "definitions": [
+      "main",
+      "fmt"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "pyproject.toml",
+    "lines": 2,
+    "bytes": 50,
+    "sha256": "910ce1cdb9f79c4139ed29cb87d291a27d9eb367dc3b18ad6aff3c8edb274ea9",
+    "markers": []
+  },
+  {
+    "path": "railway.json",
+    "lines": 1,
+    "bytes": 226,
+    "sha256": "2a436476992196231b4bf2d041235ed8d4e7b651a05add6a05bc62e59328b05c",
+    "markers": []
+  },
+  {
+    "path": "render.yaml",
+    "lines": 25,
+    "bytes": 566,
+    "sha256": "d977af75ebe0216662dd8c8424c8f20e3404dd506c40c222952d8f84775d9109",
+    "markers": []
+  },
+  {
+    "path": "scripts/audit_training_diversity.py",
+    "lines": 37,
+    "bytes": 2247,
+    "sha256": "456d0245a7cb5ced83b7accc13e04a846fbd4a41e6c57581c782ec5d1d772c09",
+    "definitions": [
+      "entropy",
+      "main"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "scripts/export_training_data.py",
+    "lines": 48,
+    "bytes": 1645,
+    "sha256": "1cb59b0bff9a8ab722226c3b6ad664d9608b9daf4f7877f248d82b85ea7282bb",
+    "definitions": [
+      "main"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "scripts/live_provider_smoke.py",
+    "lines": 42,
+    "bytes": 3021,
+    "sha256": "3fa2cbcbd9e19b83a700ff457c6c101775809b31bc2331714e88c193c3ac8525",
+    "definitions": [
+      "timed",
+      "main",
+      "reasoning",
+      "structured",
+      "stream",
+      "multimodal"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "scripts/run_benchmark.py",
+    "lines": 124,
+    "bytes": 5046,
+    "sha256": "16f316009cbb8677745e8bdab6983c5dfac883df2c8cb7e4c1afd791c63be59c",
+    "definitions": [
+      "load_items",
+      "offline_verifier",
+      "live_model",
+      "compare_baseline",
+      "main"
+    ],
+    "markers": [
+      "from __future__ import annotations"
+    ]
+  },
+  {
+    "path": "scripts/run_proof_benchmark.py",
+    "lines": 12,
+    "bytes": 907,
+    "sha256": "b5781d4a171db21ca11725deb8730c642222f82492e41c2746f792fb2f3a18ab",
+    "definitions": [],
+    "markers": []
+  },
+  {
+    "path": "tests/backend/test_api_smoke_v3.py",
+    "lines": 17,
+    "bytes": 877,
+    "sha256": "87ee0891e1d2b9eb5c6e329b4a9b37fd3f548d39a1103a40c76664dee06bcb6a",
+    "definitions": [
+      "test_mode_endpoints_execute_distinct_engine_paths",
+      "test_multimodal_endpoint_can_be_smoked_offline_with_mock_provider"
+    ],
+    "markers": [
+      "def test_multimodal_endpoint_can_be_smoked_offline_with_mock_provider():",
+      "assert r.status_code==200; assert r.json()['multimodal']['provider']=='mock'"
+    ]
+  },
+  {
+    "path": "tests/backend/test_curriculum_v3.py",
+    "lines": 36,
+    "bytes": 1441,
+    "sha256": "8d4cb5529b318a8a5e758ee262c8f20d89efa9881c78d366b35e36732f671a6d",
+    "definitions": [
+      "test_graph_is_large_fine_grained_and_all_prereqs_exist",
+      "test_graph_has_no_prerequisite_cycles",
+      "test_diagnostic_bank_is_large_and_unique",
+      "test_chain_rule_never_needs_unrelated_deep_arithmetic_when_close_gaps_exist",
+      "visit"
+    ],
+    "markers": []
+  },
+  {
+    "path": "tests/backend/test_health.py",
+    "lines": 6,
+    "bytes": 202,
+    "sha256": "7a2ecbc08002f339b2d00064f0b0d29b3c7e0aa350f52ae464a528d604a43fba",
+    "definitions": [
+      "test_health"
+    ],
+    "markers": []
+  },
+  {
+    "path": "tests/backend/test_knowledge.py",
+    "lines": 12,
+    "bytes": 679,
+    "sha256": "8ed05f58ae8e5818fc9739308b1a754efb8aab7516835d9789448a58a2edfeb5",
+    "definitions": [
+      "test_chain_rule_root_gap_is_composition_when_weak",
+      "test_ancestors_include_foundations"
+    ],
+    "markers": []
+  },
+  {
+    "path": "tests/backend/test_math_verifier.py",
+    "lines": 56,
+    "bytes": 2223,
+    "sha256": "7d75ef754dc77e4de43e7127fcbef0cdd2d05feb3b04f83d54df8ea557d60bba",
+    "definitions": [
+      "test_symbolic_equivalence",
+      "test_equation_solution_equivalence",
+      "test_linear_equation_regression_rejects_wrong_values",
+      "test_equation_multiple_solutions",
+      "test_inequality_solution_equivalence",
+      "test_derivative_answer",
+      "test_antiderivative_ignores_constant",
+      "test_proof_steps_are_labeled_non_formal",
+      "test_equation_steps_preserve_solution_set"
+    ],
+    "markers": []
+  },
+  {
+    "path": "tests/backend/test_math_verifier_regressions_v3.py",
+    "lines": 28,
+    "bytes": 1273,
+    "sha256": "f458e22faf406fd6a2f97855a4678133d3b34bf68331dc1ac23b6d0b4ea8aedb",
+    "definitions": [
+      "test_linear_equation_bug_is_fixed_for_many_wrong_values",
+      "test_quadratic_solution_sets_require_exact_set",
+      "test_equivalent_symbolic_forms_and_non_equivalent_forms",
+      "test_calculus_verification_regressions"
+    ],
+    "markers": []
+  },
+  {
+    "path": "tests/backend/test_model_router.py",
+    "lines": 34,
+    "bytes": 1452,
+    "sha256": "b5f06803ed3dfcafc63bcb40edc6b4f12cd9f1f1c379cab0e9476770507cf2c9",
+    "definitions": [
+      "test_model_router_policy"
+    ],
+    "markers": []
+  },
+  {
+    "path": "tests/backend/test_model_router_failover_v3.py",
+    "lines": 63,
+    "bytes": 2792,
+    "sha256": "62c3d810d49bb2be45575363174af7ab484df2d73344eb9145571c33ccc003d2",
+    "definitions": [
+      "FailProvider",
+      "OkProvider",
+      "PartialThenFail",
+      "configured_router",
+      "test_text_and_structured_fail_over_before_output",
+      "test_stream_fails_over_only_before_bytes_are_emitted",
+      "test_fallback_path_has_bounded_local_overhead",
+      "generate_text",
+      "generate_structured",
+      "stream_text",
+      "generate_text",
+      "generate_structured",
+      "stream_text",
+      "stream_text",
+      "run",
+      "pre_emit",
+      "post_emit"
+    ],
+    "markers": []
+  },
+  {
+    "path": "tests/backend/test_multiengine.py",
+    "lines": 182,
+    "bytes": 7876,
+    "sha256": "d5db5fb188dfe8fe420f0f1c02ebc3936b07938dd04b2694f38777a29ae60377",
+    "definitions": [
+      "make_db",
+      "run",
+      "test_three_engines_have_distinct_control_policies",
+      "test_goal_clarification_is_never_repeated_in_a_loop",
+      "test_original_target_survives_diagnostic_answers",
+      "test_exam_policy_moves_from_one_diagnostic_to_one_repair_then_direct",
+      "test_mock_outputs_express_different_tone_profiles",
+      "test_curious_anti_repeat_uses_distinct_diagnostic_items",
+      "test_mode_target_and_phase_survive_database_reload",
+      "test_shared_learner_intelligence_transfers_across_engines",
+      "test_rescue_panic_detection_changes_metadata_without_creating_diagnostic"
+    ],
+    "markers": [
+      "def test_mock_outputs_express_different_tone_profiles():"
+    ]
+  },
+  {
+    "path": "tests/backend/test_proof_system.py",
+    "lines": 20,
+    "bytes": 728,
+    "sha256": "8d956fed1b15f5ca960b119eab5b1bde32d21d9b5e64f2bbbc72e05785c16e78",
+    "definitions": [
+      "test_sympy_derivation_adapter",
+      "test_lean_adapter_fails_safely_when_unavailable"
+    ],
+    "markers": []
+  },
+  {
+    "path": "tests/backend/test_provider_contracts_v3.py",
+    "lines": 32,
+    "bytes": 1586,
+    "sha256": "55c3ee7b90a180afc7bde16f55ad2d6f2ba034c9a9de95669403691028b4899d",
+    "definitions": [
+      "test_groq_structured_payload_uses_strict_json_schema",
+      "test_groq_reasoning_payload_uses_reasoning_model_without_schema",
+      "fake",
+      "fake"
+    ],
+    "markers": []
+  },
+  {
+    "path": "training/ANNOTATION_WORKFLOW.md",
+    "lines": 7,
+    "bytes": 980,
+    "sha256": "2c408c66dc4f3bbc1cac67c51997051b1ce81745fc3e186a2e9739f66cdbcdb3",
+    "markers": [
+      "The pipeline de-identifies obvious email/phone patterns, assigns a heuristic quality score, and leaves every example with `annotation_status=pending`. Human reviewers should assess"
+    ]
+  },
+  {
+    "path": "training/diversity-report-v3.1.json",
+    "lines": 90,
+    "bytes": 1320,
+    "sha256": "91ccfb6335a1fefa3c8ba6be7e5294a9a822cbf356d979b11c4a0ace7e10d99e",
+    "markers": []
+  },
+  {
+    "path": "training/diversity-report-v3.json",
+    "lines": 90,
+    "bytes": 1320,
+    "sha256": "91ccfb6335a1fefa3c8ba6be7e5294a9a822cbf356d979b11c4a0ace7e10d99e",
+    "markers": []
+  },
+  {
+    "path": "training/diversity-report.json",
+    "lines": 90,
+    "bytes": 1320,
+    "sha256": "91ccfb6335a1fefa3c8ba6be7e5294a9a822cbf356d979b11c4a0ace7e10d99e",
+    "markers": []
+  },
+  {
+    "path": "training/seed_examples.jsonl",
+    "lines": 15,
+    "bytes": 8080,
+    "sha256": "ed05ef6aea8da22bcf942847168fb280437c8df0d5bca1570781f4cd38015299",
+    "markers": [
+      "{\"engine\":\"curious\",\"task_type\":\"misconception_correction\",\"concept\":\"chain-rule\",\"input\":{\"target\":\"chain-rule\",\"learner_answer\":\"3(x^2+1)^2\",\"diagnostic\":\"Differentiate (x^2+1)^3",
+      "{\"engine\":\"exam\",\"task_type\":\"targeted_repair\",\"concept\":\"integer-addition\",\"input\":{\"target\":\"negative-numbers\",\"learner_answer\":\"-11\",\"diagnostic\":\"What is -4 + 7?\"},\"diagnosis\":",
+      "{\"engine\":\"rescue\",\"task_type\":\"direct_answer\",\"concept\":\"multiplication\",\"input\":{\"learner_message\":\"What is 18*14? urgent\"},\"ideal_response\":\"18 \u00d7 14 = 252. Quick check: 18\u00d710 + ",
+      "{\"engine\":\"curious\",\"task_type\":\"guided_discovery\",\"concept\":\"place-value\",\"input\":{\"target\":\"arithmetic\",\"learner_message\":\"I think the 4 in 407 means 4\"},\"diagnosis\":{\"code\":\"pla",
+      "{\"engine\":\"curious\",\"task_type\":\"misconception_correction\",\"concept\":\"fraction-addition\",\"input\":{\"target\":\"fractions\",\"learner_answer\":\"2/9\",\"diagnostic\":\"What is 1/3 + 1/6?\"},\"di",
+      "{\"engine\":\"exam\",\"task_type\":\"direct_answer_fallback\",\"concept\":\"linear-equations\",\"input\":{\"target\":\"linear-equations\",\"learner_message\":\"I still don't get 3x+5=20 after the expla",
+      "{\"engine\":\"rescue\",\"task_type\":\"concept_clarification\",\"concept\":\"quadratics\",\"input\":{\"learner_message\":\"Exam starts now\u2014what does discriminant mean?\"},\"ideal_response\":\"The discr",
+      "{\"engine\":\"curious\",\"task_type\":\"transfer_probe\",\"concept\":\"function-composition\",\"input\":{\"target\":\"chain-rule\",\"learner_answer\":\"f(g(x)) means f(x)+g(x)\"},\"diagnosis\":{\"code\":\"co"
+    ]
+  },
+  {
+    "path": "training/seed_examples_v2.jsonl",
+    "lines": 336,
+    "bytes": 323504,
+    "sha256": "39223c33bb5a48ee161b3dbb8cea51c3fd023295fb0691c5059c5c827495e67e",
+    "markers": [
+      "{\"engine\": \"curious\", \"task_type\": \"misconception_correction\", \"concept\": \"chain-rule\", \"input\": {\"target\": \"chain-rule\", \"learner_answer\": \"3(x^2+1)^2\", \"diagnostic\": \"Differentia"
+    ]
+  }
+]

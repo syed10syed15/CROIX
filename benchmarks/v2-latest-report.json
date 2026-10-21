@@ -1,0 +1,46 @@
+{
+  "benchmark": "xeno_math_v2",
+  "items": 140,
+  "offline": {
+    "verifier_correct_accept_rate": 1.0,
+    "verifier_wrong_reject_rate": 1.0,
+    "verifier_combined_score": 1.0,
+    "domain_breakdown": {
+      "arithmetic": {
+        "correct_accept_rate": 1.0,
+        "wrong_reject_rate": 1.0
+      },
+      "algebra": {
+        "correct_accept_rate": 1.0,
+        "wrong_reject_rate": 1.0
+      },
+      "functions": {
+        "correct_accept_rate": 1.0,
+        "wrong_reject_rate": 1.0
+      },
+      "geometry": {
+        "correct_accept_rate": 1.0,
+        "wrong_reject_rate": 1.0
+      },
+      "calculus": {
+        "correct_accept_rate": 1.0,
+        "wrong_reject_rate": 1.0
+      },
+      "proof": {
+        "correct_accept_rate": 1.0,
+        "wrong_reject_rate": 1.0
+      },
+      "trigonometry": {
+        "correct_accept_rate": 1.0,
+        "wrong_reject_rate": 1.0
+      },
+      "statistics": {
+        "correct_accept_rate": 1.0,
+        "wrong_reject_rate": 1.0
+      }
+    }
+  },
+  "regression_failures": [],
+  "historical_v31_reference": true,
+  "superseded_by": "artifacts/release-verification.json"
+}

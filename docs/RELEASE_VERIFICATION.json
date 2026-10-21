@@ -1,0 +1,168 @@
+{
+  "release": "Xeno-Math-Multi-Engine-v3.3",
+  "recorded_at_utc": "2026-09-15T11:39:04.186346+00:00",
+  "working_baseline": "Recovered v3.3 workspace and recovered checkpoint; not rebuilt from v3.2",
+  "runtime": {
+    "python": "3.12.14",
+    "node": "24.19.0",
+    "npm": "11.9.0",
+    "os": "Linux"
+  },
+  "backend": {
+    "command": "../xeno-env/bin/python -m pytest -q tests/backend --junitxml=../v33-final-validation/backend.xml",
+    "collected": 204,
+    "passed": 204,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "duration_seconds": 113.28,
+    "warning": "Starlette AnyIO BlockingPortal deprecation",
+    "by_module": {
+      "tests.backend.test_acceptance_v33": 6,
+      "tests.backend.test_api_smoke_v3": 2,
+      "tests.backend.test_curriculum_v3": 5,
+      "tests.backend.test_evidence_v32": 17,
+      "tests.backend.test_grading_safeguards_v33": 39,
+      "tests.backend.test_health": 1,
+      "tests.backend.test_knowledge": 2,
+      "tests.backend.test_learning_loop_v32": 10,
+      "tests.backend.test_math_verifier": 9,
+      "tests.backend.test_math_verifier_regressions_v3": 4,
+      "tests.backend.test_migrations_v32": 2,
+      "tests.backend.test_model_router": 1,
+      "tests.backend.test_model_router_failover_v3": 3,
+      "tests.backend.test_multiengine": 9,
+      "tests.backend.test_planner_edges_v33": 15,
+      "tests.backend.test_planning_contracts_v33": 26,
+      "tests.backend.test_proof_system": 2,
+      "tests.backend.test_provider_contracts_v3": 2,
+      "tests.backend.test_resilience_v33": 9,
+      "tests.backend.test_security_routing_v32": 13,
+      "tests.backend.test_training_v32": 5,
+      "tests.backend.test_verification_v32": 22
+    }
+  },
+  "frontend": {
+    "command": "npm --prefix apps/web test",
+    "collected": 12,
+    "passed": 12,
+    "failed": 0,
+    "skipped": 0,
+    "duration_seconds": 3.33
+  },
+  "frontend_lint": {
+    "command": "npm --prefix apps/web run lint",
+    "status": "passed",
+    "errors": 0,
+    "warnings": 0,
+    "scope": "Configured ESLint JavaScript/JSX correctness rules"
+  },
+  "production_build": {
+    "command": "npm --prefix apps/web run build",
+    "status": "passed",
+    "duration_seconds": 4.42
+  },
+  "synthetic_benchmarks": {
+    "system_command": "../xeno-env/bin/python scripts/run_system_benchmarks.py --output ../v33-final-validation/system-benchmarks.json",
+    "system_passed": 29,
+    "system_cases": 29,
+    "planner_command": "../xeno-env/bin/python scripts/run_planner_benchmarks.py --output ../v33-final-validation/planner-benchmarks.json",
+    "planner_passed": 12,
+    "planner_cases": 12,
+    "model_predictions_evaluated": 0,
+    "real_learners": 0
+  },
+  "verifier_benchmark": {
+    "command": "../xeno-env/bin/python scripts/run_benchmark.py --data benchmarks/xeno_math_v2.jsonl --output ../v33-final-validation/legacy-verifier.json --fail-on-regression",
+    "items": 140,
+    "correct_reference_acceptance": 1.0,
+    "known_wrong_rejection": 1.0,
+    "scope": "Verifier regression, not model accuracy"
+  },
+  "proof_benchmark": {
+    "command": "../xeno-env/bin/python scripts/run_proof_benchmark.py",
+    "passed": 6,
+    "cases": 6
+  },
+  "http_api": {
+    "command": "../xeno-env/bin/python scripts/smoke_local.py --output ../v33-final-validation/runtime-smoke.json",
+    "passed": 14,
+    "failed": 0,
+    "checks": {
+      "ready": true,
+      "cold_start_unknown": true,
+      "full_loop": true,
+      "retry_deduplicated": true,
+      "decision_evidence_links": true,
+      "committed_sse": true,
+      "followup_outcome": true,
+      "review_scheduled": true,
+      "curious_target_and_self_report_safety": true,
+      "persisted_safe_why_metadata": true,
+      "conceptual_evidence_through_http": true,
+      "verified_generated_probe_through_http": true,
+      "cross_session_evidence_report": true,
+      "vite_serves_application": true
+    },
+    "transport": "actual loopback API and Vite processes"
+  },
+  "acceptance": {
+    "Curious": "passed",
+    "Exam": "passed",
+    "Rescue": "passed",
+    "target_preservation": "passed",
+    "bank_exhaustion": "passed",
+    "self_report_protection": "passed",
+    "persistence": "passed including file-backed engine restart with raw-history retrieval disabled",
+    "grading_safeguards": {
+      "passed": 39,
+      "failed": 0,
+      "included_in_backend_count": true
+    },
+    "mode_and_cross_session_cases": {
+      "passed": 6,
+      "included_in_backend_count": true
+    }
+  },
+  "provider_contracts": {
+    "status": "passed in backend suite",
+    "transport": "fakes/mocked HTTP",
+    "covers": [
+      "reasoning",
+      "structured extraction",
+      "multimodal",
+      "429",
+      "timeouts",
+      "invalid structured output",
+      "fallback",
+      "stream interruption"
+    ]
+  },
+  "live_providers": {
+    "command": "LLM_PROVIDER=router ../xeno-env/bin/python scripts/live_provider_smoke.py --run-live --output ../v33-final-validation/live-provider-smoke.json",
+    "status": "UNRUN",
+    "reason": "credentials unavailable",
+    "checks_not_run": 5,
+    "live_passes": 0,
+    "harness_exit_code": 2
+  },
+  "migration": {
+    "head": "c33planner01",
+    "prior": "b32evidence01",
+    "status": "SQLite fresh/populated/unversioned upgrades passed within backend suite",
+    "added_tables": [
+      "learner_context_records",
+      "generated_probes"
+    ],
+    "destructive_changes": false
+  },
+  "limitations": [
+    "No live model benchmark or real-learner evaluation",
+    "No Windows execution; PowerShell instructions supplied",
+    "No Docker/PostgreSQL/Redis/email/load/restore deployment validation",
+    "No browser visual/accessibility certification",
+    "External dependency audit was previously rejected by automatic approval and not bypassed",
+    "No calibrated mastery, optimal teaching policy, general semantic grading or unrestricted math proof claim"
+  ],
+  "packaging": "See package-audit.json and SHA-256 manifests for local scan scope; final ZIP integrity is checked by scripts/package_release.py"
+}

@@ -1,0 +1,8 @@
+{
+  "scope": "Local release-source credential-pattern scan and example-environment review",
+  "scanned_files": 308,
+  "credential_pattern_findings": [],
+  "real_environment_files": [],
+  "checkpoint_unchanged": true,
+  "external_dependency_audit": "UNRUN; earlier automatic approval rejection not bypassed"
+}

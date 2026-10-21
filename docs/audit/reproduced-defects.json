@@ -1,0 +1,13 @@
+{
+  "new_learner_scored_concepts": 206,
+  "neutral_evidence_result": [
+    0.5,
+    0.23500000000000001,
+    1
+  ],
+  "factoring_after_indirect_success": 0.525,
+  "evidence_rows": 2,
+  "unrelated_proof_accepted": true,
+  "unfactored_factor_answer_accepted": true,
+  "negated_conceptual_answer_accepted": true
+}

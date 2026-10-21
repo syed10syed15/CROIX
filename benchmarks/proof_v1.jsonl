@@ -1,0 +1,6 @@
+{"id":"proof-alg-001","adapter":"sympy","theorem":"x=3","proof":"2*x + 4 = 10\n2*x = 6\nx = 3","expected_pass":true,"annotation_status":"pending_human_review"}
+{"id":"proof-alg-002","adapter":"sympy","theorem":"x=3","proof":"2*x + 4 = 10\n2*x = 14\nx = 7","expected_pass":false,"annotation_status":"pending_human_review"}
+{"id":"proof-alg-003","adapter":"sympy","theorem":"x=5","proof":"3*x + 5 = 20\n3*x = 15\nx = 5","expected_pass":true,"annotation_status":"pending_human_review"}
+{"id":"proof-alg-004","adapter":"sympy","theorem":"x=5","proof":"3*x + 5 = 20\n3*x = 30\nx = 10","expected_pass":false,"annotation_status":"pending_human_review"}
+{"id":"proof-expr-001","adapter":"sympy","theorem":"2*x","proof":"x+x\n2*x","expected_pass":true,"annotation_status":"pending_human_review"}
+{"id":"proof-expr-002","adapter":"sympy","theorem":"2*x","proof":"x+x\n3*x","expected_pass":false,"annotation_status":"pending_human_review"}

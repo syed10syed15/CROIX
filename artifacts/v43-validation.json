@@ -1,0 +1,10 @@
+{
+  "version": "4.3.0",
+  "secret_pattern_hits": [],
+  "android_sdk_available": false,
+  "notes": [
+    "Backend Python compilation passed.",
+    "JS bridge/install script syntax checked with Node.",
+    "APK not compiled in this environment because Android SDK/Gradle dependency cache is unavailable; GitHub Actions workflow is included."
+  ]
+}

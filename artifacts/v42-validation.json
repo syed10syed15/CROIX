@@ -1,0 +1,19 @@
+{
+  "release": "Croix 4.2",
+  "validation_date": "2026-09-26",
+  "passed": [
+    "Python compileall for apps/api/app and scripts",
+    "Selected backend regression tests: 6 passed",
+    "Modified frontend JSX/JS parsed with TypeScript compiler",
+    "Offline smoke script executes and reports runtime readiness",
+    "Device memory is account-scoped and conversation deletion clears cached chunks"
+  ],
+  "not_completed_in_packaging_environment": [
+    "Fresh npm/Vite production build: packaging environment had incomplete node_modules and no npm registry access",
+    "Android APK build: Android SDK/Gradle toolchain not installed in packaging environment",
+    "Real Ollama inference: Ollama service/model weights are not installed in packaging environment",
+    "Real Google OAuth authorization: requires user-owned Google Cloud credentials",
+    "Real cloud provider/media calls: requires user-owned API keys and quota",
+    "Native Gemma 4 LiteRT-LM inference: JavaScript bridge/template is present but native runtime is not implemented/tested"
+  ]
+}

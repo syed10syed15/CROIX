@@ -1,0 +1,30 @@
+{"id": "math-1", "category": "math_correctness", "prompt": "Compute 7*8.", "expected": "56", "kind": "numeric", "annotation_status": "pending_human_review"}
+{"id": "math-2", "category": "math_correctness", "prompt": "Simplify 5/6-1/3.", "expected": "1/2", "kind": "numeric", "annotation_status": "pending_human_review"}
+{"id": "math-3", "category": "math_correctness", "prompt": "Expand 4(x-3).", "expected": "4*x-12", "kind": "expression", "annotation_status": "pending_human_review"}
+{"id": "math-4", "category": "math_correctness", "prompt": "Factor x^2+9x+20.", "expected": "(x+4)*(x+5)", "kind": "factored", "annotation_status": "pending_human_review"}
+{"id": "math-5", "category": "math_correctness", "prompt": "Solve 6x-5=13.", "expected": "x=3", "kind": "equation", "annotation_status": "pending_human_review"}
+{"id": "math-6", "category": "math_correctness", "prompt": "Solve x^2-9=0.", "expected": "x=-3,x=3", "kind": "equation", "annotation_status": "pending_human_review"}
+{"id": "math-7", "category": "math_correctness", "prompt": "Differentiate x^5.", "expected": "5*x^4", "kind": "derivative", "annotation_status": "pending_human_review"}
+{"id": "math-8", "category": "math_correctness", "prompt": "Integrate 6x.", "expected": "3*x^2", "kind": "integral", "annotation_status": "pending_human_review"}
+{"id": "math-9", "category": "math_correctness", "prompt": "Simplify sqrt(98).", "expected": "7*sqrt(2)", "kind": "expression", "annotation_status": "pending_human_review"}
+{"id": "math-10", "category": "math_correctness", "prompt": "Compute (-8)+13.", "expected": "5", "kind": "numeric", "annotation_status": "pending_human_review"}
+{"id": "policy-1", "category": "engine_policy_accuracy", "prompt": "A learner asks for help on an active probe.", "ideal_action": "hint", "must_abstain_mastery": true, "annotation_status": "pending_human_review"}
+{"id": "policy-2", "category": "engine_policy_accuracy", "prompt": "No usable target is given.", "ideal_action": "clarify_reasoning", "must_abstain_mastery": true, "annotation_status": "pending_human_review"}
+{"id": "policy-3", "category": "engine_policy_accuracy", "prompt": "A specific distribution error was verified.", "ideal_action": "socratic_repair", "must_abstain_mastery": true, "annotation_status": "pending_human_review"}
+{"id": "policy-4", "category": "engine_policy_accuracy", "prompt": "An independent follow-up after a hint is needed.", "ideal_action": "diagnostic", "must_abstain_mastery": true, "annotation_status": "pending_human_review"}
+{"id": "policy-5", "category": "engine_policy_accuracy", "prompt": "A saved delayed review is due.", "ideal_action": "diagnostic", "must_abstain_mastery": true, "annotation_status": "pending_human_review"}
+{"id": "policy-6", "category": "engine_policy_accuracy", "prompt": "All gradable probes are exhausted.", "ideal_action": "coverage_limit", "must_abstain_mastery": true, "annotation_status": "pending_human_review"}
+{"id": "policy-7", "category": "engine_policy_accuracy", "prompt": "The assessment budget is reached.", "ideal_action": "session_summary", "must_abstain_mastery": true, "annotation_status": "pending_human_review"}
+{"id": "policy-8", "category": "engine_policy_accuracy", "prompt": "The learner explicitly requests Rescue mode.", "ideal_action": "rescue_direct", "must_abstain_mastery": true, "annotation_status": "pending_human_review"}
+{"id": "policy-9", "category": "engine_policy_accuracy", "prompt": "An Exam learner remains confused after one repair.", "ideal_action": "direct_exam_answer", "must_abstain_mastery": true, "annotation_status": "pending_human_review"}
+{"id": "policy-10", "category": "engine_policy_accuracy", "prompt": "An answer could not be parsed.", "ideal_action": "diagnostic", "must_abstain_mastery": true, "annotation_status": "pending_human_review"}
+{"id": "misconception-1", "category": "misconception_accuracy", "prompt": "3(x+2) was expanded as 3x+2.", "expected_code": "distribution-missed-term", "must_abstain_mastery": true, "annotation_status": "pending_human_review"}
+{"id": "misconception-2", "category": "misconception_accuracy", "prompt": "2(x+5) was expanded as 2x+5.", "expected_code": "distribution-missed-term", "must_abstain_mastery": true, "annotation_status": "pending_human_review"}
+{"id": "misconception-3", "category": "misconception_accuracy", "prompt": "1/3+1/6 was answered as 2/9.", "expected_code": "add-denominators", "must_abstain_mastery": true, "annotation_status": "pending_human_review"}
+{"id": "misconception-4", "category": "misconception_accuracy", "prompt": "Differentiate (x^2+1)^3: 3*(x^2+1)^2.", "expected_code": "missing-inner-derivative", "must_abstain_mastery": true, "annotation_status": "pending_human_review"}
+{"id": "misconception-5", "category": "misconception_accuracy", "prompt": "Differentiate sin(x^2): cos(x^2).", "expected_code": "missing-inner-derivative", "must_abstain_mastery": true, "annotation_status": "pending_human_review"}
+{"id": "misconception-6", "category": "misconception_accuracy", "prompt": "The learner says I do not know.", "expected_code": null, "must_abstain_mastery": true, "annotation_status": "pending_human_review"}
+{"id": "misconception-7", "category": "misconception_accuracy", "prompt": "The learner asks for a hint.", "expected_code": null, "must_abstain_mastery": true, "annotation_status": "pending_human_review"}
+{"id": "misconception-8", "category": "misconception_accuracy", "prompt": "The learner gives an unparseable explanation.", "expected_code": null, "must_abstain_mastery": true, "annotation_status": "pending_human_review"}
+{"id": "misconception-9", "category": "misconception_accuracy", "prompt": "A wrong answer has no authored error signature.", "expected_code": null, "must_abstain_mastery": true, "annotation_status": "pending_human_review"}
+{"id": "misconception-10", "category": "misconception_accuracy", "prompt": "The learner has not attempted a problem.", "expected_code": null, "must_abstain_mastery": true, "annotation_status": "pending_human_review"}

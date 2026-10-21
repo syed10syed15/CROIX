@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "XenoTutoringExample",
+  "type": "object",
+  "required": ["id", "engine", "target_concept", "messages", "ideal_action", "quality"],
+  "properties": {
+    "id": {"type": "string"},
+    "engine": {"enum": ["curious", "exam", "rescue"]},
+    "target_concept": {"type": "string"},
+    "active_concept": {"type": ["string", "null"]},
+    "misconception_code": {"type": ["string", "null"]},
+    "misconception_category": {"enum": ["procedural_error", "conceptual_misunderstanding", "notation_confusion", "transfer_failure", "none"]},
+    "messages": {"type": "array", "minItems": 2, "items": {"type": "object", "required": ["role", "content"], "properties": {"role": {"enum": ["system", "user", "assistant"]}, "content": {"type": "string"}}}},
+    "learner_state": {"type": "object"},
+    "ideal_action": {"type": "string"},
+    "hint_effectiveness": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "transition": {"type": ["string", "null"]},
+    "source": {"type": "string"},
+    "consent": {"type": "boolean"},
+    "quality": {"type": "object", "required": ["score", "review_status"], "properties": {"score": {"type": "number", "minimum": 0, "maximum": 1}, "review_status": {"enum": ["synthetic_seed", "pending_human_review", "approved", "rejected"]}}}
+  },
+  "additionalProperties": true
+}

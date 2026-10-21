@@ -1,0 +1,142 @@
+{
+  "comparison": "Preserved recovered v3.3 checkpoint to final v3.3",
+  "scope": "Filtered release content; generated manifests/delta files excluded to avoid recursive hashes",
+  "added": {
+    "apps/api/app/diagnostics/provenance.py": "fda7c6d23eb5fd7a8b873e687ebcc25abc166984b93ea44f98a78e23b880e260",
+    "artifacts/README.md": "7790cfc13de871a61bb764e572906a7889e46b84976bbd69f1cec3a439e0851d",
+    "artifacts/backend.txt": "eb4b59a74584ac556d0aa960842a20dcce17cc7101befb39704ce534e0c52d31",
+    "artifacts/backend.xml": "0d4da701cfee68f5623cb32c2537756ffa5d33d2aa34a2fed2c284da2e944c6a",
+    "artifacts/configuration-checks.json": "5331e565ecd61de1505c36e320feab1eb9d01749a3ee34f66faae1f513c552dd",
+    "artifacts/frontend-build.txt": "b5ea6d04b28ffa5a38b6a8199419f20cd92e4a6317bcb787d517277de70437d7",
+    "artifacts/frontend-lint.txt": "f509ea10b0c3e1395553fefb23c3fabd7ba455a2a2c2be8e9831add37d60f73d",
+    "artifacts/frontend-tests.txt": "c1c165b4025276d2a20dc2bbb7c2327987e974554a4f50a63146ba631cc564f7",
+    "artifacts/legacy-verifier.json": "8d9c65fff7ea2b005f0fef983b4689ff9989867576d85cc5ed52a91157995844",
+    "artifacts/live-provider-smoke.json": "56b414383a649fa1bc9250d7488544bc0f2b73c104c31cb2291b3eb9ecdd719a",
+    "artifacts/planner-benchmarks.json": "68c454ccc7dd98c8578536e69337dd16ec4ecafe2fb9a8ad4ae844254f77b15b",
+    "artifacts/recovery-baseline-tests.txt": "6a689618db2d431efb3fb95a0ddc6e11e33a0e0f9556717a46ebb2926d84bb18",
+    "artifacts/release-verification.json": "9036e2324de1850062f991d99d9dfbe816208c877839055be379defda4b918e1",
+    "artifacts/runtime-smoke.json": "3ac28d3c8ce1b713693a825bdbe45beb5e8d08e9ed6157635c46233ef7d9721d",
+    "artifacts/system-benchmarks.json": "f590dfb766d0456911efa001927eac5d3b8066259aed822690ae6c555c3cd546",
+    "artifacts/training-dry-run.json": "a433073c79fbc73d67b78f10652b73ca2970103dcadd16e382e64fc92990280f",
+    "docs/SECURITY_REVIEW_V33.md": "1487e38e826088db1e393dcadee5a6b6e38d3163bf8b5cfc2d99e96ab7e4f450",
+    "scripts/package_release.py": "16949713d7332c69169190e0fd580a890b069d83a790327b62a226dfa55d77cd",
+    "tests/backend/test_grading_safeguards_v33.py": "0c3093afa346d2a5dded4c78154cc231fb6df7b95dcd441ba328d602c43a9293"
+  },
+  "changed": {
+    ".github/workflows/ci.yml": {
+      "before": "a959ab21beaa48e4f50ffb295f4dbc24eace33823f3b914e677e2181be4277bc",
+      "after": "093c6e50c1e5be93cc55f6f05132a8a2edc15184b4d22fc110737527dd13d4b4"
+    },
+    "README.md": {
+      "before": "286c2bbe9188ab4bfcb3c84ec952eed2c3600db9b90e915264a9f96a7fbeec0c",
+      "after": "db8c3fd0b2c62e91b3f66c540ccf893142df29b42292d7586e78905425cf3790"
+    },
+    "RELEASE_NOTES.md": {
+      "before": "2387c3e1ab9549002338d6420c3ba08446cb0dc362356861e5dfe3c37bd96750",
+      "after": "42cda8fc980f372e50268073d798a0da2500bb9ec00652a23a1a090c5a458d31"
+    },
+    "SOURCE_MANIFEST.md": {
+      "before": "0d69b29506b0f311a0967e715c2e73c3d3287438f2e67534c94b906f659afec8",
+      "after": "d1824e0032daa86a9b2df4e9b7b74492e8ebadf5dd7c6b85b1d069742b97ee1c"
+    },
+    "apps/api/app/ai/pipelines/learning.py": {
+      "before": "09a9f3692b3deb6bd85db163746c20d0ae9805dc06fc9cbe1847070142a3f741",
+      "after": "e8efe4cb4d3538b902129d798f25ed5212379b08dbdbb72b665e5afc6ca3fb7a"
+    },
+    "apps/api/app/diagnostics/evaluator.py": {
+      "before": "ce327226f2e726838c3a649213e0ec22c7affeef8847827f4ba545dd7d9efac4",
+      "after": "1e6500e6ae0b15de95125f5f2c15e034ee21b197e08db84e6a4c31d6b66deaea"
+    },
+    "apps/api/app/learner/demonstrations.py": {
+      "before": "2a1249316274dcdb014dd97ac381133d54dfb118beb82bb2bddb3acdd966c399",
+      "after": "d43fddcfa65ba9092cd569a022848ffa44b07729af8ed18c1f9f28972e1d317f"
+    },
+    "apps/api/app/learner/estimator.py": {
+      "before": "c6d464440a979475a56947f91fc05ac6914207e3918ff509189c143f0b6fce96",
+      "after": "3d89a3a1805b592e77488d35aad3c421b4295105d0c4fd71b25e245adf52975c"
+    },
+    "apps/api/app/learner/evidence_engine.py": {
+      "before": "1ab9bba397424f579c1d16f49407d1f7eb7074fc416e4307762edf45db17f6eb",
+      "after": "a0e3af45a2200b20217128ffcb3ea2eddee3c502eff5e0bb95335528dd0581ce"
+    },
+    "apps/api/app/learner/reasoning.py": {
+      "before": "682d5d4ca7d8838f23c5e87ff05fba822b0dfbbc442687c8a382bc905aa3c6f9",
+      "after": "33f883d5fef51b01f9579a64636f0dd40ec901ec38ed23a3ba98af9fcf5b6056"
+    },
+    "apps/api/app/math/verifier.py": {
+      "before": "71dfed5ebb3b0743ee4ca619e37e806c5c5264075a297dfacc7c59eec393c0d7",
+      "after": "ddcaa7bb9844596c236685757ab468b839e0f1f9ec8b38da685e93f7df869b24"
+    },
+    "apps/api/app/observability/turns.py": {
+      "before": "98225eadcb8228f412fecf1b26cd14a22c5db4e2a3b959957fffec58018708f5",
+      "after": "b6ef448893e51891f950a8211961471dd3928b3aa03c338f38243e2eee864fd9"
+    },
+    "apps/api/app/planning/contracts.py": {
+      "before": "50b8529c4d27eed80b05e01278cf99b666616478914215b640cb6ce09b392bee",
+      "after": "8af6a5d07129b6ca80702b2deeff6476d4db2105cfa4feccb45ff2e00a824931"
+    },
+    "apps/web/README.md": {
+      "before": "ec7a1ee6f30f484b1e2462ab706e6e9cc5c38359be24af4fe35ee0c4d9cf5d5a",
+      "after": "9dbcbe191cda3b8afec7952ccc07c101dc57aa1496425c4d9f75c943c5ac3395"
+    },
+    "apps/web/eslint.config.js": {
+      "before": "d7076912d1c9786ca76231a2a77cef475b7fafbe4950a8ecc430af171422993c",
+      "after": "f16161769714e69a3c2149c571ce555924f48b85c05a55cbecc981d9ac4b99b4"
+    },
+    "apps/web/package.json": {
+      "before": "3bfd218169c7d2bf40cae4941de008287df58b823df8063a12971fa66ad0c93e",
+      "after": "eff553bd429af8d37b033e244fa115be1a0ee21d2977d705788505bc4e2ac591"
+    },
+    "docker-compose.backend.yml": {
+      "before": "b1bbd6175927398c07ef079716e2f24ef7118c76b61d82f6fd91d5e4e425526b",
+      "after": "8d861203703fcd79324c7393f97428c70c34b94a411d0bf451e87c2f253f0277"
+    },
+    "docker-compose.yml": {
+      "before": "04ee04637b30ad531ff43b60cbcfaae690b859e2137273f1d486b0473ea32324",
+      "after": "c66ac253de2866ca4d6380c3610debf9d91eca8c7fdf922f68e6ffdbe926002d"
+    },
+    "docs/ACCEPTANCE_MATRIX.md": {
+      "before": "98a80f97fc73b4c11f497d239b8647b2bc10ec937415c4c4b7905e7a7f8ed54b",
+      "after": "0d0524bb392fa14fb3b3c7f6517a25d7923f7e04f08abb925797c407fcece4d3"
+    },
+    "docs/ARCHITECTURE.md": {
+      "before": "24b2b63bdfd93173afe7b173cded97093b7fc7d001ff16d43b57b9f1b870dffc",
+      "after": "b4bf1c8389d21c57943d8bd25d892ddfcec56aad7a24be57ec95ff234c635a44"
+    },
+    "docs/FAILURE_MODES.md": {
+      "before": "150db200ba73240f8bb341ed9281bad5a858284e48f8e7a7b35dbe97e86f31fe",
+      "after": "14c5317b80c4e5da49466f4486642d2e22cb99933901090f347fd878a92bbbee"
+    },
+    "docs/LIVE_PROVIDER_SMOKE.latest.json": {
+      "before": "12168c37ad9d8f00f86a9900cbca94679bb892725a7a61c127b3c87dde4b11e5",
+      "after": "56b414383a649fa1bc9250d7488544bc0f2b73c104c31cb2291b3eb9ecdd719a"
+    },
+    "docs/RELEASE_VERIFICATION.json": {
+      "before": "e6dfc25ad307317654f6b0f605001e97337c4c46965abff11c3eb392c2bbf0e6",
+      "after": "9036e2324de1850062f991d99d9dfbe816208c877839055be379defda4b918e1"
+    },
+    "docs/TESTING.md": {
+      "before": "28c5eee5163b44a0fea807d8b53b41ad3ff7a96197f9cdfb2c93881213675ec4",
+      "after": "b1f1f505335dda6f05f35c9d66868a8710a3b44b861997f5210fa20da601c09a"
+    },
+    "docs/openapi.json": {
+      "before": "b1ce72dce14e9e663c3e847837219688b8141deb88f5725d3705021b8209bfef",
+      "after": "8846e653bf9923b4c2910a8048f0df68c88d063c95b51702df8d8fc11c9a3c9a"
+    },
+    "render.yaml": {
+      "before": "d977af75ebe0216662dd8c8424c8f20e3404dd506c40c222952d8f84775d9109",
+      "after": "037b6731b0d3dc3302bdb58303559fd3f9870762f509dc5bdf399eab6abc08fb"
+    },
+    "scripts/smoke_local.py": {
+      "before": "51a90744c2f9d48ac613f9ef6c22e2ea5c5ae6e2b014c54d610a5d5f54bf982b",
+      "after": "36ab8ca433ef3c6801dafb2f6820063bf02cc15cc875f0c2040d2ad88b836efe"
+    },
+    "tests/backend/test_acceptance_v33.py": {
+      "before": "02b17124ff7ba10d52648ef0ba9fd2d0b8416891276f47732248b185e8ee070e",
+      "after": "1a26b77266b80320906e51f04579f4bbdfa306ceb5f046173e19f138eb6beaa6"
+    }
+  },
+  "not_in_final_filtered_tree": [],
+  "recovery_checkpoint_sha256": "e97184afdd5be8395b192c865bc32a06a6862e91092b6734a88b4a616d6cb153",
+  "checkpoint_unchanged": true
+}

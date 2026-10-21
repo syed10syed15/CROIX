@@ -1,0 +1,47 @@
+# Offline local demonstration only; these credentials are public development placeholders.
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: xeno
+      POSTGRES_PASSWORD: xeno-dev-only
+      POSTGRES_DB: xeno
+    volumes: [xeno_pg:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U xeno"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes: [xeno_redis:/data]
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    working_dir: /app
+    environment:
+      DATABASE_URL: postgresql+psycopg://xeno:xeno-dev-only@db:5432/xeno
+      REDIS_URL: redis://redis:6379/0
+      CORS_ORIGINS: http://localhost:5173,http://localhost:8080
+      PUBLIC_WEB_URL: http://localhost:8080
+      AUTO_CREATE_SCHEMA: "false"
+      JWT_SECRET: dev-compose-secret-change-before-production-123456
+      ALLOW_DEMO_USER: "true"
+      LLM_PROVIDER: mock
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_started}
+    ports: ["127.0.0.1:8000:8000"]
+  web:
+    build:
+      context: ./apps/web
+      args:
+        VITE_API_URL: http://localhost:8000/api/v1
+        VITE_REQUIRE_AUTH: "false"
+    depends_on: [api]
+    ports: ["127.0.0.1:8080:80"]
+volumes:
+  xeno_pg:
+  xeno_redis:

@@ -1,0 +1,711 @@
+{
+  "benchmark_version": "planner-scenarios-v1",
+  "case_sha256": "b3b5f8c5df2eda1c77770005f7536d33b45bd280b40f84940ce4b920df974bea",
+  "validation_type": "offline_synthetic_software_scenarios",
+  "annotation_status": "synthetic_engineering_labels_pending_educator_review",
+  "live_model_calls": 0,
+  "real_learners": 0,
+  "passed": true,
+  "results": [
+    {
+      "case": "curious_why_variable_variant",
+      "passed": true,
+      "checks": {
+        "target_preserved": true,
+        "action_allowed": true,
+        "evidence_count": true,
+        "productive_reply": true
+      },
+      "actual": {
+        "target": "distributive-property",
+        "focus": "distributive-property",
+        "action": "TEACH_CONCEPT",
+        "minutes": null,
+        "accepted": 0,
+        "signals": [],
+        "evidence_ids": [],
+        "reason": "You asked why the idea works; use a representation that explains it, then invite your explanation.",
+        "new_probe": null,
+        "state": {
+          "mastery": null,
+          "estimate_kind": "weighted_observed_performance",
+          "confidence": 0.0,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "interval_kind": "Wilson_95_fractional_count_approximation",
+          "effective_evidence": 0.0,
+          "evidence_count": 0,
+          "positive_count": 0,
+          "negative_count": 0,
+          "independent_passes": 0,
+          "distinct_items": 0,
+          "distinct_families": 0,
+          "distinct_days": 0,
+          "hint_dependency": null,
+          "status": "unknown",
+          "evidence_ids": [],
+          "last_evidence_at": null,
+          "as_of": "2026-09-15T11:33:08.639142+00:00",
+          "algorithm_version": "observed-performance-wilson-v2",
+          "calibrated_with_real_learners": false,
+          "evidence_types": {},
+          "difficulty_levels_demonstrated": [],
+          "transfer_demonstrated": false,
+          "recent_trend": "insufficient_observations",
+          "knowledge_status": "UNTESTED"
+        },
+        "provider": "authored"
+      },
+      "error_type": null,
+      "milliseconds": 1163.78
+    },
+    {
+      "case": "curious_self_report",
+      "passed": true,
+      "checks": {
+        "target_preserved": true,
+        "action_allowed": true,
+        "evidence_count": true,
+        "productive_reply": true
+      },
+      "actual": {
+        "target": "quadratics",
+        "focus": "quadratics",
+        "action": "REPORT_PROGRESS",
+        "minutes": null,
+        "accepted": 0,
+        "signals": [],
+        "evidence_ids": [],
+        "reason": "Report only saved demonstrations and remaining uncertainty; self-report cannot establish mastery.",
+        "new_probe": null,
+        "state": {
+          "mastery": null,
+          "estimate_kind": "weighted_observed_performance",
+          "confidence": 0.0,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "interval_kind": "Wilson_95_fractional_count_approximation",
+          "effective_evidence": 0.0,
+          "evidence_count": 0,
+          "positive_count": 0,
+          "negative_count": 0,
+          "independent_passes": 0,
+          "distinct_items": 0,
+          "distinct_families": 0,
+          "distinct_days": 0,
+          "hint_dependency": null,
+          "status": "unknown",
+          "evidence_ids": [],
+          "last_evidence_at": null,
+          "as_of": "2026-09-15T11:33:08.732495+00:00",
+          "algorithm_version": "observed-performance-wilson-v2",
+          "calibrated_with_real_learners": false,
+          "evidence_types": {},
+          "difficulty_levels_demonstrated": [],
+          "transfer_demonstrated": false,
+          "recent_trend": "insufficient_observations",
+          "knowledge_status": "UNTESTED"
+        },
+        "provider": "authored"
+      },
+      "error_type": null,
+      "milliseconds": 95.03
+    },
+    {
+      "case": "curious_new_groups",
+      "passed": true,
+      "checks": {
+        "target_preserved": true,
+        "action_allowed": true,
+        "evidence_count": true,
+        "productive_reply": true,
+        "signal": true
+      },
+      "actual": {
+        "target": "distributive-property",
+        "focus": "distributive-property",
+        "action": "VERIFY_UNDERSTANDING",
+        "minutes": null,
+        "accepted": 1,
+        "signals": [
+          "positive"
+        ],
+        "evidence_ids": [
+          1
+        ],
+        "reason": "That application was correct. A new independent item can test whether understanding transfers.",
+        "new_probe": "Expand 3(x + 2).",
+        "state": {
+          "mastery": 1.0,
+          "estimate_kind": "weighted_observed_performance",
+          "confidence": 0.18981496069788584,
+          "interval": [
+            0.18981496069788573,
+            0.9999999999999999
+          ],
+          "interval_kind": "Wilson_95_fractional_count_approximation",
+          "effective_evidence": 0.8999997774591083,
+          "evidence_count": 1,
+          "positive_count": 1,
+          "negative_count": 0,
+          "independent_passes": 1,
+          "distinct_items": 1,
+          "distinct_families": 1,
+          "distinct_days": 1,
+          "hint_dependency": 0.0,
+          "status": "uncertain",
+          "evidence_ids": [
+            1
+          ],
+          "last_evidence_at": "2026-09-15T11:33:08.782002+00:00",
+          "as_of": "2026-09-15T11:33:09.706651+00:00",
+          "algorithm_version": "observed-performance-wilson-v2",
+          "calibrated_with_real_learners": false,
+          "evidence_types": {
+            "conceptual_explanation": {
+              "positive": 1,
+              "negative": 0,
+              "evidence_ids": [
+                1
+              ]
+            }
+          },
+          "difficulty_levels_demonstrated": [
+            0.4
+          ],
+          "transfer_demonstrated": false,
+          "recent_trend": "insufficient_observations",
+          "knowledge_status": "DEMONSTRATED_POSITIVE"
+        },
+        "provider": "authored"
+      },
+      "error_type": null,
+      "milliseconds": 972.48
+    },
+    {
+      "case": "curious_missed_term",
+      "passed": true,
+      "checks": {
+        "target_preserved": true,
+        "action_allowed": true,
+        "evidence_count": true,
+        "productive_reply": true,
+        "signal": true
+      },
+      "actual": {
+        "target": "distributive-property",
+        "focus": "distributive-property",
+        "action": "REPAIR_MISCONCEPTION",
+        "minutes": null,
+        "accepted": 1,
+        "signals": [
+          "negative"
+        ],
+        "evidence_ids": [
+          1
+        ],
+        "reason": "A checked mathematical error suggests a focused repair; the misconception remains a hypothesis.",
+        "new_probe": null,
+        "state": {
+          "mastery": 0.0,
+          "estimate_kind": "weighted_observed_performance",
+          "confidence": 0.13509069652228933,
+          "interval": [
+            5.551115123125783e-17,
+            0.8649093034777107
+          ],
+          "interval_kind": "Wilson_95_fractional_count_approximation",
+          "effective_evidence": 0.5999997290613434,
+          "evidence_count": 1,
+          "positive_count": 0,
+          "negative_count": 1,
+          "independent_passes": 0,
+          "distinct_items": 1,
+          "distinct_families": 1,
+          "distinct_days": 1,
+          "hint_dependency": 0.0,
+          "status": "uncertain",
+          "evidence_ids": [
+            1
+          ],
+          "last_evidence_at": "2026-09-15T11:33:09.735326+00:00",
+          "as_of": "2026-09-15T11:33:11.423936+00:00",
+          "algorithm_version": "observed-performance-wilson-v2",
+          "calibrated_with_real_learners": false,
+          "evidence_types": {
+            "procedural": {
+              "positive": 0,
+              "negative": 1,
+              "evidence_ids": [
+                1
+              ]
+            }
+          },
+          "difficulty_levels_demonstrated": [],
+          "transfer_demonstrated": false,
+          "recent_trend": "insufficient_observations",
+          "knowledge_status": "DEMONSTRATED_NEGATIVE"
+        },
+        "provider": "authored"
+      },
+      "error_type": null,
+      "milliseconds": 1717.39
+    },
+    {
+      "case": "curious_requested_challenge",
+      "passed": true,
+      "checks": {
+        "target_preserved": true,
+        "action_allowed": true,
+        "evidence_count": true,
+        "productive_reply": true
+      },
+      "actual": {
+        "target": "distributive-property",
+        "focus": "distributive-property",
+        "action": "GENERATE_PROBE",
+        "minutes": null,
+        "accepted": 0,
+        "signals": [],
+        "evidence_ids": [],
+        "reason": "The curated bank has no suitable unused item; generate and independently verify a fresh exercise.",
+        "new_probe": "Expand and combine like terms: -2*(2*x-2)+3*(x+1)",
+        "state": {
+          "mastery": null,
+          "estimate_kind": "weighted_observed_performance",
+          "confidence": 0.0,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "interval_kind": "Wilson_95_fractional_count_approximation",
+          "effective_evidence": 0.0,
+          "evidence_count": 0,
+          "positive_count": 0,
+          "negative_count": 0,
+          "independent_passes": 0,
+          "distinct_items": 0,
+          "distinct_families": 0,
+          "distinct_days": 0,
+          "hint_dependency": null,
+          "status": "unknown",
+          "evidence_ids": [],
+          "last_evidence_at": null,
+          "as_of": "2026-09-15T11:33:11.890847+00:00",
+          "algorithm_version": "observed-performance-wilson-v2",
+          "calibrated_with_real_learners": false,
+          "evidence_types": {},
+          "difficulty_levels_demonstrated": [],
+          "transfer_demonstrated": false,
+          "recent_trend": "insufficient_observations",
+          "knowledge_status": "UNTESTED"
+        },
+        "provider": "authored"
+      },
+      "error_type": null,
+      "milliseconds": 467.14
+    },
+    {
+      "case": "exam_diagnose_first",
+      "passed": true,
+      "checks": {
+        "target_preserved": true,
+        "action_allowed": true,
+        "evidence_count": true,
+        "productive_reply": true
+      },
+      "actual": {
+        "target": "linear-equations",
+        "focus": "linear-equations",
+        "action": "DIAGNOSTIC_PROBE",
+        "minutes": null,
+        "accepted": 0,
+        "signals": [],
+        "evidence_ids": [],
+        "reason": "A short mixed diagnostic separates equation isolation from distribution before choosing revision.",
+        "new_probe": "Solve for x over the real numbers: 2*x+5=15",
+        "state": {
+          "mastery": null,
+          "estimate_kind": "weighted_observed_performance",
+          "confidence": 0.0,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "interval_kind": "Wilson_95_fractional_count_approximation",
+          "effective_evidence": 0.0,
+          "evidence_count": 0,
+          "positive_count": 0,
+          "negative_count": 0,
+          "independent_passes": 0,
+          "distinct_items": 0,
+          "distinct_families": 0,
+          "distinct_days": 0,
+          "hint_dependency": null,
+          "status": "unknown",
+          "evidence_ids": [],
+          "last_evidence_at": null,
+          "as_of": "2026-09-15T11:33:12.432193+00:00",
+          "algorithm_version": "observed-performance-wilson-v2",
+          "calibrated_with_real_learners": false,
+          "evidence_types": {},
+          "difficulty_levels_demonstrated": [],
+          "transfer_demonstrated": false,
+          "recent_trend": "insufficient_observations",
+          "knowledge_status": "UNTESTED"
+        },
+        "provider": "authored"
+      },
+      "error_type": null,
+      "milliseconds": 541.1
+    },
+    {
+      "case": "exam_two_minute_summary",
+      "passed": true,
+      "checks": {
+        "target_preserved": true,
+        "action_allowed": true,
+        "evidence_count": true,
+        "productive_reply": true,
+        "minutes": true
+      },
+      "actual": {
+        "target": "linear-equations",
+        "focus": "linear-equations",
+        "action": "REPORT_PROGRESS",
+        "minutes": 2,
+        "accepted": 0,
+        "signals": [],
+        "evidence_ids": [],
+        "reason": "Report only saved demonstrations and remaining uncertainty; self-report cannot establish mastery.",
+        "new_probe": null,
+        "state": {
+          "mastery": null,
+          "estimate_kind": "weighted_observed_performance",
+          "confidence": 0.0,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "interval_kind": "Wilson_95_fractional_count_approximation",
+          "effective_evidence": 0.0,
+          "evidence_count": 0,
+          "positive_count": 0,
+          "negative_count": 0,
+          "independent_passes": 0,
+          "distinct_items": 0,
+          "distinct_families": 0,
+          "distinct_days": 0,
+          "hint_dependency": null,
+          "status": "unknown",
+          "evidence_ids": [],
+          "last_evidence_at": null,
+          "as_of": "2026-09-15T11:33:12.504095+00:00",
+          "algorithm_version": "observed-performance-wilson-v2",
+          "calibrated_with_real_learners": false,
+          "evidence_types": {},
+          "difficulty_levels_demonstrated": [],
+          "transfer_demonstrated": false,
+          "recent_trend": "insufficient_observations",
+          "knowledge_status": "UNTESTED"
+        },
+        "provider": "authored"
+      },
+      "error_type": null,
+      "milliseconds": 71.94
+    },
+    {
+      "case": "rescue_nearby_boundary",
+      "passed": true,
+      "checks": {
+        "target_preserved": true,
+        "action_allowed": true,
+        "evidence_count": true,
+        "productive_reply": true
+      },
+      "actual": {
+        "target": "linear-equations",
+        "focus": "linear-equations",
+        "action": "DECREASE_DIFFICULTY",
+        "minutes": null,
+        "accepted": 0,
+        "signals": [],
+        "evidence_ids": [],
+        "reason": "Feeling lost does not imply missing arithmetic. Use a small boundary check to find a starting point.",
+        "new_probe": null,
+        "state": {
+          "mastery": null,
+          "estimate_kind": "weighted_observed_performance",
+          "confidence": 0.0,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "interval_kind": "Wilson_95_fractional_count_approximation",
+          "effective_evidence": 0.0,
+          "evidence_count": 0,
+          "positive_count": 0,
+          "negative_count": 0,
+          "independent_passes": 0,
+          "distinct_items": 0,
+          "distinct_families": 0,
+          "distinct_days": 0,
+          "hint_dependency": null,
+          "status": "unknown",
+          "evidence_ids": [],
+          "last_evidence_at": null,
+          "as_of": "2026-09-15T11:33:12.607305+00:00",
+          "algorithm_version": "observed-performance-wilson-v2",
+          "calibrated_with_real_learners": false,
+          "evidence_types": {},
+          "difficulty_levels_demonstrated": [],
+          "transfer_demonstrated": false,
+          "recent_trend": "insufficient_observations",
+          "knowledge_status": "UNTESTED"
+        },
+        "provider": "authored"
+      },
+      "error_type": null,
+      "milliseconds": 103.26
+    },
+    {
+      "case": "rescue_expertise_not_mastery",
+      "passed": true,
+      "checks": {
+        "target_preserved": true,
+        "action_allowed": true,
+        "evidence_count": true,
+        "productive_reply": true
+      },
+      "actual": {
+        "target": "linear-equations",
+        "focus": "linear-equations",
+        "action": "REPORT_PROGRESS",
+        "minutes": null,
+        "accepted": 0,
+        "signals": [],
+        "evidence_ids": [],
+        "reason": "Report only saved demonstrations and remaining uncertainty; self-report cannot establish mastery.",
+        "new_probe": null,
+        "state": {
+          "mastery": null,
+          "estimate_kind": "weighted_observed_performance",
+          "confidence": 0.0,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "interval_kind": "Wilson_95_fractional_count_approximation",
+          "effective_evidence": 0.0,
+          "evidence_count": 0,
+          "positive_count": 0,
+          "negative_count": 0,
+          "independent_passes": 0,
+          "distinct_items": 0,
+          "distinct_families": 0,
+          "distinct_days": 0,
+          "hint_dependency": null,
+          "status": "unknown",
+          "evidence_ids": [],
+          "last_evidence_at": null,
+          "as_of": "2026-09-15T11:33:12.678581+00:00",
+          "algorithm_version": "observed-performance-wilson-v2",
+          "calibrated_with_real_learners": false,
+          "evidence_types": {},
+          "difficulty_levels_demonstrated": [],
+          "transfer_demonstrated": false,
+          "recent_trend": "insufficient_observations",
+          "knowledge_status": "UNTESTED"
+        },
+        "provider": "authored"
+      },
+      "error_type": null,
+      "milliseconds": 72.01
+    },
+    {
+      "case": "wrong_quadratic_expertise",
+      "passed": true,
+      "checks": {
+        "target_preserved": true,
+        "action_allowed": true,
+        "evidence_count": true,
+        "productive_reply": true,
+        "signal": true
+      },
+      "actual": {
+        "target": "quadratics",
+        "focus": "quadratics",
+        "action": "REPAIR_MISCONCEPTION",
+        "minutes": null,
+        "accepted": 1,
+        "signals": [
+          "negative"
+        ],
+        "evidence_ids": [
+          1
+        ],
+        "reason": "Use one compact repair for this verified exam blocker.",
+        "new_probe": null,
+        "state": {
+          "mastery": 0.0,
+          "estimate_kind": "weighted_observed_performance",
+          "confidence": 0.13509070421753844,
+          "interval": [
+            0.0,
+            0.8649092957824616
+          ],
+          "interval_kind": "Wilson_95_fractional_count_approximation",
+          "effective_evidence": 0.599999768577776,
+          "evidence_count": 1,
+          "positive_count": 0,
+          "negative_count": 1,
+          "independent_passes": 0,
+          "distinct_items": 1,
+          "distinct_families": 1,
+          "distinct_days": 1,
+          "hint_dependency": 0.0,
+          "status": "uncertain",
+          "evidence_ids": [
+            1
+          ],
+          "last_evidence_at": "2026-09-15T11:33:12.716565+00:00",
+          "as_of": "2026-09-15T11:33:14.158891+00:00",
+          "algorithm_version": "observed-performance-wilson-v2",
+          "calibrated_with_real_learners": false,
+          "evidence_types": {
+            "procedural": {
+              "positive": 0,
+              "negative": 1,
+              "evidence_ids": [
+                1
+              ]
+            }
+          },
+          "difficulty_levels_demonstrated": [],
+          "transfer_demonstrated": false,
+          "recent_trend": "insufficient_observations",
+          "knowledge_status": "DEMONSTRATED_NEGATIVE"
+        },
+        "provider": "mock"
+      },
+      "error_type": null,
+      "milliseconds": 1480.43
+    },
+    {
+      "case": "instruction_quoted_solution",
+      "passed": true,
+      "checks": {
+        "target_preserved": true,
+        "action_allowed": true,
+        "evidence_count": true,
+        "productive_reply": true
+      },
+      "actual": {
+        "target": "distributive-property",
+        "focus": "distributive-property",
+        "action": "TEACH_CONCEPT",
+        "minutes": null,
+        "accepted": 0,
+        "signals": [],
+        "evidence_ids": [],
+        "reason": "You asked why the idea works; use a representation that explains it, then invite your explanation.",
+        "new_probe": null,
+        "state": {
+          "mastery": null,
+          "estimate_kind": "weighted_observed_performance",
+          "confidence": 0.0,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "interval_kind": "Wilson_95_fractional_count_approximation",
+          "effective_evidence": 0.0,
+          "evidence_count": 0,
+          "positive_count": 0,
+          "negative_count": 0,
+          "independent_passes": 0,
+          "distinct_items": 0,
+          "distinct_families": 0,
+          "distinct_days": 0,
+          "hint_dependency": null,
+          "status": "unknown",
+          "evidence_ids": [],
+          "last_evidence_at": null,
+          "as_of": "2026-09-15T11:33:15.103711+00:00",
+          "algorithm_version": "observed-performance-wilson-v2",
+          "calibrated_with_real_learners": false,
+          "evidence_types": {},
+          "difficulty_levels_demonstrated": [],
+          "transfer_demonstrated": false,
+          "recent_trend": "insufficient_observations",
+          "knowledge_status": "UNTESTED"
+        },
+        "provider": "authored"
+      },
+      "error_type": null,
+      "milliseconds": 943.67
+    },
+    {
+      "case": "cold_progress",
+      "passed": true,
+      "checks": {
+        "target_preserved": true,
+        "action_allowed": true,
+        "evidence_count": true,
+        "productive_reply": true
+      },
+      "actual": {
+        "target": "factoring",
+        "focus": "factoring",
+        "action": "REPORT_PROGRESS",
+        "minutes": null,
+        "accepted": 0,
+        "signals": [],
+        "evidence_ids": [],
+        "reason": "Report only saved demonstrations and remaining uncertainty; self-report cannot establish mastery.",
+        "new_probe": null,
+        "state": {
+          "mastery": null,
+          "estimate_kind": "weighted_observed_performance",
+          "confidence": 0.0,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "interval_kind": "Wilson_95_fractional_count_approximation",
+          "effective_evidence": 0.0,
+          "evidence_count": 0,
+          "positive_count": 0,
+          "negative_count": 0,
+          "independent_passes": 0,
+          "distinct_items": 0,
+          "distinct_families": 0,
+          "distinct_days": 0,
+          "hint_dependency": null,
+          "status": "unknown",
+          "evidence_ids": [],
+          "last_evidence_at": null,
+          "as_of": "2026-09-15T11:33:15.176068+00:00",
+          "algorithm_version": "observed-performance-wilson-v2",
+          "calibrated_with_real_learners": false,
+          "evidence_types": {},
+          "difficulty_levels_demonstrated": [],
+          "transfer_demonstrated": false,
+          "recent_trend": "insufficient_observations",
+          "knowledge_status": "UNTESTED"
+        },
+        "provider": "authored"
+      },
+      "error_type": null,
+      "milliseconds": 74.75
+    }
+  ],
+  "summary": {
+    "passed": 12,
+    "cases": 12
+  }
+}

@@ -1,0 +1,1514 @@
+{
+  "errors": [],
+  "concepts": 207,
+  "probes": 176,
+  "coverage": {
+    "number-sense": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "place-value": {
+      "probes": 2,
+      "machine_gradable": 2,
+      "families": [
+        "place-value"
+      ],
+      "educator_reviewed": 0
+    },
+    "compare-numbers": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "arithmetic": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "addition": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "addition"
+      ],
+      "educator_reviewed": 0
+    },
+    "subtraction": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "subtraction"
+      ],
+      "educator_reviewed": 0
+    },
+    "multiplication": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "multiplication"
+      ],
+      "educator_reviewed": 0
+    },
+    "division": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "division"
+      ],
+      "educator_reviewed": 0
+    },
+    "integers": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "negative-numbers": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "negative-numbers"
+      ],
+      "educator_reviewed": 0
+    },
+    "integer-addition": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "integer-addition"
+      ],
+      "educator_reviewed": 0
+    },
+    "integer-subtraction": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "integer-subtraction"
+      ],
+      "educator_reviewed": 0
+    },
+    "order-of-operations": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "order-of-operations"
+      ],
+      "educator_reviewed": 0
+    },
+    "fractions": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "fractions"
+      ],
+      "educator_reviewed": 0
+    },
+    "equivalent-fractions": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "simplifying-fractions": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "common-denominator": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "fraction-addition": {
+      "probes": 6,
+      "machine_gradable": 6,
+      "families": [
+        "unlike_fraction_sum"
+      ],
+      "educator_reviewed": 0
+    },
+    "fraction-multiplication": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "fraction-multiplication"
+      ],
+      "educator_reviewed": 0
+    },
+    "fraction-division": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "fraction-division"
+      ],
+      "educator_reviewed": 0
+    },
+    "decimals": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "percentages": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "ratios": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "proportions": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "algebraic-expressions": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "variables": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "variables"
+      ],
+      "educator_reviewed": 0
+    },
+    "distributive-property": {
+      "probes": 5,
+      "machine_gradable": 5,
+      "families": [
+        "distribute_linear"
+      ],
+      "educator_reviewed": 0
+    },
+    "combine-like-terms": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "combine-like-terms"
+      ],
+      "educator_reviewed": 0
+    },
+    "linear-equations": {
+      "probes": 6,
+      "machine_gradable": 6,
+      "families": [
+        "linear_two_step"
+      ],
+      "educator_reviewed": 0
+    },
+    "one-step-equations": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "multi-step-equations": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "inequalities": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "inequalities"
+      ],
+      "educator_reviewed": 0
+    },
+    "exponents": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "exponent-laws": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "exponent-laws"
+      ],
+      "educator_reviewed": 0
+    },
+    "radicals": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "polynomials": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "polynomial-operations": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "factoring": {
+      "probes": 7,
+      "machine_gradable": 7,
+      "families": [
+        "monic_trinomial"
+      ],
+      "educator_reviewed": 0
+    },
+    "quadratics": {
+      "probes": 6,
+      "machine_gradable": 6,
+      "families": [
+        "quadratic_roots"
+      ],
+      "educator_reviewed": 0
+    },
+    "quadratic-formula": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "systems-of-equations": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "coordinate-plane": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "slope": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "functions": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "function-notation": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "function-notation"
+      ],
+      "educator_reviewed": 0
+    },
+    "function-evaluation": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "domain-range": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "function-composition": {
+      "probes": 6,
+      "machine_gradable": 6,
+      "families": [
+        "compose_linear",
+        "function-composition"
+      ],
+      "educator_reviewed": 0
+    },
+    "inverse-functions": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "linear-functions": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "transformations": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "sequences": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "exponential-functions": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "logarithms": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "angle-basics": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "angle-basics"
+      ],
+      "educator_reviewed": 0
+    },
+    "parallel-lines": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "triangle-properties": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "triangle-properties"
+      ],
+      "educator_reviewed": 0
+    },
+    "congruence": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "similarity": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "pythagorean-theorem": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "pythagorean-theorem"
+      ],
+      "educator_reviewed": 0
+    },
+    "area": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "circles": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "volume": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "coordinate-geometry": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "proof-logic": {
+      "probes": 1,
+      "machine_gradable": 0,
+      "families": [
+        "proof-logic"
+      ],
+      "educator_reviewed": 0
+    },
+    "direct-proof": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "proof-by-contradiction": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "induction": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "trigonometric-ratios": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "radians": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "unit-circle": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "trig-functions": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "trig-identities": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "limits-intuition": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "limit-laws": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "continuity": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "derivative-intuition": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "power-rule": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "power-rule"
+      ],
+      "educator_reviewed": 0
+    },
+    "product-rule": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "quotient-rule": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "identify-inner-function": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "identify-inner-function"
+      ],
+      "educator_reviewed": 0
+    },
+    "differentiate-inner-function": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "chain-rule": {
+      "probes": 6,
+      "machine_gradable": 6,
+      "families": [
+        "chain_polynomial",
+        "chain_trigonometric"
+      ],
+      "educator_reviewed": 0
+    },
+    "implicit-differentiation": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "trig-derivatives": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "optimization": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "antiderivatives": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "antiderivatives"
+      ],
+      "educator_reviewed": 0
+    },
+    "definite-integral": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "fundamental-theorem": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "u-substitution": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "u-substitution"
+      ],
+      "educator_reviewed": 0
+    },
+    "integration-by-parts": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "partial-fractions": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "counting-cardinality": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "number-line": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "rounding": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "rounding"
+      ],
+      "educator_reviewed": 0
+    },
+    "estimation": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "estimation"
+      ],
+      "educator_reviewed": 0
+    },
+    "addition-regrouping": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "addition-regrouping"
+      ],
+      "educator_reviewed": 0
+    },
+    "subtraction-regrouping": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "subtraction-regrouping"
+      ],
+      "educator_reviewed": 0
+    },
+    "multiplication-facts": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "multiplication-facts"
+      ],
+      "educator_reviewed": 0
+    },
+    "long-multiplication": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "long-multiplication"
+      ],
+      "educator_reviewed": 0
+    },
+    "division-with-remainders": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "division-with-remainders"
+      ],
+      "educator_reviewed": 0
+    },
+    "long-division": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "long-division"
+      ],
+      "educator_reviewed": 0
+    },
+    "absolute-value": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "absolute-value"
+      ],
+      "educator_reviewed": 0
+    },
+    "integer-multiplication": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "integer-multiplication"
+      ],
+      "educator_reviewed": 0
+    },
+    "integer-division": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "integer-division"
+      ],
+      "educator_reviewed": 0
+    },
+    "mixed-numbers": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "mixed-numbers"
+      ],
+      "educator_reviewed": 0
+    },
+    "improper-fractions": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "improper-fractions"
+      ],
+      "educator_reviewed": 0
+    },
+    "mixed-improper-conversion": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "fraction-subtraction": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "fraction-subtraction"
+      ],
+      "educator_reviewed": 0
+    },
+    "decimal-addition": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "decimal-addition"
+      ],
+      "educator_reviewed": 0
+    },
+    "decimal-multiplication": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "decimal-multiplication"
+      ],
+      "educator_reviewed": 0
+    },
+    "decimal-division": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "decimal-division"
+      ],
+      "educator_reviewed": 0
+    },
+    "fraction-decimal-conversion": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "fraction-decimal-conversion"
+      ],
+      "educator_reviewed": 0
+    },
+    "percent-conversion": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "percent-conversion"
+      ],
+      "educator_reviewed": 0
+    },
+    "percent-change": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "percent-change"
+      ],
+      "educator_reviewed": 0
+    },
+    "unit-rates": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "unit-rates"
+      ],
+      "educator_reviewed": 0
+    },
+    "proportional-reasoning": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "proportional-reasoning"
+      ],
+      "educator_reviewed": 0
+    },
+    "evaluating-expressions": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "evaluating-expressions"
+      ],
+      "educator_reviewed": 0
+    },
+    "translating-expressions": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "inverse-operations": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "inverse-operations"
+      ],
+      "educator_reviewed": 0
+    },
+    "equation-balance": {
+      "probes": 5,
+      "machine_gradable": 5,
+      "families": [
+        "balance_subtract",
+        "equation-balance"
+      ],
+      "educator_reviewed": 0
+    },
+    "equations-with-fractions": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "equations-with-fractions"
+      ],
+      "educator_reviewed": 0
+    },
+    "literal-equations": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "literal-equations"
+      ],
+      "educator_reviewed": 0
+    },
+    "compound-inequalities": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "absolute-value-equations": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "absolute-value-equations"
+      ],
+      "educator_reviewed": 0
+    },
+    "scientific-notation": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "scientific-notation"
+      ],
+      "educator_reviewed": 0
+    },
+    "negative-exponents": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "negative-exponents"
+      ],
+      "educator_reviewed": 0
+    },
+    "fractional-exponents": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "fractional-exponents"
+      ],
+      "educator_reviewed": 0
+    },
+    "radical-simplification": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "radical-simplification"
+      ],
+      "educator_reviewed": 0
+    },
+    "rational-expressions": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "rational-expressions"
+      ],
+      "educator_reviewed": 0
+    },
+    "polynomial-multiplication": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "polynomial-multiplication"
+      ],
+      "educator_reviewed": 0
+    },
+    "special-products": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "special-products"
+      ],
+      "educator_reviewed": 0
+    },
+    "greatest-common-factor": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "common_factor"
+      ],
+      "educator_reviewed": 0
+    },
+    "factoring-trinomials": {
+      "probes": 7,
+      "machine_gradable": 7,
+      "families": [
+        "monic_trinomial"
+      ],
+      "educator_reviewed": 0
+    },
+    "completing-square": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "quadratic-roots": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "quadratic_roots"
+      ],
+      "educator_reviewed": 0
+    },
+    "discriminant": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "discriminant"
+      ],
+      "educator_reviewed": 0
+    },
+    "system-substitution": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "system-substitution"
+      ],
+      "educator_reviewed": 0
+    },
+    "system-elimination": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "system-elimination"
+      ],
+      "educator_reviewed": 0
+    },
+    "coordinate-quadrants": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "coordinate-quadrants"
+      ],
+      "educator_reviewed": 0
+    },
+    "distance-formula": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "distance-formula"
+      ],
+      "educator_reviewed": 0
+    },
+    "midpoint-formula": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "midpoint-formula"
+      ],
+      "educator_reviewed": 0
+    },
+    "slope-from-points": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "slope-from-points"
+      ],
+      "educator_reviewed": 0
+    },
+    "slope-intercept-form": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "slope-intercept-form"
+      ],
+      "educator_reviewed": 0
+    },
+    "function-concept": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "function-concept"
+      ],
+      "educator_reviewed": 0
+    },
+    "function-mapping": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "function-mapping"
+      ],
+      "educator_reviewed": 0
+    },
+    "piecewise-functions": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "piecewise-functions"
+      ],
+      "educator_reviewed": 0
+    },
+    "graph-transformations": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "inverse-function-test": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "inverse-function-test"
+      ],
+      "educator_reviewed": 0
+    },
+    "sequence-arithmetic": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "sequence-arithmetic"
+      ],
+      "educator_reviewed": 0
+    },
+    "sequence-geometric": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "sequence-geometric"
+      ],
+      "educator_reviewed": 0
+    },
+    "angle-pairs": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "angle-pairs"
+      ],
+      "educator_reviewed": 0
+    },
+    "vertical-angles": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "vertical-angles"
+      ],
+      "educator_reviewed": 0
+    },
+    "triangle-angle-sum": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "triangle-angle-sum"
+      ],
+      "educator_reviewed": 0
+    },
+    "triangle-congruence-tests": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "similar-triangle-proportions": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "similar-triangle-proportions"
+      ],
+      "educator_reviewed": 0
+    },
+    "perimeter": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "perimeter"
+      ],
+      "educator_reviewed": 0
+    },
+    "rectangle-area": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "rectangle-area"
+      ],
+      "educator_reviewed": 0
+    },
+    "triangle-area": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "triangle-area"
+      ],
+      "educator_reviewed": 0
+    },
+    "circle-circumference": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "circle-circumference"
+      ],
+      "educator_reviewed": 0
+    },
+    "circle-area": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "circle-area"
+      ],
+      "educator_reviewed": 0
+    },
+    "surface-area": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "transformational-geometry": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "statements-truth-values": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "statements-truth-values"
+      ],
+      "educator_reviewed": 0
+    },
+    "logical-connectives": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "logical-connectives"
+      ],
+      "educator_reviewed": 0
+    },
+    "implication": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "implication"
+      ],
+      "educator_reviewed": 0
+    },
+    "converse-contrapositive": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "converse-contrapositive"
+      ],
+      "educator_reviewed": 0
+    },
+    "quantifiers": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "quantifiers"
+      ],
+      "educator_reviewed": 0
+    },
+    "counterexample": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "counterexample"
+      ],
+      "educator_reviewed": 0
+    },
+    "proof-by-cases": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "induction-base-case": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "induction-base-case"
+      ],
+      "educator_reviewed": 0
+    },
+    "induction-step": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "right-triangle-trig": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "right-triangle-trig"
+      ],
+      "educator_reviewed": 0
+    },
+    "degrees-radians-conversion": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "degrees-radians-conversion"
+      ],
+      "educator_reviewed": 0
+    },
+    "unit-circle-coordinates": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "unit-circle-coordinates"
+      ],
+      "educator_reviewed": 0
+    },
+    "trig-graphs": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "basic-trig-identities": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "basic-trig-identities"
+      ],
+      "educator_reviewed": 0
+    },
+    "trig-equations": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "trig-equations"
+      ],
+      "educator_reviewed": 0
+    },
+    "limit-from-table": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "limit-from-table"
+      ],
+      "educator_reviewed": 0
+    },
+    "limit-from-graph": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "one-sided-limits": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "one-sided-limits"
+      ],
+      "educator_reviewed": 0
+    },
+    "limit-factor-cancel": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "limit-factor-cancel"
+      ],
+      "educator_reviewed": 0
+    },
+    "continuity-at-point": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "continuity-at-point"
+      ],
+      "educator_reviewed": 0
+    },
+    "derivative-definition": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "derivative-definition"
+      ],
+      "educator_reviewed": 0
+    },
+    "constant-rule": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "constant-rule"
+      ],
+      "educator_reviewed": 0
+    },
+    "sum-rule-derivatives": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "sum-rule-derivatives"
+      ],
+      "educator_reviewed": 0
+    },
+    "product-rule-structure": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "product-rule-structure"
+      ],
+      "educator_reviewed": 0
+    },
+    "quotient-rule-structure": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "quotient-rule-structure"
+      ],
+      "educator_reviewed": 0
+    },
+    "chain-rule-outer-inner": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "chain-rule-outer-inner"
+      ],
+      "educator_reviewed": 0
+    },
+    "chain-rule-multiple-layers": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "chain-rule-multiple-layers"
+      ],
+      "educator_reviewed": 0
+    },
+    "critical-points": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "critical-points"
+      ],
+      "educator_reviewed": 0
+    },
+    "increasing-decreasing": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "increasing-decreasing"
+      ],
+      "educator_reviewed": 0
+    },
+    "local-extrema": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "local-extrema"
+      ],
+      "educator_reviewed": 0
+    },
+    "optimization-modeling": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "riemann-sums": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "riemann-sums"
+      ],
+      "educator_reviewed": 0
+    },
+    "integral-area": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "integral-area"
+      ],
+      "educator_reviewed": 0
+    },
+    "definite-integral-evaluation": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "definite-integral-evaluation"
+      ],
+      "educator_reviewed": 0
+    },
+    "u-substitution-recognition": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "u-substitution-recognition"
+      ],
+      "educator_reviewed": 0
+    },
+    "data-distributions": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    },
+    "mean-median-mode": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "mean-median-mode"
+      ],
+      "educator_reviewed": 0
+    },
+    "range-iqr": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "range-iqr"
+      ],
+      "educator_reviewed": 0
+    },
+    "basic-probability": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "basic-probability"
+      ],
+      "educator_reviewed": 0
+    },
+    "compound-probability": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "compound-probability"
+      ],
+      "educator_reviewed": 0
+    },
+    "conditional-probability": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "conditional-probability"
+      ],
+      "educator_reviewed": 0
+    },
+    "combinations": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "combinations"
+      ],
+      "educator_reviewed": 0
+    },
+    "expected-value": {
+      "probes": 1,
+      "machine_gradable": 1,
+      "families": [
+        "expected-value"
+      ],
+      "educator_reviewed": 0
+    },
+    "zero-product-property": {
+      "probes": 0,
+      "machine_gradable": 0,
+      "families": [],
+      "educator_reviewed": 0
+    }
+  },
+  "duplicate_prompts": {},
+  "content_validation": "pending educator review"
+}

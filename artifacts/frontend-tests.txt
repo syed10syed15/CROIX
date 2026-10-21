@@ -1,0 +1,20 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> @xeno/web@0.3.3 test
+> vitest run
+
+
+ RUN  v2.1.5 /workspace/scratch/b04c85df09e3/Xeno-Math-Multi-Engine-v3.3-Planner/apps/web
+
+ ✓ src/__tests__/learner.test.jsx (6 tests) 67ms
+stderr | src/__tests__/flow.test.jsx > cold progress displays no invented percentages or trend
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/__tests__/flow.test.jsx (6 tests) 352ms
+
+ Test Files  2 passed (2)
+      Tests  12 passed (12)
+   Start at  01:03:23
+   Duration  3.33s (transform 671ms, setup 0ms, collect 997ms, tests 419ms, environment 1.63s, prepare 869ms)
+

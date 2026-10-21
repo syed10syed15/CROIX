@@ -1,0 +1,138 @@
+{
+  "source": "Independent synthetic regression cases; pending educator review",
+  "mathematics": [
+    {
+      "id": "rational-correct",
+      "answer": "14/24",
+      "expected": "7/12",
+      "kind": "numeric",
+      "status": "verified"
+    },
+    {
+      "id": "rational-wrong",
+      "answer": "7/12",
+      "expected": "2/5",
+      "kind": "numeric",
+      "status": "incorrect"
+    },
+    {
+      "id": "distribution",
+      "answer": "6*x-21",
+      "expected": "3*(2*x-7)",
+      "kind": "expression",
+      "status": "verified"
+    },
+    {
+      "id": "distribution-error",
+      "answer": "6*x-7",
+      "expected": "3*(2*x-7)",
+      "kind": "expression",
+      "status": "incorrect"
+    },
+    {
+      "id": "factor-form",
+      "answer": "(x+4)*(x+7)",
+      "expected": "x^2+11*x+28",
+      "kind": "factored",
+      "status": "verified"
+    },
+    {
+      "id": "factor-unexpanded",
+      "answer": "1*(x^2+11*x+28)",
+      "expected": "x^2+11*x+28",
+      "kind": "factored",
+      "status": "incorrect"
+    },
+    {
+      "id": "roots",
+      "answer": "-4,-7",
+      "expected": "-7,-4",
+      "kind": "equation",
+      "status": "verified"
+    },
+    {
+      "id": "one-root-missing",
+      "answer": "-4",
+      "expected": "-7,-4",
+      "kind": "equation",
+      "status": "incorrect"
+    },
+    {
+      "id": "derivative",
+      "answer": "18*x*(3*x^2+2)^2",
+      "expected": "18*x*(3*x^2+2)^2",
+      "source": "(3*x^2+2)^3",
+      "kind": "derivative",
+      "status": "verified"
+    },
+    {
+      "id": "derivative-source-mismatch",
+      "answer": "3*(3*x^2+2)^2",
+      "expected": "3*(3*x^2+2)^2",
+      "source": "(3*x^2+2)^3",
+      "kind": "derivative",
+      "status": "incorrect"
+    },
+    {
+      "id": "integral",
+      "answer": "x^3+4*x+9",
+      "expected": "x^3+4*x",
+      "source": "3*x^2+4",
+      "kind": "integral",
+      "status": "verified"
+    },
+    {
+      "id": "parser-injection",
+      "answer": "__import__('os').system('true')",
+      "expected": "1",
+      "kind": "numeric",
+      "status": "unknown"
+    },
+    {
+      "id": "resource-limit",
+      "answer": "2^99999999",
+      "expected": "2",
+      "kind": "numeric",
+      "status": "unknown"
+    },
+    {
+      "id": "prose-abstention",
+      "answer": "probably around seven",
+      "expected": "7",
+      "kind": "numeric",
+      "status": "unknown"
+    }
+  ],
+  "reasoning": [
+    {
+      "id": "valid-factor-step",
+      "concept": "quadratics",
+      "source": "x^2+11*x+28=0",
+      "steps": [
+        "x^2+11*x+28=0",
+        "(x+4)*(x+7)=0"
+      ],
+      "signal": true
+    },
+    {
+      "id": "invalid-factor-step",
+      "concept": "quadratics",
+      "source": "x^2+11*x+28=0",
+      "steps": [
+        "x^2+11*x+28=0",
+        "(x+2)*(x+14)=0"
+      ],
+      "signal": false
+    },
+    {
+      "id": "unanchored-work",
+      "concept": "quadratics",
+      "source": "x^2+11*x+28=0",
+      "steps": [
+        "x+x",
+        "2*x"
+      ],
+      "signal": null
+    }
+  ]
+}

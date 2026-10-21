@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "parsed_files": [
+    "docker-compose.yml",
+    "docker-compose.backend.yml",
+    "render.yaml",
+    ".github/workflows/ci.yml"
+  ],
+  "configuration_assertions": 5,
+  "docker_executed": false,
+  "render_deployed": false
+}

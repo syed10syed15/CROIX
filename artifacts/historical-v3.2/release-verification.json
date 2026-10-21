@@ -1,0 +1,69 @@
+{
+  "release": "3.2.0-evidence",
+  "canonical_input": "Xeno-Math-Multi-Engine-v3.1(1).zip",
+  "generated_at": "2026-09-10T05:20:23.060299+00:00",
+  "backend": {
+    "tests": 109,
+    "passed": 109,
+    "failures": 0,
+    "seconds": 58.436,
+    "line_coverage_percent": 80.59240975007714
+  },
+  "frontend": {
+    "tests": 8,
+    "passed": 8,
+    "build": "passed",
+    "validation": "Vitest/jsdom, not full browser automation"
+  },
+  "subsystem_benchmark": {
+    "cases": 29,
+    "passed": 29,
+    "type": "independent synthetic software scenarios"
+  },
+  "legacy_verifier_benchmark": {
+    "items": 140,
+    "correct_accept_rate": 1.0,
+    "wrong_reject_rate": 1.0,
+    "type": "reference-answer self-consistency, not a model benchmark"
+  },
+  "proof_benchmark": {
+    "items": 6,
+    "passed": 6
+  },
+  "runtime_http_smoke": {
+    "validation": "local HTTP smoke with mock language provider",
+    "real_learners": 0,
+    "checks": {
+      "ready": true,
+      "cold_start_unknown": true,
+      "full_loop": true,
+      "retry_deduplicated": true,
+      "decision_evidence_links": true,
+      "committed_sse": true,
+      "followup_outcome": true,
+      "review_scheduled": true,
+      "vite_serves_application": true
+    },
+    "passed": true
+  },
+  "custom_model": {
+    "training": "not run",
+    "configuration_data_dry_run": "passed",
+    "actual_model_predictions_evaluated": 0,
+    "registered_models": 0
+  },
+  "real_learner_validation": {
+    "participants": 0,
+    "learning_gain": "not established",
+    "mastery_calibration": "not established",
+    "optimal_policy": "not established"
+  },
+  "unrun_gates": [
+    "Full browser validation: remote connection did not complete",
+    "Dependency vulnerability scan: automatic approval rejected disclosure of repository dependency metadata to the public npm registry",
+    "Live PostgreSQL, Redis and Docker deployment tests: executables/services unavailable",
+    "Live model and email-provider tests: no configured credentials used",
+    "GPU training and adapter inference: not executed",
+    "Real-learner effectiveness and calibration study: not conducted"
+  ]
+}

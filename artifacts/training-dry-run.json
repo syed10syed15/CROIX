@@ -1,0 +1,9 @@
+{
+  "status": "DRY_RUN_OK",
+  "run_name": "xeno-math-sft-v0",
+  "base_model": "Qwen/Qwen2.5-Math-7B-Instruct",
+  "output_dir": "artifacts/xeno-math-sft-v0",
+  "qlora": true,
+  "train_file": "ml/datasets/prepared/train.jsonl",
+  "data_validation": "nonempty validated messages; no group overlap"
+}

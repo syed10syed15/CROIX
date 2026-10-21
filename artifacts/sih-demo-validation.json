@@ -1,0 +1,22 @@
+{
+  "release": "Xeno-Math-Multi-Engine-v3.3-SIH-Demo",
+  "changes": [
+    "authentication required by default in the presentation UI",
+    "local-only SIH demo login issues normal access/refresh tokens",
+    "sign out returns to login and clears browser learner-session state",
+    "interactive Settings appearance and sign-out controls",
+    "frontend API/SSE parsing hardened against malformed transport JSON",
+    "model structured JSON parser tolerates BOM/fences/short prefixes before schema validation",
+    "SIH demo guide and one-command launcher added"
+  ],
+  "validation_executed_here": {
+    "backend_demo_release_tests": "7 passed",
+    "provider_contract_tests": "2 passed",
+    "python_compileall": "passed",
+    "frontend_source_parse": "20 JS/JSX files, 0 syntax errors"
+  },
+  "limitations": [
+    "Full npm build/test was not rerun in this execution environment because package registry access is unavailable.",
+    "The user's immediately preceding TestFix baseline had already passed 207 backend tests, 45 critical safeguards, 12 frontend tests, lint, build, benchmarks, local smoke, and live Groq/Gemini/fallback checks. Re-run the included commands locally after extraction before the hackathon presentation."
+  ]
+}

@@ -1,0 +1,2942 @@
+[
+  {
+    "path": ".dockerignore",
+    "bytes": 41,
+    "sha256": "a3731f598f69493c502221edd45bd5ac5ee7dead9a2b7630e4eb55390bb9862a",
+    "lines": 5
+  },
+  {
+    "path": ".env.example",
+    "bytes": 2105,
+    "sha256": "2dea1bf81d5877c2cd31176830db95bea85b0ac2e310d189e08f460ffe199ea9",
+    "lines": 76
+  },
+  {
+    "path": ".github/workflows/ci.yml",
+    "bytes": 1196,
+    "sha256": "6953ee3ded6b5df78ed336844b1ad91bcfa9662a6ab98fbda71d91d9bfe19755",
+    "lines": 30
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 117,
+    "sha256": "ea81d43243e761f025cc2cb3b250d50677bd93f84b6b43dba6eeb08dbd0442a4",
+    "lines": 13
+  },
+  {
+    "path": "CONTRIBUTING.md",
+    "bytes": 700,
+    "sha256": "f088ebacf64b50cccfa17ed821f687f0773bb96fae5fce51cfa2c8beb2e0acd3",
+    "lines": 9
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 79,
+    "sha256": "75d3659b7fe810c3037d607124487332f7acf86f8113acda7ed82b71c18a27e7",
+    "lines": 1
+  },
+  {
+    "path": "MANIFEST.sha256",
+    "bytes": 19394,
+    "sha256": "3833b2421f5b3dd5e250d95e8f440d5e28529b69ef4396ae3276afea5e487d40",
+    "lines": 201
+  },
+  {
+    "path": "MANIFEST.sha256.json",
+    "bytes": 26463,
+    "sha256": "41e4aacc119cafb8d96ecd0866e1d54583d3f38a2a90ec50bfa1661cd248b5a6",
+    "lines": 257,
+    "json_valid": true
+  },
+  {
+    "path": "README.md",
+    "bytes": 4573,
+    "sha256": "1ff4cceb20396547db5bdee8c4eaf2ec1b26cf205c03fa4c9960de87f9da3dc0",
+    "lines": 73
+  },
+  {
+    "path": "RELEASE_NOTES.md",
+    "bytes": 3474,
+    "sha256": "72bda44eac2436e4288bdb4c847dbc6e32deeed3e625ba1890452bd6f08d7c58",
+    "lines": 61
+  },
+  {
+    "path": "SECURITY.md",
+    "bytes": 110,
+    "sha256": "e9eb42af22de3537981f7a2c0a57bbdcdf966e8d100616f57815a75de8d66406",
+    "lines": 2
+  },
+  {
+    "path": "SOURCE_MANIFEST.md",
+    "bytes": 16951,
+    "sha256": "0d69b29506b0f311a0967e715c2e73c3d3287438f2e67534c94b906f659afec8",
+    "lines": 248
+  },
+  {
+    "path": "apps/api/.env.example",
+    "bytes": 2105,
+    "sha256": "2dea1bf81d5877c2cd31176830db95bea85b0ac2e310d189e08f460ffe199ea9",
+    "lines": 76
+  },
+  {
+    "path": "apps/api/Dockerfile",
+    "bytes": 589,
+    "sha256": "e2182fe71c847d43ba5dae00ccf366bb71d47aca2ba40e983d5e2f0cb5ee27c6",
+    "lines": 12
+  },
+  {
+    "path": "apps/api/alembic.ini",
+    "bytes": 568,
+    "sha256": "585e75ae1616d5496faa1094a9cc5ec82385d832dc226d89bca4f5632ca51889",
+    "lines": 31
+  },
+  {
+    "path": "apps/api/app/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0,
+    "definitions": [],
+    "imports": []
+  },
+  {
+    "path": "apps/api/app/ai/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0,
+    "definitions": [],
+    "imports": []
+  },
+  {
+    "path": "apps/api/app/ai/agents/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/app/ai/batch.py",
+    "bytes": 1671,
+    "sha256": "37673e5a23378500407d8e1eb6697b14d614901ffc3e46857601c7ff2984dca4",
+    "lines": 49,
+    "definitions": [
+      "BatchItem",
+      "structured_batch",
+      "run"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import asyncio",
+      "from dataclasses import dataclass",
+      "from .model_router import ModelTask, model_router"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/evaluation/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/app/ai/guardrails/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/app/ai/model_registry.py",
+    "bytes": 1202,
+    "sha256": "56d1d686237917d8204777ca3599ce65d3587882f6a0ddd298773a57912ec222",
+    "lines": 24,
+    "definitions": [
+      "load_model_registry",
+      "local_model_eligible"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import json, os",
+      "from pathlib import Path",
+      "from ..config import settings"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/model_router.py",
+    "bytes": 13817,
+    "sha256": "b3d56720064130148772ca1076b414e8c8e031dbf72f307e75ba2facb6dd898d",
+    "lines": 271,
+    "definitions": [
+      "ModelTask",
+      "RouteDecision",
+      "TaskProfile",
+      "ModelRouter",
+      "profile",
+      "_providers",
+      "route",
+      "_provider",
+      "generate_text",
+      "generate_structured",
+      "stream_text",
+      "analyze_multimodal"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import asyncio",
+      "import json",
+      "import time",
+      "from jsonschema import Draft202012Validator",
+      "from dataclasses import dataclass",
+      "from enum import Enum",
+      "from typing import AsyncIterator",
+      "from .providers.base import Generation, LLMProvider",
+      "from .providers.gemini import GeminiProvider",
+      "from .providers.groq import GroqProvider",
+      "from .providers.mock import MockProvider",
+      "from .providers.openai import OpenAIProvider",
+      "from .providers.xeno_local import XenoLocalProvider",
+      "from ..config import settings",
+      "from .model_registry import local_model_eligible"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/pipelines/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/app/ai/pipelines/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0,
+    "definitions": [],
+    "imports": []
+  },
+  {
+    "path": "apps/api/app/ai/pipelines/evidence.py",
+    "bytes": 4489,
+    "sha256": "4dba164960d71a4893a982e2b6f8900d48ae9def5e8ccabf1b8e48dfbaaadae2",
+    "lines": 89,
+    "definitions": [
+      "extract"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from pydantic import ValidationError",
+      "from ...knowledge import GRAPH, normalize, ancestors",
+      "from ...schemas import EvidenceExtraction",
+      "from ..model_router import ModelTask, model_router"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/pipelines/learning.py",
+    "bytes": 16958,
+    "sha256": "6587a50b2113f04141af9752dcbdb2f41046f493e50677c463d52f5461954b4b",
+    "lines": 375,
+    "definitions": [
+      "PreparedTurn",
+      "estimate_cost",
+      "log_usage",
+      "recent_history",
+      "_evaluate_pending_diagnostic",
+      "prepare_turn",
+      "_state",
+      "generate_plan_text",
+      "complete_turn",
+      "prompt_for_turn"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import hashlib",
+      "import json",
+      "from dataclasses import dataclass",
+      "from datetime import datetime, timezone",
+      "from sqlalchemy.orm import Session",
+      "from ...ai.model_router import ModelTask, model_router",
+      "from ...config import settings",
+      "from ...diagnostics.engine import pending_attempt, resolve_attempt",
+      "from ...diagnostics.evaluator import evaluate_diagnostic",
+      "from ...diagnostics.question_bank import get_spec, DiagnosticSpec",
+      "from ...knowledge import NAMES, rank_gaps",
+      "from ...learner.evidence_engine import apply_diagnostic_result, apply_evidence, mastery_maps, record_misconception, record_counterevidence",
+      "from ...learner.session_state import get_or_create_profile, read_session_data, update_engagement, write_session_data",
+      "from ...models import ApiUsage, DiagnosticAttempt, Evidence, Conversation, InterventionRecord, LearningEvent, Message, TrainingExample, User",
+      "from ...modes import ENGINES",
+      "from ...modes.base import TurnContext, TurnPlan",
+      "from ...routing.mode_router import RoutingOutcome, resolve_route",
+      "from ...schemas import ChatIn",
+      "from ...training.quality import deidentify, quality_score",
+      "from ..service import safety_identifier",
+      "from .evidence import extract",
+      "from ...learner.reasoning import submission_parts, check_steps",
+      "from ...learner.outcomes import measure_outcome",
+      "from ...learner.policy import record_decision",
+      "from ...learner.evidence_engine import learner_states",
+      "from fastapi import HTTPException"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/pipelines/topic_analysis.py",
+    "bytes": 2817,
+    "sha256": "56b43136ae6e26faa9e81dbd6c58a68bff6bcd0ef67e6b958c4af26b0a38bf31",
+    "lines": 61,
+    "definitions": [
+      "analyze_topic"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from ...knowledge import GRAPH, NAMES, ancestors",
+      "from ..model_router import ModelTask, model_router"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/prompts/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/app/ai/prompts/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0,
+    "definitions": [],
+    "imports": []
+  },
+  {
+    "path": "apps/api/app/ai/prompts/templates.py",
+    "bytes": 6193,
+    "sha256": "7477527a384284521bd1f3f35bf243a8517f24ebfb2d60f8f37fcf4ad9a0953e",
+    "lines": 112,
+    "definitions": [
+      "history_block",
+      "curious_guided_prompt",
+      "curious_synthesis_prompt",
+      "exam_repair_prompt",
+      "exam_direct_prompt",
+      "exam_success_prompt",
+      "rescue_prompt"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from ..model_router import ModelTask",
+      "from ...knowledge import NAMES"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/providers/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/app/ai/providers/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0,
+    "definitions": [],
+    "imports": []
+  },
+  {
+    "path": "apps/api/app/ai/providers/base.py",
+    "bytes": 853,
+    "sha256": "cf033f0967f5ee4f5eda06fa2f3eaddb471226dc8e9a6dff7328abb548ec29c8",
+    "lines": 23,
+    "definitions": [
+      "Generation",
+      "LLMProvider",
+      "generate_text",
+      "generate_structured",
+      "stream_text"
+    ],
+    "imports": [
+      "from abc import ABC, abstractmethod",
+      "from dataclasses import dataclass",
+      "from typing import AsyncIterator"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/providers/gemini.py",
+    "bytes": 8718,
+    "sha256": "515f44b6bbe3ed8b9f96bb0bce38915cba9b8fef8c012e37b959b2dd026fd91e",
+    "lines": 315,
+    "definitions": [
+      "GeminiProvider",
+      "__init__",
+      "_post",
+      "_extract_text",
+      "_usage",
+      "generate_text",
+      "generate_structured",
+      "stream_text",
+      "generate_multimodal"
+    ],
+    "imports": [
+      "import asyncio",
+      "import base64",
+      "import json",
+      "from typing import AsyncIterator",
+      "import httpx",
+      "from .base import Generation, LLMProvider",
+      "from ...config import settings"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/providers/groq.py",
+    "bytes": 6741,
+    "sha256": "20896e466fc1d4dd8e38c8f83a0d16a96f668c26c9ff50b1a2a9b28e06de9205",
+    "lines": 178,
+    "definitions": [
+      "GroqProvider",
+      "__init__",
+      "_post",
+      "_usage",
+      "_text",
+      "generate_text",
+      "generate_structured",
+      "stream_text"
+    ],
+    "imports": [
+      "import asyncio",
+      "import json",
+      "from typing import AsyncIterator",
+      "import httpx",
+      "from .base import Generation, LLMProvider",
+      "from ...config import settings"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/providers/mock.py",
+    "bytes": 3483,
+    "sha256": "79aa44b17ced0940619d80a8a7895ffdd23e448d15fdf45b0e3d9f291ddae7bd",
+    "lines": 62,
+    "definitions": [
+      "_default_for_schema",
+      "MockProvider",
+      "generate_text",
+      "generate_structured",
+      "stream_text",
+      "generate_multimodal"
+    ],
+    "imports": [
+      "import json",
+      "from typing import AsyncIterator",
+      "from .base import Generation, LLMProvider"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/providers/openai.py",
+    "bytes": 4636,
+    "sha256": "3d6e60ffdc006f08874e4a4dfc677e6daf5e0cb4b99d071e4e00529ff5435a50",
+    "lines": 85,
+    "definitions": [
+      "OpenAIProvider",
+      "__init__",
+      "_post",
+      "_text",
+      "generate_text",
+      "generate_structured",
+      "stream_text"
+    ],
+    "imports": [
+      "import asyncio",
+      "import json",
+      "import time",
+      "from typing import AsyncIterator",
+      "import httpx",
+      "from .base import Generation, LLMProvider",
+      "from ...config import settings"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/providers/xeno_local.py",
+    "bytes": 2568,
+    "sha256": "e0b9c589dd7684659591e39d0e452be2ec4c20a8ca8586870438f5619107a72e",
+    "lines": 37,
+    "definitions": [
+      "XenoLocalProvider",
+      "_headers",
+      "_url",
+      "generate_text",
+      "generate_structured",
+      "stream_text"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import json",
+      "from typing import AsyncIterator",
+      "import httpx",
+      "from .base import Generation, LLMProvider",
+      "from ...config import settings"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/service.py",
+    "bytes": 1019,
+    "sha256": "8481b1cf55cd44213fc4393412e4fb1ccd9d1afc3a21e040cf51f13453475531",
+    "lines": 32,
+    "definitions": [
+      "provider",
+      "safety_identifier"
+    ],
+    "imports": [
+      "import hashlib",
+      "from .model_router import model_router",
+      "from .providers.gemini import GeminiProvider",
+      "from .providers.groq import GroqProvider",
+      "from .providers.mock import MockProvider",
+      "from .providers.openai import OpenAIProvider",
+      "from ..config import settings"
+    ]
+  },
+  {
+    "path": "apps/api/app/ai/structured_outputs/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/app/ai.py",
+    "bytes": 745,
+    "sha256": "db797b5cd7abe92866a4897619adfb406f9efd8e6734c17e969d13c948c54037",
+    "lines": 9,
+    "definitions": [
+      "build_reply"
+    ],
+    "imports": [
+      "from .knowledge import NAMES"
+    ]
+  },
+  {
+    "path": "apps/api/app/api/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/app/config.py",
+    "bytes": 4428,
+    "sha256": "3756ca4d95114421dee8023fd55642139f06ec1735e722d18e6a5de946c991d9",
+    "lines": 115,
+    "definitions": [
+      "Settings",
+      "get_settings",
+      "validate_production",
+      "cors_list"
+    ],
+    "imports": [
+      "from functools import lru_cache",
+      "from pydantic import model_validator",
+      "from pydantic_settings import BaseSettings, SettingsConfigDict"
+    ]
+  },
+  {
+    "path": "apps/api/app/database.py",
+    "bytes": 914,
+    "sha256": "b30112e27660dcccb105911e8ef19e7179f7b7776172cf45f110aed7fc426ab5",
+    "lines": 26,
+    "definitions": [
+      "get_db",
+      "configure_sqlite"
+    ],
+    "imports": [
+      "from sqlalchemy import create_engine, event",
+      "from sqlalchemy.orm import declarative_base, sessionmaker",
+      "from .config import settings"
+    ]
+  },
+  {
+    "path": "apps/api/app/diagnostics/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/app/diagnostics/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0,
+    "definitions": [],
+    "imports": []
+  },
+  {
+    "path": "apps/api/app/diagnostics/engine.py",
+    "bytes": 5152,
+    "sha256": "21784c865aa12f785e5d71ec06d200b79a16be99e0a0bf81bf9d3cf2a522f691",
+    "lines": 129,
+    "definitions": [
+      "fingerprint",
+      "recently_asked_concepts",
+      "recently_passed_concepts",
+      "select_question",
+      "create_attempt",
+      "pending_attempt",
+      "resolve_attempt"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import hashlib",
+      "import json",
+      "from dataclasses import asdict",
+      "from datetime import datetime, timezone",
+      "from sqlalchemy.orm import Session",
+      "from ..knowledge import NAMES",
+      "from ..models import DiagnosticAttempt, LearnerProfile",
+      "from .question_bank import DiagnosticSpec, QUESTION_BANK",
+      "from ..learner.estimator import utc",
+      "from datetime import timedelta"
+    ]
+  },
+  {
+    "path": "apps/api/app/diagnostics/evaluator.py",
+    "bytes": 2776,
+    "sha256": "21fd0598053595ffb3f98c07ce89d95b8019b34281a343c1c7c77ff443677e78",
+    "lines": 56,
+    "definitions": [
+      "Evaluation",
+      "text_form",
+      "evaluate_diagnostic",
+      "status"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from dataclasses import dataclass, field",
+      "import re",
+      "from .question_bank import DiagnosticSpec",
+      "from ..math.verifier import verify_math"
+    ]
+  },
+  {
+    "path": "apps/api/app/diagnostics/question_bank.py",
+    "bytes": 26843,
+    "sha256": "044a1e6a3cc041683f17299bdb7c9408e1e753d8de93e871d977b8f24c3edbad",
+    "lines": 281,
+    "definitions": [
+      "DiagnosticSpec",
+      "add",
+      "get_spec"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from dataclasses import dataclass, asdict, replace"
+    ]
+  },
+  {
+    "path": "apps/api/app/diagnostics/validation.py",
+    "bytes": 1491,
+    "sha256": "b247aa4d56672c199ce4f5ebe2793cad10076521bd16449cab6a8125451788ba",
+    "lines": 24,
+    "definitions": [
+      "audit_bank",
+      "validate_bank"
+    ],
+    "imports": [
+      "from collections import Counter",
+      "from ..knowledge import GRAPH",
+      "from .question_bank import QUESTION_BANK",
+      "from .engine import fingerprint"
+    ]
+  },
+  {
+    "path": "apps/api/app/evaluation/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0,
+    "definitions": [],
+    "imports": []
+  },
+  {
+    "path": "apps/api/app/events/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/app/events/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0,
+    "definitions": [],
+    "imports": []
+  },
+  {
+    "path": "apps/api/app/knowledge/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/app/knowledge.py",
+    "bytes": 35703,
+    "sha256": "ccf7c0dec0ba10d32dcc1cbca7df870993cf230f490daa26645325f6e396e0a5",
+    "lines": 545,
+    "definitions": [
+      "SkillMeta",
+      "_s",
+      "normalize",
+      "explicit_target_change",
+      "ancestors",
+      "descendants_map",
+      "prerequisite_distance",
+      "rank_gaps",
+      "minimal_gap_set",
+      "root_gap",
+      "foundational_frontier",
+      "prerequisite_path",
+      "validate_curriculum",
+      "visit"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from collections import defaultdict, deque",
+      "from dataclasses import dataclass, replace",
+      "import hashlib",
+      "import json",
+      "import re"
+    ]
+  },
+  {
+    "path": "apps/api/app/learner/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/app/learner/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0,
+    "definitions": [],
+    "imports": []
+  },
+  {
+    "path": "apps/api/app/learner/estimator.py",
+    "bytes": 3735,
+    "sha256": "e23bfea89a54ac1d792454f35cbf98f4fc830f62d419914b0332457214c48a61",
+    "lines": 75,
+    "definitions": [
+      "utc",
+      "wilson",
+      "estimate"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import math",
+      "from datetime import datetime, timezone"
+    ]
+  },
+  {
+    "path": "apps/api/app/learner/evidence_engine.py",
+    "bytes": 9305,
+    "sha256": "379fa240628cad72d65cbaf3c18602503e4ee4e65bf07d4830aed09399b84d6a",
+    "lines": 166,
+    "definitions": [
+      "evidence_dict",
+      "learner_states",
+      "_row",
+      "apply_evidence",
+      "apply_diagnostic_result",
+      "concept_status",
+      "concept_passed",
+      "mastery_maps",
+      "record_misconception",
+      "record_counterevidence"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import hashlib",
+      "import json",
+      "import math",
+      "from datetime import datetime, timezone",
+      "from ..knowledge import GRAPH",
+      "from ..models import Evidence, Mastery, MisconceptionProfile, LearnerSnapshot",
+      "from .estimator import VERSION, estimate, utc",
+      "from .retention import update_review"
+    ]
+  },
+  {
+    "path": "apps/api/app/learner/outcomes.py",
+    "bytes": 2094,
+    "sha256": "d18b2709f71b4ad0fe99613476d5fd64d8ab72e815eec8dc693ea9e6ba000988",
+    "lines": 33,
+    "definitions": [
+      "measure_outcome"
+    ],
+    "imports": [
+      "import json",
+      "from datetime import datetime, timezone",
+      "from .estimator import utc",
+      "from ..models import Evidence, LearningOutcome"
+    ]
+  },
+  {
+    "path": "apps/api/app/learner/policy.py",
+    "bytes": 5436,
+    "sha256": "bf3f73dc8fde6ff71d419ec003063fef03ed87140ffbc376c75fcdc311c3a625",
+    "lines": 79,
+    "definitions": [
+      "recommendations",
+      "record_decision"
+    ],
+    "imports": [
+      "from datetime import datetime, timezone",
+      "import json",
+      "from ..knowledge import GRAPH, NAMES, ancestors, prerequisite_path, CURRICULUM_VERSION",
+      "from ..models import LearningDecision, MisconceptionProfile, ReviewSchedule",
+      "from .evidence_engine import learner_states",
+      "from .retention import review_view"
+    ]
+  },
+  {
+    "path": "apps/api/app/learner/reasoning.py",
+    "bytes": 2477,
+    "sha256": "682d5d4ca7d8838f23c5e87ff05fba822b0dfbbc442687c8a382bc905aa3c6f9",
+    "lines": 46,
+    "definitions": [
+      "submission_parts",
+      "check_steps"
+    ],
+    "imports": [
+      "from ..math.verifier import verify_math"
+    ]
+  },
+  {
+    "path": "apps/api/app/learner/retention.py",
+    "bytes": 2100,
+    "sha256": "f42edb89f823709c2967f5b71d44c85e013b7b57fabe1ff38e9d4b8d2a96356d",
+    "lines": 45,
+    "definitions": [
+      "update_review",
+      "review_view"
+    ],
+    "imports": [
+      "from datetime import datetime, timedelta, timezone",
+      "from .estimator import utc",
+      "from ..models import ReviewSchedule"
+    ]
+  },
+  {
+    "path": "apps/api/app/learner/session_state.py",
+    "bytes": 3519,
+    "sha256": "9137a3e0663e5fec13d8156a50619d4821dad969e9d864caface134f47d17815",
+    "lines": 111,
+    "definitions": [
+      "default_phase",
+      "read_session_data",
+      "write_session_data",
+      "reset_mode_state",
+      "get_or_create_profile",
+      "update_engagement",
+      "panic_score"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import json",
+      "from dataclasses import dataclass, field",
+      "from typing import Any",
+      "from sqlalchemy.orm import Session",
+      "from ..models import Conversation, LearnerProfile"
+    ]
+  },
+  {
+    "path": "apps/api/app/main.py",
+    "bytes": 33451,
+    "sha256": "fc5a791967fa76f98f54ffd68dcb05de9ba8802548cb2131d193c76bf74b37b7",
+    "lines": 687,
+    "definitions": [
+      "lifespan",
+      "seed_curriculum",
+      "security_headers",
+      "health",
+      "ready",
+      "set_refresh_cookie",
+      "issue_refresh",
+      "create_email_token",
+      "register",
+      "login",
+      "refresh",
+      "logout",
+      "me",
+      "verify_email",
+      "reset_request",
+      "reset_confirm",
+      "delete_account",
+      "_chat_payload",
+      "execute_chat",
+      "chat",
+      "chat_stream",
+      "chat_multimodal",
+      "conversations",
+      "conversation_detail",
+      "switch_mode",
+      "session_report",
+      "evidence",
+      "math_verify",
+      "proof_verify",
+      "proof_capabilities",
+      "knowledge_map",
+      "progress",
+      "training_opt_in",
+      "model_registry",
+      "model_routes",
+      "admin_usage",
+      "learner_evidence",
+      "learner_concept",
+      "learner_next",
+      "learner_decision",
+      "learner_reviews",
+      "generate",
+      "entry"
+    ],
+    "imports": [
+      "import asyncio",
+      "import hashlib",
+      "from contextlib import asynccontextmanager",
+      "import json",
+      "import secrets",
+      "import time",
+      "from datetime import datetime, timedelta, timezone",
+      "from fastapi import BackgroundTasks, Depends, FastAPI, File, Form, HTTPException, Request, Response, UploadFile",
+      "from fastapi.middleware.cors import CORSMiddleware",
+      "from fastapi.responses import StreamingResponse",
+      "from sqlalchemy import func, text, update, inspect",
+      "from sqlalchemy.orm import Session",
+      "from .ai.model_router import model_router",
+      "from .ai.model_registry import load_model_registry",
+      "from .ai.pipelines.learning import complete_turn, generate_plan_text, log_usage, mastery_maps, prepare_turn",
+      "from .config import settings",
+      "from .database import Base, SessionLocal, engine, get_db",
+      "from .knowledge import CROSS_TOPIC_RELATIONSHIPS, DIFFICULTY, DOMAINS, GRAPH, NAMES, SKILLS, normalize",
+      "from .learner.evidence_engine import apply_evidence, learner_states, evidence_dict",
+      "from .learner.policy import recommendations",
+      "from .learner.retention import review_view",
+      "from .learner.estimator import utc",
+      "from .learner.session_state import read_session_data, reset_mode_state",
+      "from .math.verifier import verify_math",
+      "from .proofs import proof_service",
+      "from .models import ApiUsage, Evidence, Mastery, LearnerSnapshot, LearningDecision, LearningOutcome, ReviewSchedule, TurnReceipt, TrainingExample, InterventionRecord, Concept, Conversation, DiagnosticAttempt, EmailToken, LearnerProfile, LearningEvent, Message, MisconceptionProfile, Prerequisite, RefreshToken, User",
+      "from .observability.setup import setup_observability",
+      "from .schemas import ChatIn, EvidenceIn, LoginIn, MathVerifyIn, ProofVerifyIn, ModeSwitchIn, RegisterIn, ResetConfirmIn, ResetRequestIn, TrainingOptIn",
+      "from .security import create_access_token, current_user, current_user_or_demo, hash_password, new_opaque_token, token_hash, verify_password",
+      "from .services.email_service import send_email",
+      "from .services.rate_limit import check_rate_limit, check_auth_rate_limit",
+      "from .knowledge import validate_curriculum",
+      "from .diagnostics.validation import validate_bank",
+      "from sqlalchemy import inspect",
+      "from fastapi.responses import JSONResponse",
+      "from .ai.model_router import ModelTask"
+    ]
+  },
+  {
+    "path": "apps/api/app/math/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0,
+    "definitions": [],
+    "imports": []
+  },
+  {
+    "path": "apps/api/app/math/safe_parser.py",
+    "bytes": 5107,
+    "sha256": "6528e122dce1bcfceb7986d13a1768fb4a863f60642146390ed871bf6232cf21",
+    "lines": 108,
+    "definitions": [
+      "symbols",
+      "Parser",
+      "parse_math",
+      "__init__",
+      "peek",
+      "take",
+      "expression"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import re",
+      "import sympy as sp"
+    ]
+  },
+  {
+    "path": "apps/api/app/math/verifier.py",
+    "bytes": 12025,
+    "sha256": "0a8c5ca20c5bf201c4b76c6fb525041648ecce8f76b1dc7d33160776e6134336",
+    "lines": 265,
+    "definitions": [
+      "VerificationResult",
+      "_clean",
+      "_local_dict",
+      "_expr",
+      "_relational",
+      "_equivalent_expr",
+      "_split_solution_tokens",
+      "_solution_set",
+      "_equivalent_relational",
+      "_proof_step_equivalence",
+      "_verify_math",
+      "verify_math",
+      "status",
+      "to_dict"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from dataclasses import dataclass, asdict",
+      "import re",
+      "from typing import Iterable",
+      "import sympy as sp",
+      "from .safe_parser import parse_math, symbols",
+      "import json",
+      "import subprocess",
+      "import sys",
+      "from pathlib import Path"
+    ]
+  },
+  {
+    "path": "apps/api/app/math/worker.py",
+    "bytes": 661,
+    "sha256": "7b82faa008c1e8b8dc69bbb2bbe1e182d82b6c5e932fb0e4ac1b2477cdb02f2b",
+    "lines": 17,
+    "definitions": [],
+    "imports": [
+      "import json",
+      "import sys",
+      "from pathlib import Path",
+      "from app.math.verifier import _verify_math",
+      "import resource"
+    ]
+  },
+  {
+    "path": "apps/api/app/middleware/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/app/models.py",
+    "bytes": 16895,
+    "sha256": "c5ebc7708459f3abdd35a143df7aed29fc9d44111a1109bb9463af41697d3f52",
+    "lines": 319,
+    "definitions": [
+      "User",
+      "RefreshToken",
+      "EmailToken",
+      "Concept",
+      "Prerequisite",
+      "Mastery",
+      "LearnerProfile",
+      "Conversation",
+      "Message",
+      "Evidence",
+      "DiagnosticQuestion",
+      "DiagnosticAttempt",
+      "MisconceptionProfile",
+      "InterventionRecord",
+      "LearningEvent",
+      "ApiUsage",
+      "TrainingExample",
+      "LearnerSnapshot",
+      "ReviewSchedule",
+      "LearningDecision",
+      "LearningOutcome",
+      "TurnReceipt"
+    ],
+    "imports": [
+      "from sqlalchemy import Boolean, Column, DateTime, Float, ForeignKey, Integer, String, Text, UniqueConstraint",
+      "from sqlalchemy.orm import relationship",
+      "from sqlalchemy.sql import func",
+      "from .database import Base"
+    ]
+  },
+  {
+    "path": "apps/api/app/modes/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/app/modes/__init__.py",
+    "bytes": 270,
+    "sha256": "3aff56751ce51e6c3ce07a627cee05917d48fbde895e60685f02bd8c7ccbbb81",
+    "lines": 11,
+    "definitions": [],
+    "imports": [
+      "from .curious import CuriousEngine",
+      "from .exam import ExamEngine",
+      "from .rescue import RescueEngine"
+    ]
+  },
+  {
+    "path": "apps/api/app/modes/base.py",
+    "bytes": 1159,
+    "sha256": "af829ee1ad91b076ef375585605386b32ca7cb03328b105b1223561effbb766b",
+    "lines": 47,
+    "definitions": [
+      "TurnContext",
+      "TurnPlan",
+      "BaseEngine",
+      "needs_generation",
+      "plan"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from dataclasses import dataclass, field",
+      "from typing import Any",
+      "from sqlalchemy.orm import Session",
+      "from ..ai.model_router import ModelTask",
+      "from ..models import Conversation",
+      "from ..schemas import EvidenceExtraction"
+    ]
+  },
+  {
+    "path": "apps/api/app/modes/curious.py",
+    "bytes": 7340,
+    "sha256": "3a059f4ea999048f92f779fa46554fa25139a3b7f0cab70893bf557287eb4ac5",
+    "lines": 94,
+    "definitions": [
+      "CuriousEngine",
+      "_ask",
+      "plan"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import json",
+      "from ..ai.prompts.templates import curious_guided_prompt",
+      "from ..config import settings",
+      "from ..diagnostics.engine import create_attempt, select_question",
+      "from ..diagnostics.question_bank import QUESTION_BANK",
+      "from ..knowledge import NAMES, foundational_frontier",
+      "from ..learner.policy import recommendations",
+      "from ..learner.session_state import read_session_data, write_session_data",
+      "from ..models import DiagnosticAttempt, Evidence, InterventionRecord",
+      "from .base import BaseEngine, TurnPlan"
+    ]
+  },
+  {
+    "path": "apps/api/app/modes/exam.py",
+    "bytes": 6464,
+    "sha256": "57c5e8a493b6e66e8058788a4b42da5cebfd8a6c1e07f3baf10ee66e30587550",
+    "lines": 124,
+    "definitions": [
+      "ExamEngine",
+      "_critical_gap",
+      "plan"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from ..ai.prompts.templates import exam_direct_prompt, exam_repair_prompt, exam_success_prompt",
+      "from ..diagnostics.engine import create_attempt, recently_asked_concepts, recently_passed_concepts, select_question",
+      "from ..knowledge import NAMES, rank_gaps",
+      "from ..learner.evidence_engine import concept_passed",
+      "from ..learner.session_state import read_session_data, write_session_data",
+      "from ..models import InterventionRecord",
+      "from .base import BaseEngine, TurnContext, TurnPlan",
+      "from ..learner.policy import recommendations"
+    ]
+  },
+  {
+    "path": "apps/api/app/modes/rescue.py",
+    "bytes": 1212,
+    "sha256": "997bf4e64fbfbdfc671398c5ec43f66be55244068b02fcecbb3567e1d7cccca9",
+    "lines": 36,
+    "definitions": [
+      "RescueEngine",
+      "plan"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from ..ai.prompts.templates import rescue_prompt",
+      "from ..learner.session_state import panic_score",
+      "from .base import BaseEngine, TurnContext, TurnPlan"
+    ]
+  },
+  {
+    "path": "apps/api/app/observability/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/app/observability/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0,
+    "definitions": [],
+    "imports": []
+  },
+  {
+    "path": "apps/api/app/observability/setup.py",
+    "bytes": 516,
+    "sha256": "567b9cff79093b93f1dddfaee8b7b39eb54ebc871b01b311cf9b1a702cdd8ca6",
+    "lines": 12,
+    "definitions": [
+      "setup_observability"
+    ],
+    "imports": [
+      "import logging",
+      "from ..config import settings",
+      "import sentry_sdk"
+    ]
+  },
+  {
+    "path": "apps/api/app/proofs/__init__.py",
+    "bytes": 64,
+    "sha256": "5421d7d5aac43723cc137998c060527500491fb7810ccdced18fc011b79c9bfd",
+    "lines": 3,
+    "definitions": [],
+    "imports": [
+      "from .service import proof_service"
+    ]
+  },
+  {
+    "path": "apps/api/app/proofs/base.py",
+    "bytes": 642,
+    "sha256": "b4d3310bb49c465db089e070dc698ae89d87bfa1e58966cc1e91474c31134fd8",
+    "lines": 30,
+    "definitions": [
+      "ProofVerificationResult",
+      "ProofAdapter",
+      "to_dict",
+      "available",
+      "verify"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from abc import ABC, abstractmethod",
+      "from dataclasses import dataclass, asdict"
+    ]
+  },
+  {
+    "path": "apps/api/app/proofs/lean_adapter.py",
+    "bytes": 538,
+    "sha256": "d280963e81778f390aaf99315591c86d28963d8a547fa7ffc3e92a170e50e5ea",
+    "lines": 11,
+    "definitions": [
+      "LeanCLIAdapter",
+      "__init__",
+      "available",
+      "verify"
+    ],
+    "imports": [
+      "from .base import ProofAdapter, ProofVerificationResult"
+    ]
+  },
+  {
+    "path": "apps/api/app/proofs/service.py",
+    "bytes": 1286,
+    "sha256": "1dd865eb2f782a7a9c0fef2f587cdc4c6f95e08d7e4175b8ee070b0d1290ae03",
+    "lines": 31,
+    "definitions": [
+      "ProofService",
+      "__init__",
+      "capabilities",
+      "verify"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from .base import ProofVerificationResult",
+      "from .lean_adapter import LeanCLIAdapter",
+      "from .sympy_adapter import SymPyDerivationAdapter"
+    ]
+  },
+  {
+    "path": "apps/api/app/proofs/sympy_adapter.py",
+    "bytes": 1388,
+    "sha256": "482f87a71244da6d7704955cc0497d270ef04515ac1707b31cf5fa4df678c983",
+    "lines": 33,
+    "definitions": [
+      "SymPyDerivationAdapter",
+      "available",
+      "verify"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import time",
+      "from .base import ProofAdapter, ProofVerificationResult",
+      "from ..math.verifier import verify_math"
+    ]
+  },
+  {
+    "path": "apps/api/app/recommendation/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/app/repositories/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/app/routing/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0,
+    "definitions": [],
+    "imports": []
+  },
+  {
+    "path": "apps/api/app/routing/intent.py",
+    "bytes": 4338,
+    "sha256": "b2605746e9471aea5fd7f837375d5ebc204f4c0fb243579aa7fd7a62eee41b97",
+    "lines": 121,
+    "definitions": [
+      "ModeIntent",
+      "TargetIntent",
+      "deterministic_mode",
+      "classify_mode",
+      "detect_target"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from dataclasses import dataclass",
+      "from ..ai.model_router import ModelTask, model_router",
+      "from ..config import settings",
+      "from ..knowledge import GRAPH, NAMES, explicit_target_change, normalize"
+    ]
+  },
+  {
+    "path": "apps/api/app/routing/mode_router.py",
+    "bytes": 5460,
+    "sha256": "db6181cce53017ece02880a8074922ffd3127e19c139ff96d04cf9a03ef04bbf",
+    "lines": 128,
+    "definitions": [
+      "RoutingOutcome",
+      "resolve_route"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "from dataclasses import dataclass",
+      "from sqlalchemy.orm import Session",
+      "from ..config import settings",
+      "from ..knowledge import explicit_target_change, normalize",
+      "from ..learner.session_state import default_phase, reset_mode_state",
+      "from ..models import Conversation",
+      "from .intent import classify_mode, detect_target"
+    ]
+  },
+  {
+    "path": "apps/api/app/schemas.py",
+    "bytes": 3249,
+    "sha256": "4398f7b8595520761b22e59699fa3f7a9225215cff311f7158ad481760ce10fa",
+    "lines": 100,
+    "definitions": [
+      "RegisterIn",
+      "LoginIn",
+      "TokenOut",
+      "ResetRequestIn",
+      "ResetConfirmIn",
+      "ChatIn",
+      "EvidenceSignal",
+      "EvidenceExtraction",
+      "EvidenceIn",
+      "ModeSwitchIn",
+      "TrainingOptIn",
+      "MathVerifyIn",
+      "ProofVerifyIn"
+    ],
+    "imports": [
+      "from typing import Literal, Annotated",
+      "from pydantic import BaseModel, EmailStr, Field"
+    ]
+  },
+  {
+    "path": "apps/api/app/security/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/app/security.py",
+    "bytes": 4083,
+    "sha256": "0d90d8cc2b0abaf6fe630ffbf44a000a5522428445056c70a8532ad899632288",
+    "lines": 80,
+    "definitions": [
+      "_b64",
+      "_unb64",
+      "hash_password",
+      "verify_password",
+      "create_access_token",
+      "new_opaque_token",
+      "token_hash",
+      "decode_user_id",
+      "current_user",
+      "current_user_or_demo"
+    ],
+    "imports": [
+      "from datetime import datetime, timedelta, timezone",
+      "import base64, hashlib, hmac, json, secrets",
+      "from fastapi import Depends, HTTPException, status",
+      "from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer",
+      "from sqlalchemy.orm import Session",
+      "from .config import settings",
+      "from .database import get_db",
+      "from .models import User"
+    ]
+  },
+  {
+    "path": "apps/api/app/services/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/app/services/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0,
+    "definitions": [],
+    "imports": []
+  },
+  {
+    "path": "apps/api/app/services/email_service.py",
+    "bytes": 598,
+    "sha256": "c88889d03984e28cd49b6d6bf4d6ed6cb1d4e79a2e1dbba13c5a7d8dddb75220",
+    "lines": 11,
+    "definitions": [
+      "send_email"
+    ],
+    "imports": [
+      "import httpx",
+      "from ..config import settings"
+    ]
+  },
+  {
+    "path": "apps/api/app/services/rate_limit.py",
+    "bytes": 1983,
+    "sha256": "507c12f0c8f72c524fcffad4084e7a08fad22db563217bb62fba03573caa589f",
+    "lines": 55,
+    "definitions": [
+      "_memory_allow",
+      "_allow",
+      "check_rate_limit",
+      "check_auth_rate_limit"
+    ],
+    "imports": [
+      "import time",
+      "from threading import Lock",
+      "from fastapi import HTTPException",
+      "from ..config import settings",
+      "import redis"
+    ]
+  },
+  {
+    "path": "apps/api/app/training/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0,
+    "definitions": [],
+    "imports": []
+  },
+  {
+    "path": "apps/api/app/training/quality.py",
+    "bytes": 987,
+    "sha256": "55193055586e2a0e4474e10a01c644f59ce7b8b7ea0cf18f8394fd154823bd8e",
+    "lines": 32,
+    "definitions": [
+      "quality_score",
+      "deidentify",
+      "repl"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import re"
+    ]
+  },
+  {
+    "path": "apps/api/app/utils/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/migrations/env.py",
+    "bytes": 1154,
+    "sha256": "a1f0e93fa97337499077ee6bd4f2246903d4c5d60d314c744aaf2cf2401bce13",
+    "lines": 32,
+    "definitions": [
+      "run_migrations_offline",
+      "run_migrations_online"
+    ],
+    "imports": [
+      "from logging.config import fileConfig",
+      "from alembic import context",
+      "from sqlalchemy import engine_from_config, pool",
+      "from app.config import settings",
+      "from app.database import Base",
+      "from app import models"
+    ]
+  },
+  {
+    "path": "apps/api/migrations/script.py.mako",
+    "bytes": 587,
+    "sha256": "ea9f5cea8524b28e1cdb01f0cb7a8f0d71c2194eb6c5f5c13f13f2d747bc16fc",
+    "lines": 18
+  },
+  {
+    "path": "apps/api/migrations/versions/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "apps/api/migrations/versions/6aef807fc1ec_initial_production_schema.py",
+    "bytes": 12754,
+    "sha256": "887155bef90e9e1f549b6c0fb03228a085a750f0b2c34a948fd3862568f96d91",
+    "lines": 213,
+    "definitions": [
+      "upgrade",
+      "downgrade"
+    ],
+    "imports": [
+      "from typing import Sequence, Union",
+      "from alembic import op",
+      "import sqlalchemy as sa"
+    ]
+  },
+  {
+    "path": "apps/api/migrations/versions/9f1a2b3c4d5e_multi_engine_learning_state.py",
+    "bytes": 9632,
+    "sha256": "1e40eb90eb742c80115cbfaf42fd621c07c2bfe64c7ef8eeca5ddecd5413a089",
+    "lines": 147,
+    "definitions": [
+      "upgrade",
+      "downgrade"
+    ],
+    "imports": [
+      "from typing import Sequence, Union",
+      "from alembic import op",
+      "import sqlalchemy as sa"
+    ]
+  },
+  {
+    "path": "apps/api/migrations/versions/b32evidence01_evidence_ledger.py",
+    "bytes": 7239,
+    "sha256": "7db1b643557a8d54198d0c6c3016289899fc7c1cd85e95d1e80985c181d31919",
+    "lines": 92,
+    "definitions": [
+      "upgrade",
+      "downgrade"
+    ],
+    "imports": [
+      "from alembic import op",
+      "import sqlalchemy as sa"
+    ]
+  },
+  {
+    "path": "apps/api/pyproject.toml",
+    "bytes": 43,
+    "sha256": "e5b863c57d04168eb7ad14f8eba360552ec26426320190664fda13f12426b5d5",
+    "lines": 2
+  },
+  {
+    "path": "apps/api/requirements.txt",
+    "bytes": 295,
+    "sha256": "0a429433b87b81908878e2531c689a4260cf0280b08da7b143646a65529d74ed",
+    "lines": 16
+  },
+  {
+    "path": "apps/web/.env.example",
+    "bytes": 441,
+    "sha256": "1f14590f5e8e5f91433d0a0ee122828eb992ebf34d71f5cffda02f48fca9b480",
+    "lines": 11
+  },
+  {
+    "path": "apps/web/.npmrc",
+    "bytes": 39,
+    "sha256": "ae37c40c64d0a0e8526b5087ee3177db4ff43daeccf7db2a07ac90949ddc5fc9",
+    "lines": 3
+  },
+  {
+    "path": "apps/web/Dockerfile",
+    "bytes": 528,
+    "sha256": "9306ea9bbbdf61dd7a319f4a75c7f682357202d16b7d6f4c960be2943724f3aa",
+    "lines": 16
+  },
+  {
+    "path": "apps/web/README.md",
+    "bytes": 931,
+    "sha256": "ec7a1ee6f30f484b1e2462ab706e6e9cc5c38359be24af4fe35ee0c4d9cf5d5a",
+    "lines": 23
+  },
+  {
+    "path": "apps/web/eslint.config.js",
+    "bytes": 19,
+    "sha256": "d7076912d1c9786ca76231a2a77cef475b7fafbe4950a8ecc430af171422993c",
+    "lines": 1
+  },
+  {
+    "path": "apps/web/index.html",
+    "bytes": 305,
+    "sha256": "a994040d1fe2685d7c745cb7ab8745065fcb0263f0700e08d92505e77bf11474",
+    "lines": 1
+  },
+  {
+    "path": "apps/web/nginx.conf",
+    "bytes": 245,
+    "sha256": "98b7fe1fe2e86b5dc69fd2e1d9f10f2c5f0babb488d4f9e1c5011216191f9d4c",
+    "lines": 8
+  },
+  {
+    "path": "apps/web/package-lock.json",
+    "bytes": 147210,
+    "sha256": "1c5bcc93b0522a30a20a9b3d59f6f92ec82c5ab2a763af21080ca8e24297d03c",
+    "lines": 4277,
+    "json_valid": true
+  },
+  {
+    "path": "apps/web/package.json",
+    "bytes": 592,
+    "sha256": "7b8227ad9c679dc9d290d303f41f7955116d825fc1ef567e6f3fb966cd5b91eb",
+    "lines": 28,
+    "json_valid": true
+  },
+  {
+    "path": "apps/web/repair-and-run.ps1",
+    "bytes": 510,
+    "sha256": "06912416acd9e6ecc7712bfd1860ab5776a2ae168bf1f074196476c6f10dd5e9",
+    "lines": 11
+  },
+  {
+    "path": "apps/web/src/App.jsx",
+    "bytes": 25172,
+    "sha256": "63b8f4221a720aab579828050c6cb210a00103d44b4e7d850d07cdba5b20c3af",
+    "lines": 51
+  },
+  {
+    "path": "apps/web/src/__tests__/flow.test.jsx",
+    "bytes": 3188,
+    "sha256": "bf3b14a293409076e0bd1030f53497f97c7e6387ecd1794dddd035a0929e1add",
+    "lines": 27
+  },
+  {
+    "path": "apps/web/src/__tests__/learner.test.jsx",
+    "bytes": 1575,
+    "sha256": "7d9aa0f64a76ba972a4c92fe092c58001961b4517a417c92847693b010d0f380",
+    "lines": 14
+  },
+  {
+    "path": "apps/web/src/components/learning/MultimodalDock.jsx",
+    "bytes": 1166,
+    "sha256": "f1e5116a28c853746a5680282b592282dff4ddf1096c83d22678f6f2212bfce2",
+    "lines": 12
+  },
+  {
+    "path": "apps/web/src/components/learning/SessionRail.jsx",
+    "bytes": 968,
+    "sha256": "3d3c246d196fc248e928f7bfa134d3a6e07e438e7c7cbcd67f5e186e07aedf95",
+    "lines": 16
+  },
+  {
+    "path": "apps/web/src/components/ui/AmbientFx.jsx",
+    "bytes": 1628,
+    "sha256": "9c19878887df281fc7358dc8f449c3a09cdae4d2fbc8bc7f5b8250501ef85fdb",
+    "lines": 12
+  },
+  {
+    "path": "apps/web/src/components/ui/Charts.jsx",
+    "bytes": 3325,
+    "sha256": "924937972a6ba0ea9f8341a4697274f4781f0d94025d1eab241d5c466097c3f4",
+    "lines": 27
+  },
+  {
+    "path": "apps/web/src/components/ui/Skeleton.jsx",
+    "bytes": 332,
+    "sha256": "aee679c21016a6657196f801e4018de49d2be614d86bffa2c3d056002cdea451",
+    "lines": 3
+  },
+  {
+    "path": "apps/web/src/components/ui/Toast.jsx",
+    "bytes": 1515,
+    "sha256": "0729b34908d2d69ae315b457ed207456e94b3eb5e075a3eea379539313dd7260",
+    "lines": 24
+  },
+  {
+    "path": "apps/web/src/components/xeno-cat/XenoCat.jsx",
+    "bytes": 4740,
+    "sha256": "38df17ae5d283ea663d3100d4c036b3a841ff044b8127edcf9be597ca0bb5e28",
+    "lines": 50
+  },
+  {
+    "path": "apps/web/src/lib/api.js",
+    "bytes": 4377,
+    "sha256": "c07d70e7cd057fb9a766f7df83f30f4ee9587cb86b2bbb5e906e4e8d878c7999",
+    "lines": 82
+  },
+  {
+    "path": "apps/web/src/lib/learnerView.js",
+    "bytes": 627,
+    "sha256": "ae75b69804e44f2c80303d68823733a9cb83e54319f609f4954aebc991d91683",
+    "lines": 3
+  },
+  {
+    "path": "apps/web/src/main.jsx",
+    "bytes": 395,
+    "sha256": "ba32b8942227937b5119b0d55656e3d3337fd6d7c4b547e8778fe7e2e4cc7d00",
+    "lines": 7
+  },
+  {
+    "path": "apps/web/src/pages/DiagnosticsPage.jsx",
+    "bytes": 1595,
+    "sha256": "91c47d41bcd8e6bd31332fe2ed0f7d18fa1aad0926db9feba61115c63839f3b0",
+    "lines": 4
+  },
+  {
+    "path": "apps/web/src/pages/KnowledgeMapPage.jsx",
+    "bytes": 3010,
+    "sha256": "4aeca5cdd342a7ead0981fdb0aeb9f18b215d6e34628ee2dae68cfd4a33f0917",
+    "lines": 12
+  },
+  {
+    "path": "apps/web/src/pages/LearnPage.jsx",
+    "bytes": 7055,
+    "sha256": "d2135b78528827c016c273850edafbae68ff22f2eab73dfd6c91fa6bfad41b1b",
+    "lines": 29
+  },
+  {
+    "path": "apps/web/src/pages/ProgressPage.jsx",
+    "bytes": 3515,
+    "sha256": "d175c6e74839cdf7a8dbfc008934982ba0de6ae75a5bd5fd16afb4b0424618c9",
+    "lines": 18
+  },
+  {
+    "path": "apps/web/src/pages/ProofLabPage.jsx",
+    "bytes": 2482,
+    "sha256": "1bffe7c28a149bb0bef14d39ae0c0d53216e08e9948bdcb1af1dd4317619129e",
+    "lines": 11
+  },
+  {
+    "path": "apps/web/src/store/xenoSession.js",
+    "bytes": 905,
+    "sha256": "fffb3b052053d3323e8c6aaba30c96aa700b583c8e39fce88b44fd73dd42b2c0",
+    "lines": 11
+  },
+  {
+    "path": "apps/web/src/styles/globals.css",
+    "bytes": 46280,
+    "sha256": "dea590b901d75199646bcc435a5f10b369281c158c5f3435249d0a8e55b64f76",
+    "lines": 35
+  },
+  {
+    "path": "apps/web/vite.config.js",
+    "bytes": 129,
+    "sha256": "1ee9d3a23d6a8411600f5353ff975952efae0ddb9ed357e4b86f29e7104bd162",
+    "lines": 3
+  },
+  {
+    "path": "apps/worker/Dockerfile",
+    "bytes": 385,
+    "sha256": "7ebadcac78e6aa0c40a2711a46357b53f77f9bebd5b2610c7f091ffae875a86b",
+    "lines": 10
+  },
+  {
+    "path": "apps/worker/requirements.txt",
+    "bytes": 13,
+    "sha256": "cf63e15a5e3510804ce009f586fbe7e72b96a35ea87d970ac8295869e57ce7e8",
+    "lines": 1
+  },
+  {
+    "path": "apps/worker/worker/main.py",
+    "bytes": 1199,
+    "sha256": "ee85ecca054516b5154c2e43677ea1f0eae57557459640771bed2d9e755e991c",
+    "lines": 24,
+    "definitions": [
+      "maintain",
+      "main"
+    ],
+    "imports": [
+      "import argparse, json, sys, time",
+      "from pathlib import Path",
+      "from datetime import datetime, timezone, timedelta",
+      "from app.database import SessionLocal",
+      "from app.models import RefreshToken, EmailToken, TurnReceipt"
+    ]
+  },
+  {
+    "path": "apps/worker/worker/tasks/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "artifacts/backend-tests.txt",
+    "bytes": 1050,
+    "sha256": "3ab920c7a0ba30e4f3cc8c22e76d24dd8376aec9b1f3b2f71f1e4b51451309fa",
+    "lines": 14
+  },
+  {
+    "path": "artifacts/backend.xml",
+    "bytes": 14461,
+    "sha256": "be5fa820856b8860fd056a9cf5a8d83f9636240bd03048d828c1c088d251eb65",
+    "lines": 1
+  },
+  {
+    "path": "artifacts/coverage.json",
+    "bytes": 212192,
+    "sha256": "bd2ac81dbd4801b175e7fa6a57aacfcadc6916ab8ab119ca07efa703443a78d1",
+    "lines": 1,
+    "json_valid": true
+  },
+  {
+    "path": "artifacts/curriculum-coverage.json",
+    "bytes": 32216,
+    "sha256": "1c005de29d81eb5c4e57f79bab5b5622f37d1c7ccbf79c126ee7ac92b56621ef",
+    "lines": 1514,
+    "json_valid": true
+  },
+  {
+    "path": "artifacts/frontend-build.txt",
+    "bytes": 1006,
+    "sha256": "1ece879beb2f2e6f456c4cf12afb8ebdd9515e1489898914cc2558505e6a666e",
+    "lines": 21
+  },
+  {
+    "path": "artifacts/frontend-tests.txt",
+    "bytes": 1155,
+    "sha256": "f9aa139b9ab8520c2a1718399b0b8955c6f08d9cda1f1b69e3ada391f77e12cd",
+    "lines": 20
+  },
+  {
+    "path": "artifacts/legacy-verifier.json",
+    "bytes": 1034,
+    "sha256": "8d9c65fff7ea2b005f0fef983b4689ff9989867576d85cc5ed52a91157995844",
+    "lines": 44,
+    "json_valid": true
+  },
+  {
+    "path": "artifacts/migration-tests.txt",
+    "bytes": 666,
+    "sha256": "1dbb4538f3ad0b8966dc620d04bfaa44211a5ede84efb0e1b28f7dafb25b6ad5",
+    "lines": 8
+  },
+  {
+    "path": "artifacts/proof-benchmark.json",
+    "bytes": 1091,
+    "sha256": "71b60d5ffdd22f550e2ed15bec52b6658cfd186a525bc0ed44385603ee797fec",
+    "lines": 55,
+    "json_valid": true
+  },
+  {
+    "path": "artifacts/release-verification.json",
+    "bytes": 2125,
+    "sha256": "9d3c6c6c170fd88a4294c4f94bd501b272630d6c1dd45ec9ccc9568eca4f1b3b",
+    "lines": 69,
+    "json_valid": true
+  },
+  {
+    "path": "artifacts/runtime-smoke.json",
+    "bytes": 391,
+    "sha256": "e9b8760351b0874bdd540c937aa8d6356927935176a148cfaa87fcc2b6cb8c82",
+    "lines": 16,
+    "json_valid": true
+  },
+  {
+    "path": "artifacts/runtime-smoke.txt",
+    "bytes": 392,
+    "sha256": "9660366470b7b4c7afddc53687c22929ff6f987bf516df176f5c500c3f3f2b54",
+    "lines": 16
+  },
+  {
+    "path": "artifacts/system-benchmarks.json",
+    "bytes": 21037,
+    "sha256": "f15609f1a0438b0eda4a3a41a94a3c841786e13d635895366997de3c76ff5389",
+    "lines": 751,
+    "json_valid": true
+  },
+  {
+    "path": "artifacts/system-benchmarks.txt",
+    "bytes": 1146,
+    "sha256": "2b633743b8a49b2be0893ef6612601af81a9c920248ab16870c49af2674e176a",
+    "lines": 55
+  },
+  {
+    "path": "artifacts/training-dry-run.json",
+    "bytes": 297,
+    "sha256": "a433073c79fbc73d67b78f10652b73ca2970103dcadd16e382e64fc92990280f",
+    "lines": 9,
+    "json_valid": true
+  },
+  {
+    "path": "benchmarks/ANNOTATION_GUIDE.md",
+    "bytes": 937,
+    "sha256": "87f4409d2f7444c2e939b370d1855078e047f9c811e1beee9bc42ea7e4169585",
+    "lines": 7
+  },
+  {
+    "path": "benchmarks/adapter_gate_v1.jsonl",
+    "bytes": 6026,
+    "sha256": "0dd96b6d7edfdf6d24d3dc3e7e9174808afa2a439e4c6e2d812672f248260939",
+    "lines": 30,
+    "records": 30
+  },
+  {
+    "path": "benchmarks/annotation_template.csv",
+    "bytes": 123,
+    "sha256": "4451b06e1f5fa8b93bd20ba6ed7b8198411481e1e1bef1bd2c97a401f59c52a3",
+    "lines": 2
+  },
+  {
+    "path": "benchmarks/baseline.json",
+    "bytes": 275,
+    "sha256": "4e0d1f5532321f2dec1ba3b6fad975ecb34b6671a10dc3a509f5889d12225487",
+    "lines": 9,
+    "json_valid": true
+  },
+  {
+    "path": "benchmarks/latest-report.json",
+    "bytes": 931,
+    "sha256": "7d384a0eefc3b89ea14dfd1204728785339a8d5d24693491be39c61874529d14",
+    "lines": 38,
+    "json_valid": true
+  },
+  {
+    "path": "benchmarks/local-latest-report.json",
+    "bytes": 1128,
+    "sha256": "f50f27e90adc689f560dcfb2c3c764c7068cf62942359cb0e55dbf99397cca11",
+    "lines": 46,
+    "json_valid": true
+  },
+  {
+    "path": "benchmarks/proof-latest-report.json",
+    "bytes": 1185,
+    "sha256": "28ece8e8fc6d108ddf3c96f18ca14d27e0adead9a92db3d48e93ef1e60768591",
+    "lines": 57,
+    "json_valid": true
+  },
+  {
+    "path": "benchmarks/proof-v3-latest-report.json",
+    "bytes": 1185,
+    "sha256": "28ece8e8fc6d108ddf3c96f18ca14d27e0adead9a92db3d48e93ef1e60768591",
+    "lines": 57,
+    "json_valid": true
+  },
+  {
+    "path": "benchmarks/proof-v3.1-latest-report.json",
+    "bytes": 1185,
+    "sha256": "28ece8e8fc6d108ddf3c96f18ca14d27e0adead9a92db3d48e93ef1e60768591",
+    "lines": 57,
+    "json_valid": true
+  },
+  {
+    "path": "benchmarks/proof_v1.jsonl",
+    "bytes": 929,
+    "sha256": "fe8469af08c4b80f9af783e272bd6a48f0cd4e66b5dc2969db5c96d8a97dba55",
+    "lines": 6,
+    "records": 6
+  },
+  {
+    "path": "benchmarks/system_cases_v1.json",
+    "bytes": 3004,
+    "sha256": "54a51fd37dad64b1086843220875324c9db1bc0bb21acf0801cbcd3ec33a7cf0",
+    "lines": 138,
+    "json_valid": true
+  },
+  {
+    "path": "benchmarks/v2-latest-report.json",
+    "bytes": 1128,
+    "sha256": "f50f27e90adc689f560dcfb2c3c764c7068cf62942359cb0e55dbf99397cca11",
+    "lines": 46,
+    "json_valid": true
+  },
+  {
+    "path": "benchmarks/v3-latest-report.json",
+    "bytes": 1128,
+    "sha256": "f50f27e90adc689f560dcfb2c3c764c7068cf62942359cb0e55dbf99397cca11",
+    "lines": 46,
+    "json_valid": true
+  },
+  {
+    "path": "benchmarks/v3.1-latest-report.json",
+    "bytes": 1128,
+    "sha256": "f50f27e90adc689f560dcfb2c3c764c7068cf62942359cb0e55dbf99397cca11",
+    "lines": 46,
+    "json_valid": true
+  },
+  {
+    "path": "benchmarks/xeno_math_v1.jsonl",
+    "bytes": 7053,
+    "sha256": "847d5dc8656d1afe3fcc09b6a4ecd5548b3bb135cfc554f7b0729a7064351849",
+    "lines": 23,
+    "records": 23
+  },
+  {
+    "path": "benchmarks/xeno_math_v2.jsonl",
+    "bytes": 47255,
+    "sha256": "960ae38eaad085b5de7e5f716d721afa1494c0330637f8f7fae8dc6066962940",
+    "lines": 140,
+    "records": 140
+  },
+  {
+    "path": "deployment/healthcheck.sh",
+    "bytes": 78,
+    "sha256": "8853ed3083e5145ecf076c980faf95715146b5112879bfe358e255ba06f45bc5",
+    "lines": 3
+  },
+  {
+    "path": "deployment/migrate.sh",
+    "bytes": 59,
+    "sha256": "9a295a5f5f255273f7b2c9c3624bc6087d81606b01b44d388f6f677fc1deff78",
+    "lines": 4
+  },
+  {
+    "path": "deployment/rollback.sh",
+    "bytes": 104,
+    "sha256": "5f709484db976dd2677770bcae6f17856869e757cf04d0119a867a67db8d1e11",
+    "lines": 2
+  },
+  {
+    "path": "deployment/smoke-test.sh",
+    "bytes": 79,
+    "sha256": "5c7486069ccb4b3406d7304517acedfd42208c993b35c584226bc1cac9c22e9a",
+    "lines": 3
+  },
+  {
+    "path": "docker-compose.backend.yml",
+    "bytes": 1896,
+    "sha256": "b1bbd6175927398c07ef079716e2f24ef7118c76b61d82f6fd91d5e4e425526b",
+    "lines": 61
+  },
+  {
+    "path": "docker-compose.yml",
+    "bytes": 1272,
+    "sha256": "04ee04637b30ad531ff43b60cbcfaae690b859e2137273f1d486b0473ea32324",
+    "lines": 46
+  },
+  {
+    "path": "docs/API_CONTRACT.md",
+    "bytes": 3021,
+    "sha256": "cd3e85b33a1c53387a865ac8c11778629c1d3beeae64ccc7da9b1d3fe9f99c4a",
+    "lines": 27
+  },
+  {
+    "path": "docs/API_KEYS_AND_LIVE_TESTING.md",
+    "bytes": 2622,
+    "sha256": "765fae572c745d87956dc06cbb61e0eb94957ab4e29e71c42848416de32b2fb5",
+    "lines": 62
+  },
+  {
+    "path": "docs/ARCHITECTURE.md",
+    "bytes": 8900,
+    "sha256": "0baf48884a4bc90e9cd011d3cde5e67046b3aae5a5f1e4ae3ae1ee8eca5fbddf",
+    "lines": 74
+  },
+  {
+    "path": "docs/ARCHITECTURE_V3.md",
+    "bytes": 4150,
+    "sha256": "bc84113fcc34f163b0316285c27bc88cb57906cafed440afaf0aa64a7db17e13",
+    "lines": 55
+  },
+  {
+    "path": "docs/DEPLOYMENT_V3.md",
+    "bytes": 1198,
+    "sha256": "315367f287dcb400199ddff8e969b02af5e1e5309dc5112c9ea805f57f373627",
+    "lines": 20
+  },
+  {
+    "path": "docs/EXTENDING_XENO.md",
+    "bytes": 1412,
+    "sha256": "47b459ddd81e481e3dd3642e09178536acb79c21f8b62c4efa13ef7e450b0178",
+    "lines": 19
+  },
+  {
+    "path": "docs/FAILURE_MODES.md",
+    "bytes": 2100,
+    "sha256": "ec6f0746ba12e65f0c378458ae9c24051ceb8c104652a1b1df1d90ab95b3d4a1",
+    "lines": 24
+  },
+  {
+    "path": "docs/FRONTEND_ARCHITECTURE.md",
+    "bytes": 1265,
+    "sha256": "21deb254f1d8a52fb370625672980a5c14088c8f39885ec91239cdf452796dbc",
+    "lines": 24
+  },
+  {
+    "path": "docs/IMPLEMENTATION_STATUS.md",
+    "bytes": 7361,
+    "sha256": "4f74eb018774262b067c288971fad37723650902e77e8248117f1e7cb0c86c99",
+    "lines": 39
+  },
+  {
+    "path": "docs/LIVE_PROVIDER_SMOKE.latest.json",
+    "bytes": 999,
+    "sha256": "12168c37ad9d8f00f86a9900cbca94679bb892725a7a61c127b3c87dde4b11e5",
+    "lines": 50,
+    "json_valid": true
+  },
+  {
+    "path": "docs/MODEL_ROUTING.md",
+    "bytes": 2568,
+    "sha256": "2558a1c3d688b313808d4b1e25854f57cb32e76a18a4fbad531c0ae75be72d80",
+    "lines": 38
+  },
+  {
+    "path": "docs/MODEL_TRAINING.md",
+    "bytes": 5152,
+    "sha256": "28e36410729e6acb36649cdf834470afda9bc236ad2e9efe653d7fcda1a12e65",
+    "lines": 45
+  },
+  {
+    "path": "docs/MODE_STATE_MACHINES.md",
+    "bytes": 2670,
+    "sha256": "67959de616a529b8d4f20240c1e22e7af77c309150a60200044364fdf9ca3276",
+    "lines": 51
+  },
+  {
+    "path": "docs/OPERATIONS_RUNBOOK.md",
+    "bytes": 5582,
+    "sha256": "2372de9d9a5ec691cae0e60cb914cbc495fe6d10efd62d92070d63c2fa03dc19",
+    "lines": 65
+  },
+  {
+    "path": "docs/PROOF_VERIFICATION.md",
+    "bytes": 1188,
+    "sha256": "0260d74f9815a5c973067859aa078a36cadee03f0658677170d1071a8d31d42e",
+    "lines": 15
+  },
+  {
+    "path": "docs/RELEASE_VERIFICATION.json",
+    "bytes": 1425,
+    "sha256": "e6dfc25ad307317654f6b0f605001e97337c4c46965abff11c3eb392c2bbf0e6",
+    "lines": 43,
+    "json_valid": true
+  },
+  {
+    "path": "docs/TESTING.md",
+    "bytes": 4991,
+    "sha256": "28c5eee5163b44a0fea807d8b53b41ad3ff7a96197f9cdfb2c93881213675ec4",
+    "lines": 52
+  },
+  {
+    "path": "docs/audit/AUDIT.md",
+    "bytes": 5873,
+    "sha256": "6ab78d53b48e6e0091daa85615bb019e8ee59af2a4188672a0e1bf8b50899980",
+    "lines": 49
+  },
+  {
+    "path": "docs/audit/baseline-build.txt",
+    "bytes": 790,
+    "sha256": "414f86f3c5a0b08929392344d08ee4a1e9ad915552e0acf907a7c93023a6b2ee",
+    "lines": 18
+  },
+  {
+    "path": "docs/audit/baseline-tests.txt",
+    "bytes": 636,
+    "sha256": "269548f994c28ae1af10f8de284a4462b498c2705dc0c3f8194fdfde803f8c36",
+    "lines": 8
+  },
+  {
+    "path": "docs/audit/baseline-verifier.json",
+    "bytes": 1034,
+    "sha256": "8d9c65fff7ea2b005f0fef983b4689ff9989867576d85cc5ed52a91157995844",
+    "lines": 44,
+    "json_valid": true
+  },
+  {
+    "path": "docs/audit/baseline-web-tests.txt",
+    "bytes": 505,
+    "sha256": "f02c3c8021c95e41453edfd4e96bdd41b5db51c6c501af583da5265d4b9130cb",
+    "lines": 12
+  },
+  {
+    "path": "docs/audit/release-delta.json",
+    "bytes": 9748,
+    "sha256": "a43c586422ccde82cc324c78307eb57daa9cdd33b72c9766d81360631f808abe",
+    "lines": 265,
+    "json_valid": true
+  },
+  {
+    "path": "docs/audit/reproduced-defects.json",
+    "bytes": 310,
+    "sha256": "1ac0e76a770ebe2ee6aa7c9f915d6630f7f78c21e819a01198b01e5bf0474bdb",
+    "lines": 13,
+    "json_valid": true
+  },
+  {
+    "path": "docs/audit/source-inventory.json",
+    "bytes": 65149,
+    "sha256": "915a380b5a23557c44f5c572eaa6b307ebf07fd457f3d9f487cb8cb49840ed6d",
+    "lines": 2127,
+    "json_valid": true
+  },
+  {
+    "path": "docs/openapi.json",
+    "bytes": 37180,
+    "sha256": "b2caac741670490523996963cf93c96d76dcede041b2ba854c06666bce00c933",
+    "lines": 1534,
+    "json_valid": true
+  },
+  {
+    "path": "ml/README.md",
+    "bytes": 377,
+    "sha256": "c7c265b86a5c36053f7c3f5d8d39d13e5eacc2350e9638eb7e5bc98898fc1f48",
+    "lines": 3
+  },
+  {
+    "path": "ml/configs/xeno_math_qlora.yaml",
+    "bytes": 1014,
+    "sha256": "ac241928c08da598cf3b23e9d3524e5d09a1f69bfe1c6510e1f2c56684ce2da2",
+    "lines": 38
+  },
+  {
+    "path": "ml/datasets/prepared/audit.json",
+    "bytes": 4230,
+    "sha256": "04de35feb92c1fc6c7f47c53ff51cf9666397c9961d6cb5a96582272e084a9bc",
+    "lines": 160,
+    "json_valid": true
+  },
+  {
+    "path": "ml/datasets/prepared/test.jsonl",
+    "bytes": 26689,
+    "sha256": "5b08c6e5f1b5d82377354f277c79e0ff30b31ca9372acdbed94d277b9767589a",
+    "lines": 31,
+    "records": 31
+  },
+  {
+    "path": "ml/datasets/prepared/train.jsonl",
+    "bytes": 229465,
+    "sha256": "b65db91008bb28283eca2dc520b90bae10b30718f8a63dbf761556b0dfa3e43a",
+    "lines": 273,
+    "records": 273
+  },
+  {
+    "path": "ml/datasets/prepared/validation.jsonl",
+    "bytes": 27045,
+    "sha256": "9fa50444bfae5aa510dd6d87c792f62643265186f00e2978993d51a699bb5dae",
+    "lines": 32,
+    "records": 32
+  },
+  {
+    "path": "ml/datasets/xeno_tutoring_example.schema.json",
+    "bytes": 1375,
+    "sha256": "ced10fa7c2efd2ab31a233ef6b51f980ad01b17be20ca7ad6c892488c5a8b227",
+    "lines": 23,
+    "json_valid": true
+  },
+  {
+    "path": "ml/registry/models.json",
+    "bytes": 180,
+    "sha256": "fdf5a259af653088a6126be4721049147298946872f0a857a2d4bd77f737265d",
+    "lines": 6,
+    "json_valid": true
+  },
+  {
+    "path": "ml/requirements.txt",
+    "bytes": 135,
+    "sha256": "1033c3eaa8639f2b9af803c9f63589938852af6c9a05318fd4cd365cd28ee57d",
+    "lines": 8
+  },
+  {
+    "path": "ml/scripts/evaluate_adapter.py",
+    "bytes": 3459,
+    "sha256": "8b84081e49eb1a744c56ff97a8423f673b8f3428522f80dbff6d5e99bb2c9205",
+    "lines": 47,
+    "definitions": [
+      "sha",
+      "load_rows",
+      "evaluate",
+      "main"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import argparse, hashlib, json, sys, time",
+      "from collections import defaultdict",
+      "from pathlib import Path",
+      "from app.math.verifier import verify_math"
+    ]
+  },
+  {
+    "path": "ml/scripts/prepare_dataset.py",
+    "bytes": 4844,
+    "sha256": "25735976de233a72448e683e9038af0ed504c34ccf3e96ecd3c9b055499d7bc1",
+    "lines": 56,
+    "definitions": [
+      "clean_text",
+      "normalize",
+      "split_key",
+      "prepare",
+      "main"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import argparse, hashlib, json, math, random, re",
+      "from collections import Counter, defaultdict",
+      "from pathlib import Path",
+      "from jsonschema import validate"
+    ]
+  },
+  {
+    "path": "ml/scripts/register_model.py",
+    "bytes": 2889,
+    "sha256": "3f6c2cf26b8f7f4bf93492e621a37be06cd781fe01345714b0465206a4eecd62",
+    "lines": 39,
+    "definitions": [
+      "artifact_sha",
+      "register",
+      "main"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import argparse, hashlib, json, time",
+      "from pathlib import Path"
+    ]
+  },
+  {
+    "path": "ml/scripts/train_sft.py",
+    "bytes": 3588,
+    "sha256": "4e86abb5c552d38a7e7e769cbae912fa0155dfe28698c4fa32b8550872b9ba7f",
+    "lines": 42,
+    "definitions": [
+      "main",
+      "fmt"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import argparse, json",
+      "from pathlib import Path",
+      "import yaml",
+      "from prepare_dataset import normalize",
+      "from datasets import load_dataset",
+      "from transformers import AutoTokenizer, AutoModelForCausalLM, BitsAndBytesConfig",
+      "from peft import LoraConfig",
+      "from trl import SFTTrainer, SFTConfig",
+      "import torch"
+    ]
+  },
+  {
+    "path": "pyproject.toml",
+    "bytes": 50,
+    "sha256": "910ce1cdb9f79c4139ed29cb87d291a27d9eb367dc3b18ad6aff3c8edb274ea9",
+    "lines": 2
+  },
+  {
+    "path": "railway.json",
+    "bytes": 226,
+    "sha256": "2a436476992196231b4bf2d041235ed8d4e7b651a05add6a05bc62e59328b05c",
+    "lines": 1,
+    "json_valid": true
+  },
+  {
+    "path": "render.yaml",
+    "bytes": 566,
+    "sha256": "d977af75ebe0216662dd8c8424c8f20e3404dd506c40c222952d8f84775d9109",
+    "lines": 25
+  },
+  {
+    "path": "requirements-dev.txt",
+    "bytes": 47,
+    "sha256": "f2c338e9512f3274aac430a77073c121137e46ad15fbb9b424e797f6a4217c01",
+    "lines": 2
+  },
+  {
+    "path": "scripts/audit_training_diversity.py",
+    "bytes": 2247,
+    "sha256": "456d0245a7cb5ced83b7accc13e04a846fbd4a41e6c57581c782ec5d1d772c09",
+    "lines": 37,
+    "definitions": [
+      "entropy",
+      "main"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import argparse, hashlib, json, math",
+      "from collections import Counter",
+      "from pathlib import Path"
+    ]
+  },
+  {
+    "path": "scripts/export_training_data.py",
+    "bytes": 1723,
+    "sha256": "9a546907a50b80c0a5bcaee11c09d3c24d9453e373404b2b53c30caa5622ee74",
+    "lines": 23,
+    "definitions": [
+      "export_rows",
+      "main"
+    ],
+    "imports": [
+      "import argparse, json, sys",
+      "from pathlib import Path",
+      "from app.database import SessionLocal",
+      "from app.models import TrainingExample, User",
+      "from app.training.quality import deidentify"
+    ]
+  },
+  {
+    "path": "scripts/live_provider_smoke.py",
+    "bytes": 3021,
+    "sha256": "3fa2cbcbd9e19b83a700ff457c6c101775809b31bc2331714e88c193c3ac8525",
+    "lines": 42,
+    "definitions": [
+      "timed",
+      "main",
+      "reasoning",
+      "structured",
+      "stream",
+      "multimodal"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import asyncio, base64, json, os, sys, time",
+      "from pathlib import Path",
+      "from app.ai.model_router import ModelTask, model_router",
+      "from app.config import settings"
+    ]
+  },
+  {
+    "path": "scripts/migrate_sqlite.py",
+    "bytes": 1919,
+    "sha256": "5efe9f57cc0c170a9d6ef73c3954a4d47a69b593c2b1188572b99a549121cad0",
+    "lines": 29,
+    "definitions": [
+      "schema",
+      "alembic",
+      "main"
+    ],
+    "imports": [
+      "import argparse, os, sqlite3, subprocess, sys, tempfile",
+      "from datetime import datetime, timezone",
+      "from pathlib import Path"
+    ]
+  },
+  {
+    "path": "scripts/run_benchmark.py",
+    "bytes": 5046,
+    "sha256": "16f316009cbb8677745e8bdab6983c5dfac883df2c8cb7e4c1afd791c63be59c",
+    "lines": 124,
+    "definitions": [
+      "load_items",
+      "offline_verifier",
+      "live_model",
+      "compare_baseline",
+      "main"
+    ],
+    "imports": [
+      "from __future__ import annotations",
+      "import argparse",
+      "import asyncio",
+      "import json",
+      "import os",
+      "import sys",
+      "import time",
+      "from collections import defaultdict",
+      "from pathlib import Path",
+      "from app.ai.model_router import ModelTask, model_router",
+      "from app.math.verifier import verify_math"
+    ]
+  },
+  {
+    "path": "scripts/run_proof_benchmark.py",
+    "bytes": 942,
+    "sha256": "18ca1bd6b114f90f1947d9c196bae7b5f0e933c2f5eacd7505b744b1d186a589",
+    "lines": 12,
+    "definitions": [],
+    "imports": [
+      "import json, sys",
+      "from pathlib import Path",
+      "from app.proofs.service import ProofService"
+    ]
+  },
+  {
+    "path": "scripts/run_system_benchmarks.py",
+    "bytes": 6412,
+    "sha256": "cbb7d43175fd3608a90b9d86aa59f9b2508a21dbeb4e4e51c0e0f774af981b32",
+    "lines": 66,
+    "definitions": [
+      "run",
+      "main",
+      "check",
+      "obs",
+      "f",
+      "f"
+    ],
+    "imports": [
+      "import argparse, asyncio, hashlib, json, sys, time, tempfile",
+      "from pathlib import Path",
+      "from datetime import datetime, timezone, timedelta",
+      "from app.math.verifier import verify_math",
+      "from app.learner.estimator import estimate",
+      "from app.learner.reasoning import check_steps",
+      "from app.knowledge import validate_curriculum, GRAPH, CURRICULUM_VERSION, prerequisite_path",
+      "from app.diagnostics.question_bank import DiagnosticSpec, QUESTION_BANK",
+      "from app.diagnostics.evaluator import evaluate_diagnostic",
+      "from app.learner.evidence_engine import apply_diagnostic_result, learner_states, record_misconception",
+      "from app.learner.policy import recommendations",
+      "from app.learner.retention import review_view",
+      "from app.models import User, Conversation, Message, DiagnosticAttempt, Evidence, ReviewSchedule",
+      "from app.database import Base",
+      "from sqlalchemy import create_engine",
+      "from sqlalchemy.orm import Session",
+      "from app.models import MisconceptionProfile"
+    ]
+  },
+  {
+    "path": "scripts/smoke_local.py",
+    "bytes": 4208,
+    "sha256": "51a90744c2f9d48ac613f9ef6c22e2ea5c5ae6e2b014c54d610a5d5f54bf982b",
+    "lines": 60,
+    "definitions": [
+      "main",
+      "turn"
+    ],
+    "imports": [
+      "import argparse, json, os, subprocess, sys, tempfile, time, uuid",
+      "from pathlib import Path",
+      "import httpx"
+    ]
+  },
+  {
+    "path": "tests/backend/conftest.py",
+    "bytes": 2952,
+    "sha256": "2243e3f7f4698d0415f0fac12f3ce2f9a9896680b1855926380f887d7a80a9bf",
+    "lines": 68,
+    "definitions": [
+      "initialize_test_application",
+      "api_client",
+      "dbuser",
+      "observe",
+      "fk",
+      "add"
+    ],
+    "imports": [
+      "import os",
+      "import tempfile",
+      "from pathlib import Path",
+      "import pytest",
+      "from fastapi.testclient import TestClient",
+      "from app.main import app",
+      "from fastapi.testclient import TestClient",
+      "from app.main import app",
+      "from sqlalchemy import create_engine, event",
+      "from sqlalchemy.orm import Session",
+      "from sqlalchemy.pool import StaticPool",
+      "from app.database import Base",
+      "from app.models import User",
+      "from app.models import Conversation, Message, Evidence, DiagnosticAttempt",
+      "from app.learner.evidence_engine import apply_diagnostic_result",
+      "from datetime import datetime, timezone"
+    ]
+  },
+  {
+    "path": "tests/backend/test_api_smoke_v3.py",
+    "bytes": 906,
+    "sha256": "f9e23825504150ed409fb1ea3f9384940374549822c29c991b036a2ccec2d869",
+    "lines": 17,
+    "definitions": [
+      "test_mode_endpoints_execute_distinct_engine_paths",
+      "test_multimodal_endpoint_can_be_smoked_offline_with_mock_provider"
+    ],
+    "imports": [
+      "import sys",
+      "from fastapi.testclient import TestClient",
+      "from app.main import app"
+    ]
+  },
+  {
+    "path": "tests/backend/test_curriculum_v3.py",
+    "bytes": 1763,
+    "sha256": "c13094946d9a9dfad5e4ea31b89e8f9c3288344c09041c7febd0a625223767eb",
+    "lines": 43,
+    "definitions": [
+      "test_graph_is_large_fine_grained_and_all_prereqs_exist",
+      "test_graph_has_no_prerequisite_cycles",
+      "test_diagnostic_bank_is_large_and_unique",
+      "test_chain_rule_never_needs_unrelated_deep_arithmetic_when_close_gaps_exist",
+      "test_current_bank_has_valid_keys_and_reports_unreviewed_coverage",
+      "visit"
+    ],
+    "imports": [
+      "import sys",
+      "from app.knowledge import GRAPH, SKILLS, ancestors, rank_gaps",
+      "from app.diagnostics.question_bank import QUESTION_BANK, QUESTION_BY_KEY",
+      "from app.diagnostics.validation import validate_bank"
+    ]
+  },
+  {
+    "path": "tests/backend/test_evidence_v32.py",
+    "bytes": 4882,
+    "sha256": "404ebc9ced7cab43f008f1211372f0e56da3aaf1be46eec2a5bdf261d4c5dd3b",
+    "lines": 102,
+    "definitions": [
+      "test_cold_start_has_no_invented_mastery",
+      "test_manual_and_llm_signals_never_change_mastery",
+      "test_one_correct_answer_is_not_mastery",
+      "test_neutral_is_not_failure_or_confidence_gain",
+      "test_parent_success_never_invents_prerequisite_credit",
+      "test_repeat_item_does_not_inflate_confidence",
+      "test_assistance_discounts_evidence",
+      "test_exact_replay_matches_persisted_snapshot",
+      "test_time_widens_uncertainty_without_fabricating_failure",
+      "test_review_interval_requires_delayed_independent_success",
+      "test_misconception_requires_signature_evidence_and_can_be_contested",
+      "test_nonfinite_or_out_of_range_weights_are_rejected"
+    ],
+    "imports": [
+      "from datetime import datetime, timedelta, timezone",
+      "import json",
+      "import pytest",
+      "from app.learner.estimator import estimate, VERSION",
+      "from app.learner.evidence_engine import learner_states, apply_evidence, evidence_dict, record_misconception, record_counterevidence",
+      "from app.models import Evidence, LearnerSnapshot, ReviewSchedule"
+    ]
+  },
+  {
+    "path": "tests/backend/test_health.py",
+    "bytes": 202,
+    "sha256": "7a2ecbc08002f339b2d00064f0b0d29b3c7e0aa350f52ae464a528d604a43fba",
+    "lines": 6,
+    "definitions": [
+      "test_health"
+    ],
+    "imports": [
+      "import sys",
+      "from fastapi.testclient import TestClient",
+      "from app.main import app"
+    ]
+  },
+  {
+    "path": "tests/backend/test_knowledge.py",
+    "bytes": 679,
+    "sha256": "8ed05f58ae8e5818fc9739308b1a754efb8aab7516835d9789448a58a2edfeb5",
+    "lines": 12,
+    "definitions": [
+      "test_chain_rule_root_gap_is_composition_when_weak",
+      "test_ancestors_include_foundations"
+    ],
+    "imports": [
+      "import sys",
+      "from app.knowledge import root_gap, ancestors"
+    ]
+  },
+  {
+    "path": "tests/backend/test_learning_loop_v32.py",
+    "bytes": 6537,
+    "sha256": "09a7e4f76e0699f1b27a54c760aeb2770d19141d8bf8656b83b513d1dc826aab",
+    "lines": 92,
+    "definitions": [
+      "run",
+      "turn",
+      "test_full_loop_error_hint_new_item_outcome_and_evidence",
+      "test_hint_does_not_resolve_attempt_and_discounts_result",
+      "test_prerequisite_reasoning_error_is_not_parent_failure",
+      "test_unanchored_steps_cannot_award_prerequisite_credit",
+      "test_explicit_new_target_cancels_old_question",
+      "test_coverage_exhaustion_is_explicit_and_ungraded",
+      "test_assessment_budget_is_bounded",
+      "test_atomic_json_and_sse_receipt_replay",
+      "test_generation_failure_rolls_back_entire_turn",
+      "test_duplicate_requests_from_threads_commit_once",
+      "fail"
+    ],
+    "imports": [
+      "import asyncio, json, uuid",
+      "from datetime import datetime, timezone",
+      "import pytest",
+      "from app.ai.pipelines.learning import prepare_turn, complete_turn, generate_plan_text",
+      "from app.models import Evidence, DiagnosticAttempt, LearningDecision, LearningOutcome, Message, Conversation, TurnReceipt",
+      "from app.schemas import ChatIn",
+      "from app.learner.evidence_engine import learner_states",
+      "from app.config import settings",
+      "from app.main import execute_chat",
+      "import app.main as main",
+      "from fastapi import HTTPException",
+      "from concurrent.futures import ThreadPoolExecutor"
+    ]
+  },
+  {
+    "path": "tests/backend/test_math_verifier.py",
+    "bytes": 2223,
+    "sha256": "7d75ef754dc77e4de43e7127fcbef0cdd2d05feb3b04f83d54df8ea557d60bba",
+    "lines": 56,
+    "definitions": [
+      "test_symbolic_equivalence",
+      "test_equation_solution_equivalence",
+      "test_linear_equation_regression_rejects_wrong_values",
+      "test_equation_multiple_solutions",
+      "test_inequality_solution_equivalence",
+      "test_derivative_answer",
+      "test_antiderivative_ignores_constant",
+      "test_proof_steps_are_labeled_non_formal",
+      "test_equation_steps_preserve_solution_set"
+    ],
+    "imports": [
+      "import sys",
+      "from app.math.verifier import verify_math"
+    ]
+  },
+  {
+    "path": "tests/backend/test_math_verifier_regressions_v3.py",
+    "bytes": 1273,
+    "sha256": "f458e22faf406fd6a2f97855a4678133d3b34bf68331dc1ac23b6d0b4ea8aedb",
+    "lines": 28,
+    "definitions": [
+      "test_linear_equation_bug_is_fixed_for_many_wrong_values",
+      "test_quadratic_solution_sets_require_exact_set",
+      "test_equivalent_symbolic_forms_and_non_equivalent_forms",
+      "test_calculus_verification_regressions"
+    ],
+    "imports": [
+      "import sys",
+      "from app.math.verifier import verify_math"
+    ]
+  },
+  {
+    "path": "tests/backend/test_migrations_v32.py",
+    "bytes": 2039,
+    "sha256": "7b8648867ea7f645c28f0a9fc739fe0319c9613893056c5d7ec73c4d926a3ef3",
+    "lines": 32,
+    "definitions": [
+      "migration",
+      "test_upgrade_preserves_legacy_data_without_trusting_scores",
+      "test_empty_database_migrates_to_head"
+    ],
+    "imports": [
+      "import os, subprocess, sys",
+      "from pathlib import Path",
+      "import pytest",
+      "from sqlalchemy import create_engine, text, inspect",
+      "from app.database import Base",
+      "from sqlalchemy.orm import Session",
+      "from app.learner.evidence_engine import learner_states"
+    ]
+  },
+  {
+    "path": "tests/backend/test_model_router.py",
+    "bytes": 1452,
+    "sha256": "b5f06803ed3dfcafc63bcb40edc6b4f12cd9f1f1c379cab0e9476770507cf2c9",
+    "lines": 34,
+    "definitions": [
+      "test_model_router_policy"
+    ],
+    "imports": [
+      "import sys",
+      "from app.ai.model_router import ModelRouter, ModelTask",
+      "from app.config import settings"
+    ]
+  },
+  {
+    "path": "tests/backend/test_model_router_failover_v3.py",
+    "bytes": 2792,
+    "sha256": "62c3d810d49bb2be45575363174af7ab484df2d73344eb9145571c33ccc003d2",
+    "lines": 63,
+    "definitions": [
+      "FailProvider",
+      "OkProvider",
+      "PartialThenFail",
+      "configured_router",
+      "test_text_and_structured_fail_over_before_output",
+      "test_stream_fails_over_only_before_bytes_are_emitted",
+      "test_fallback_path_has_bounded_local_overhead",
+      "generate_text",
+      "generate_structured",
+      "stream_text",
+      "generate_text",
+      "generate_structured",
+      "stream_text",
+      "stream_text",
+      "run",
+      "pre_emit",
+      "post_emit"
+    ],
+    "imports": [
+      "import asyncio, sys, time",
+      "from app.ai.model_router import ModelRouter, ModelTask, RouteDecision",
+      "from app.ai.providers.base import Generation"
+    ]
+  },
+  {
+    "path": "tests/backend/test_multiengine.py",
+    "bytes": 7876,
+    "sha256": "d5db5fb188dfe8fe420f0f1c02ebc3936b07938dd04b2694f38777a29ae60377",
+    "lines": 182,
+    "definitions": [
+      "make_db",
+      "run",
+      "test_three_engines_have_distinct_control_policies",
+      "test_goal_clarification_is_never_repeated_in_a_loop",
+      "test_original_target_survives_diagnostic_answers",
+      "test_exam_policy_moves_from_one_diagnostic_to_one_repair_then_direct",
+      "test_mock_outputs_express_different_tone_profiles",
+      "test_curious_anti_repeat_uses_distinct_diagnostic_items",
+      "test_mode_target_and_phase_survive_database_reload",
+      "test_shared_learner_intelligence_transfers_across_engines",
+      "test_rescue_panic_detection_changes_metadata_without_creating_diagnostic"
+    ],
+    "imports": [
+      "import asyncio",
+      "import sys",
+      "from sqlalchemy import create_engine",
+      "from sqlalchemy.orm import sessionmaker",
+      "from sqlalchemy.pool import StaticPool",
+      "from app.ai.pipelines.learning import generate_plan_text, prepare_turn",
+      "from app.database import Base",
+      "from app.models import DiagnosticAttempt, User",
+      "from app.schemas import ChatIn",
+      "from app.models import Conversation",
+      "from app.learner.evidence_engine import apply_evidence"
+    ]
+  },
+  {
+    "path": "tests/backend/test_proof_system.py",
+    "bytes": 728,
+    "sha256": "8d956fed1b15f5ca960b119eab5b1bde32d21d9b5e64f2bbbc72e05785c16e78",
+    "lines": 20,
+    "definitions": [
+      "test_sympy_derivation_adapter",
+      "test_lean_adapter_fails_safely_when_unavailable"
+    ],
+    "imports": [
+      "import sys",
+      "from app.proofs.service import ProofService"
+    ]
+  },
+  {
+    "path": "tests/backend/test_provider_contracts_v3.py",
+    "bytes": 1586,
+    "sha256": "55c3ee7b90a180afc7bde16f55ad2d6f2ba034c9a9de95669403691028b4899d",
+    "lines": 32,
+    "definitions": [
+      "test_groq_structured_payload_uses_strict_json_schema",
+      "test_groq_reasoning_payload_uses_reasoning_model_without_schema",
+      "fake",
+      "fake"
+    ],
+    "imports": [
+      "import asyncio, sys",
+      "from app.ai.providers.groq import GroqProvider",
+      "from app.config import settings"
+    ]
+  },
+  {
+    "path": "tests/backend/test_security_routing_v32.py",
+    "bytes": 7258,
+    "sha256": "2fa46f31896c09dac734987ed0cd197e602d7f377d402d1dba4a20ce0d07f41f",
+    "lines": 108,
+    "definitions": [
+      "test_production_requires_real_configuration",
+      "test_invalid_bearer_never_falls_back_to_demo",
+      "test_tampered_and_expired_token_rejected",
+      "test_account_ownership_and_erasure",
+      "test_untrusted_origin_rejected",
+      "test_fake_image_rejected_and_transcription_unscored",
+      "test_shared_rate_limit_outage_fails_closed",
+      "test_fixed_window_limit_recovers_after_expiry",
+      "Candidate",
+      "router",
+      "test_schema_violation_falls_back_with_auditable_trace",
+      "test_empty_generation_and_timeout_fall_back",
+      "test_local_adapter_http_contract",
+      "test_local_unreviewed_model_not_routed",
+      "test_refresh_rotation_replay_revokes_entire_family",
+      "Down",
+      "__init__",
+      "generate_structured",
+      "generate_text",
+      "handle",
+      "eval"
+    ],
+    "imports": [
+      "import asyncio, json, uuid",
+      "from datetime import datetime, timezone, timedelta",
+      "import pytest",
+      "from fastapi import HTTPException",
+      "from app.config import Settings, settings",
+      "from app.models import User, Message, Evidence, TrainingExample",
+      "from app.security import create_access_token, decode_user_id",
+      "from app.ai.model_router import ModelTask, RouteDecision, ModelRouter",
+      "from app.ai.providers.base import Generation",
+      "from app.database import SessionLocal",
+      "import redis",
+      "import app.services.rate_limit as rate",
+      "import app.services.rate_limit as rate",
+      "import httpx",
+      "import app.ai.providers.xeno_local as local",
+      "import app.ai.model_registry as registry",
+      "from app.main import issue_refresh",
+      "from app.database import SessionLocal",
+      "from app.models import RefreshToken",
+      "from app.security import token_hash"
+    ]
+  },
+  {
+    "path": "tests/backend/test_training_v32.py",
+    "bytes": 3513,
+    "sha256": "40f9e418260d88897c43ab24677205cb93e7ade2275a538ced2834b36af87972",
+    "lines": 35,
+    "definitions": [
+      "module",
+      "example",
+      "test_bad_or_unconsented_data_not_accepted",
+      "test_splits_hold_out_groups_and_remove_invented_outcomes",
+      "test_evaluator_uses_math_and_exact_actions_not_substrings",
+      "test_activation_blocks_missing_review_and_failed_gates",
+      "test_export_checks_current_consent_and_review"
+    ],
+    "imports": [
+      "import importlib.util, json",
+      "from pathlib import Path",
+      "import pytest",
+      "from app.models import TrainingExample"
+    ]
+  },
+  {
+    "path": "tests/backend/test_verification_v32.py",
+    "bytes": 2519,
+    "sha256": "d05124ba1ac3c438d6170f2ddea71e265e04146dbe238b20b5c311d916e0a4c2",
+    "lines": 57,
+    "definitions": [
+      "test_parser_rejects_code_and_excessive_work",
+      "test_proof_must_reach_its_stated_goal",
+      "test_factoring_requires_factored_form",
+      "test_keywords_are_not_demonstrated_understanding",
+      "test_unparseable_answer_does_not_create_misconception",
+      "test_specific_error_signature_is_not_every_wrong_answer",
+      "test_integral_checks_original_integrand_when_provided",
+      "test_lean_is_unavailable_without_a_real_sandbox",
+      "test_unparseable_proof_transition_abstains",
+      "test_factored_form_cannot_be_spoofed_with_identity_wrapper"
+    ],
+    "imports": [
+      "import asyncio",
+      "import pytest",
+      "from app.math.verifier import verify_math",
+      "from app.proofs.service import ProofService",
+      "from app.diagnostics.evaluator import evaluate_diagnostic",
+      "from app.diagnostics.question_bank import QUESTION_BY_KEY"
+    ]
+  },
+  {
+    "path": "training/ANNOTATION_WORKFLOW.md",
+    "bytes": 980,
+    "sha256": "2c408c66dc4f3bbc1cac67c51997051b1ce81745fc3e186a2e9739f66cdbcdb3",
+    "lines": 7
+  },
+  {
+    "path": "training/diversity-report-v3.1.json",
+    "bytes": 1414,
+    "sha256": "78ad91ecfac76b01970840ca072b9e232e732f7f6290827be17b20a021e1193d",
+    "lines": 92,
+    "json_valid": true
+  },
+  {
+    "path": "training/diversity-report-v3.json",
+    "bytes": 1414,
+    "sha256": "78ad91ecfac76b01970840ca072b9e232e732f7f6290827be17b20a021e1193d",
+    "lines": 92,
+    "json_valid": true
+  },
+  {
+    "path": "training/diversity-report.json",
+    "bytes": 1414,
+    "sha256": "78ad91ecfac76b01970840ca072b9e232e732f7f6290827be17b20a021e1193d",
+    "lines": 92,
+    "json_valid": true
+  },
+  {
+    "path": "training/seed_examples.jsonl",
+    "bytes": 8080,
+    "sha256": "ed05ef6aea8da22bcf942847168fb280437c8df0d5bca1570781f4cd38015299",
+    "lines": 15,
+    "records": 15
+  },
+  {
+    "path": "training/seed_examples_v2.jsonl",
+    "bytes": 323504,
+    "sha256": "39223c33bb5a48ee161b3dbb8cea51c3fd023295fb0691c5059c5c827495e67e",
+    "lines": 336,
+    "records": 336
+  }
+]

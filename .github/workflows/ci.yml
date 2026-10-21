@@ -1,0 +1,37 @@
+name: CROIX validation
+on: [push, pull_request]
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -r requirements-dev.txt
+      - run: python -m pytest -q tests/backend --junitxml=artifacts/backend.xml
+      - run: python scripts/run_benchmark.py --data benchmarks/xeno_math_v2.jsonl --output artifacts/legacy-verifier.json --fail-on-regression
+      - run: python scripts/run_proof_benchmark.py
+      - run: python scripts/run_system_benchmarks.py --output artifacts/system-benchmarks.json
+      - run: python scripts/run_planner_benchmarks.py --output artifacts/planner-benchmarks.json
+      - run: python ml/scripts/train_sft.py --config ml/configs/xeno_math_qlora.yaml --dry-run
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: backend-validation, path: artifacts/}
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - working-directory: apps/web
+        run: npm ci --ignore-scripts
+      - working-directory: apps/web
+        run: npm test
+      - working-directory: apps/web
+        run: npm run lint
+      - working-directory: apps/web
+        run: npm run build
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -r requirements-dev.txt
+      - run: python scripts/smoke_local.py --output artifacts/runtime-smoke.json

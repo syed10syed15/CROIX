@@ -1,0 +1,18 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> @xeno/web@0.3.0 build
+> vite build
+
+vite v5.4.11 building for production...
+transforming...
+✓ 1933 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                             0.40 kB │ gzip:   0.28 kB
+dist/assets/index-hUHu5btQ.css             44.90 kB │ gzip:  10.25 kB
+dist/assets/DiagnosticsPage-Czimt0bU.js     1.72 kB │ gzip:   0.78 kB
+dist/assets/ProofLabPage-DxsHyKMr.js        3.08 kB │ gzip:   1.31 kB
+dist/assets/KnowledgeMapPage-CUiFnwII.js    4.71 kB │ gzip:   1.79 kB
+dist/assets/ProgressPage-CVDRCZkh.js        9.58 kB │ gzip:   3.36 kB
+dist/assets/index-DeUxsGb_.js             343.33 kB │ gzip: 109.11 kB
+✓ built in 2.89s

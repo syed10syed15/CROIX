@@ -1,0 +1,11 @@
+........................................................................ [ 35%]
+........................................................................ [ 70%]
+............................................................             [100%]
+=============================== warnings summary ===============================
+../xeno-env/lib/python3.12/site-packages/starlette/testclient.py:51
+  /workspace/scratch/b04c85df09e3/xeno-env/lib/python3.12/site-packages/starlette/testclient.py:51: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /workspace/scratch/b04c85df09e3/v33-final-validation/backend.xml -
+204 passed, 1 warning in 113.28s (0:01:53)

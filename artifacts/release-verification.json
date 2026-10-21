@@ -1,0 +1,84 @@
+{
+  "release": "CROIX 4.4.0-rc1",
+  "recorded_at_utc": "2026-09-26",
+  "baseline": "Supplied CROIX v4.3 ZIP; donor frontend used for design only",
+  "runtime": {
+    "python": "3.12.14",
+    "node": "24.19.0",
+    "os": "Linux"
+  },
+  "backend": {
+    "passed": 227,
+    "failed": 0,
+    "warnings": 2,
+    "duration_seconds": 72.92,
+    "command": "python -m pytest tests/backend -q"
+  },
+  "frontend": {
+    "passed": 20,
+    "failed": 0,
+    "test_files": 5,
+    "vitest": "5.0.2"
+  },
+  "lint": "passed",
+  "web_build": {
+    "status": "passed",
+    "vite": "8.3.1",
+    "service_worker_syntax": "passed",
+    "warning": "Chat route exceeds 500 KB; no device performance benchmark"
+  },
+  "http_smoke": {
+    "validation": "local HTTP smoke with mock language provider",
+    "real_learners": 0,
+    "checks": {
+      "ready": true,
+      "cold_start_unknown": true,
+      "full_loop": true,
+      "retry_deduplicated": true,
+      "decision_evidence_links": true,
+      "committed_sse": true,
+      "followup_outcome": true,
+      "review_scheduled": true,
+      "curious_target_and_self_report_safety": true,
+      "persisted_safe_why_metadata": true,
+      "conceptual_evidence_through_http": true,
+      "verified_generated_probe_through_http": true,
+      "cross_session_evidence_report": true,
+      "vite_serves_application": true
+    },
+    "passed": true,
+    "check_count": 14
+  },
+  "mobile": {
+    "typescript_config": "passed",
+    "capacitor_sync": "passed",
+    "native_compile": "blocked before successful compilation",
+    "reason": "Gradle distribution download: java.net.SocketException: Network is unreachable",
+    "apk": null,
+    "device_validation": "unrun"
+  },
+  "browser": {
+    "status": "blocked",
+    "reason": "Socket/process restrictions; automatic approval reviewer rejected sandbox escalation",
+    "screenshots": 0
+  },
+  "migration": {
+    "head": "f44release01",
+    "status": "Synthetic SQLite upgrade tests passed",
+    "destructive_upgrade": false,
+    "real_user_db_tested": false
+  },
+  "dependency_audits": {
+    "web_known_advisories": 0,
+    "mobile_npm_known_advisories": 0,
+    "python_known_advisories": 0,
+    "pip_check": "passed",
+    "date": "2026-09-26"
+  },
+  "live_ollama": "unrun; native request/no-cloud contracts tested with fake HTTP",
+  "live_cloud_providers": "unrun; credentials unavailable",
+  "google_live": "unrun; state/PKCE contract tested",
+  "release_acceptance": "candidate; incomplete live, visual, native and production gates",
+  "limitations_file": "KNOWN_LIMITATIONS.md",
+  "package_audit": "artifacts/package-audit.json"
+}

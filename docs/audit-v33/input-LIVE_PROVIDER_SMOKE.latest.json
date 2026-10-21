@@ -1,0 +1,50 @@
+{
+  "groq_configured": true,
+  "gemini_configured": true,
+  "checks": [
+    {
+      "check": "groq_reasoning",
+      "ok": true,
+      "latency_ms": 3006.7,
+      "result": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "chars": 1139
+      }
+    },
+    {
+      "check": "groq_structured",
+      "ok": true,
+      "latency_ms": 671.9,
+      "result": {
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "data": {
+          "answer": 5
+        }
+      }
+    },
+    {
+      "check": "groq_streaming",
+      "ok": true,
+      "latency_ms": 914.4,
+      "result": {
+        "chunks": 1,
+        "chars": 2
+      }
+    },
+    {
+      "check": "gemini_multimodal",
+      "ok": true,
+      "latency_ms": 2480.8,
+      "result": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "chars": 116
+      }
+    }
+  ],
+  "all_passed": true,
+  "historical_v31_reference": true,
+  "superseded_by": "artifacts/release-verification.json"
+}

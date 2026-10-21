@@ -1,0 +1,5 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> @xeno/web@0.3.3 lint
+> eslint src --max-warnings 0
+

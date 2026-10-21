@@ -1,0 +1,32 @@
+{
+  "validation": "live_provider_smoke_not_a_model_or_learning_benchmark",
+  "checks": [
+    {
+      "check": "groq_reasoning",
+      "status": "not_run_missing_key",
+      "ok": false
+    },
+    {
+      "check": "groq_structured",
+      "status": "not_run_missing_key",
+      "ok": false
+    },
+    {
+      "check": "groq_streaming",
+      "status": "not_run_missing_key",
+      "ok": false
+    },
+    {
+      "check": "gemini_multimodal",
+      "status": "not_run_missing_key",
+      "ok": false
+    },
+    {
+      "check": "cross_provider_fallback",
+      "status": "not_run_missing_key",
+      "ok": false
+    }
+  ],
+  "all_passed": false,
+  "real_learner_validation": false
+}
